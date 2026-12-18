@@ -64,7 +64,7 @@ Primärer Einstieg: telefonisches Erstgespräch mit einer Dauer von maximal 30 M
 
 Weitere Kennwerte einzelner Projekte stehen auf den jeweiligen Projektseiten.
 
-## 7. Fachlicher Rahmen: Fristen, Rechtsfolgen und Stichtage (Stand 08.08.2026)
+## 7. Fachlicher Rahmen: Fristen, Rechtsfolgen und Stichtage (Stand 18.12.2026)
 
 Nachweisfristen nach VDE-AR-N 4110 (Abschnitt 11.5.4): Die Konformitätserklärung ist sechs Monate nach Inbetriebsetzung der gesamten Erzeugungsanlage beim Netzbetreiber einzureichen, spätestens zwölf Monate nach Inbetriebsetzung der ersten Erzeugungseinheit. Wird sie nicht fristgemäß eingereicht, erlischt die vorübergehende Betriebserlaubnis. Ist das 6-Monats-Fenster für die Gesamtanlage nicht zu halten, sind bauabschnittsweise Anlagenzertifikate und Konformitätserklärungen zulässig.
 
@@ -217,7 +217,7 @@ Jetzt Erstgespräch vereinbaren: Rufen Sie uns unter +49 8624 823373-0 an, schre
 
 ## Methodik dieses Beitrags
 
-Die Zahlen zu Verzögerungskosten sind eine Modellrechnung, kein Messwert und keine Auswertung von Projektdaten. Annahmen: 10.000 kWp, 1.000 kWh pro kWp und Jahr, 6 Cent pro kWh. Rechenweg: 10.000 kWp × 1.000 kWh = 10.000.000 kWh pro Jahr; × 0,06 € = 600.000 € pro Jahr; geteilt durch 52 Wochen ergibt rund 11.500 € pro Woche. Erfasst ist nur der entgangene Erlös; Vertragsstrafen, Finanzierungskosten, Nacharbeiten und internes Personal sind nicht eingerechnet. Normative Aussagen beziehen sich auf die VDE-AR-N 4110:2023-09. Projektangaben beschreiben Einzelprojekte aus der Erfahrung des Fachautors und sind keine statistische Auswertung.
+Die Zahlen zu Verzögerungskosten sind eine Modellrechnung, kein Messwert und keine Auswertung von Projektdaten. Annahmen: 10.000 kWp, 1.000 kWh pro kWp und Jahr, 6 Cent pro kWh. Rechenweg: 10.000 kWp × 1.000 kWh = 10.000.000 kWh pro Jahr; × 0,06 € = 600.000 € pro Jahr; geteilt durch 52 Wochen ergibt rund 11.500 € pro Woche. Erfasst ist nur der entgangene Erlös; Vertragsstrafen, Finanzierungskosten, Nacharbeiten und internes Personal sind nicht eingerechnet. Normative Aussagen beziehen sich auf die VDE-AR-N 4110:2023-09 und auf § 2 Abs. 4 NELEV; am 1. Januar 2027 tritt die VDE-AR-N 4110:2027-01 in Kraft. Ob für ein laufendes Projekt noch die bisherige Fassung gilt, hängt von den Übergangsbestimmungen und den Vorgaben des zuständigen Netzbetreibers ab. Projektangaben beschreiben Einzelprojekte aus der Erfahrung des Fachautors und sind keine statistische Auswertung.
 
 ## Zum Mitnehmen: Selbstcheck vor der Angebotsanfrage
 
@@ -251,7 +251,7 @@ Nein. Der Zertifizierer ist eine unabhängige, akkreditierte Stelle: Er prüft d
 
 ### Ab welcher Anlagengröße lohnt sich ein Netzanschlusskoordinator?
 
-MGI fokussiert sich auf Mischanlagen ab 135 kW und auf reine Einspeiseanlagen ab 1 MW. Ab einer Anlagenleistung von 135 kW beginnt am Mittelspannungsnetz das Nachweisverfahren mit dem Anlagenzertifikat nach VDE-AR-N 4110: Anlagenzertifikat B für 135 bis 950 kW, Anlagenzertifikat A darüber. Ab dieser Größenordnung sind Prozess und Schnittstellen so komplex, dass sich die Koordination durch vermiedene Verzögerungen und optimierte Planung in der Regel mehrfach auszahlt.
+MGI fokussiert sich auf Mischanlagen ab 135 kW und auf reine Einspeiseanlagen ab 1 MW. Ab einer Anlagenleistung von 135 kW gelten am Mittelspannungsnetz die Anforderungen der VDE-AR-N 4110. Ein Anlagenzertifikat ist nach § 2 Abs. 4 NELEV seit Mai 2024 erst erforderlich, wenn die Einspeiseleistung 270 kW oder die installierte Leistung 500 kW übersteigt; darunter genügen Einheiten- und Komponentenzertifikate, ab 270 kW installierter Leistung zusätzlich ein Prüfprotokoll zum Entkupplungsschutz. Ab dieser Größenordnung sind Prozess und Schnittstellen so komplex, dass sich die Koordination durch vermiedene Verzögerungen und optimierte Planung in der Regel mehrfach auszahlt.
 
 ### Was passiert, wenn die Konformitätserklärung nicht fristgerecht eingereicht wird?
 
@@ -261,7 +261,7 @@ Nach VDE-AR-N 4110 ist die Konformitätserklärung sechs Monate nach Inbetriebse
 
 Ja, in jeder Projektphase. MGI beginnt mit einer Bestandsaufnahme der Unterlagen und einer Lückenanalyse einschließlich kritischer Fristen, stimmt die offenen Punkte mit dem Netzbetreiber und dem Zertifizierer ab und arbeitet sie anschließend strukturiert bis zur Konformitätserklärung und zur endgültigen Betriebserlaubnis ab.
 
-Fachautor: Rudjer Mardjonovic, Elektrotechnikermeister, DAS Energiewirtschaft, MBA-Student Energiewirtschaft, geschäftsführender Inhaber von Mardjonovic grid integration GmbH & Co. KG (MGI) · Letzte fachliche Prüfung: September 2026 · Bei der Erstellung wurden KI-Werkzeuge unterstützend eingesetzt; die fachliche Prüfung sowie die redaktionelle Verantwortung liegen beim Fachautor.
+Fachautor: Rudjer Mardjonovic, Elektrotechnikermeister, DAS Energiewirtschaft, MBA-Student Energiewirtschaft, geschäftsführender Inhaber von Mardjonovic grid integration GmbH & Co. KG (MGI) · Letzte fachliche Prüfung: Dezember 2026 · Bei der Erstellung wurden KI-Werkzeuge unterstützend eingesetzt; die fachliche Prüfung sowie die redaktionelle Verantwortung liegen beim Fachautor.
 
 ### Fachbeitrag: Lohnt sich ein Netzanschlusskoordinator wirtschaftlich? (Volltext)
 
@@ -299,7 +299,7 @@ Für Sie bedeutet das: Fristenmanagement ist keine Formalie, sondern eine Erlös
 
 ## Ab welcher Projektgröße lohnt es sich?
 
-Unser Projektfokus liegt auf Mischanlagen ab 135 kW und auf reinen Einspeiseanlagen ab 1 MW. Diese Grenze ist nicht zufällig: Ab 135 kW greift die Anlagenzertifizierung nach VDE-AR-N 4110 mit Anlagenzertifikat, Konformitätserklärung und dem vollen Nachweisprozess - also genau die Prozesskomplexität, die Koordination wertvoll macht.
+Unser Projektfokus liegt auf Mischanlagen ab 135 kW und auf reinen Einspeiseanlagen ab 1 MW. Diese Grenze ist nicht zufällig: Ab 135 kW gelten am Mittelspannungsnetz die Anforderungen der VDE-AR-N 4110. Übersteigt die Einspeiseleistung 270 kW oder die installierte Leistung 500 kW, kommt nach NELEV der volle Nachweisprozess mit Anlagenzertifikat und Konformitätserklärung hinzu - also genau die Prozesskomplexität, die Koordination wertvoll macht.
 
 Bei einer 1-MW-Anlage entspricht eine Verzögerungswoche nach der obigen Rechenlogik einem niedrigen vierstelligen Betrag; bei 10 MW sind es rund 11.500 €, bei drei Monaten Verzögerung bereits rund 150.000 €. Bei sonst gleichen Annahmen steigt der entgangene Einspeiseerlös proportional zur Anlagenleistung. Ob sich die Koordination dadurch schneller amortisiert, hängt zusätzlich vom Honorar und vom tatsächlich vermeidbaren Verzögerungsanteil ab.
 
@@ -333,7 +333,7 @@ Rechnen Sie Ihr Projekt mit uns durch: In einem Anruf von maximal 30 Minuten bes
 
 ## Methodik dieses Beitrags
 
-Die Wirtschaftlichkeitsbetrachtung nutzt die Modellrechnung aus dem Beitrag "Was kostet die technische Gesamtkoordination eines Netzanschlusses?" (10.000 kWp, 1.000 kWh pro kWp und Jahr, 6 Cent pro kWh, rund 11.500 € pro Woche). Der Wert steigt bei sonst gleichen Annahmen proportional zur Anlagenleistung; für ein konkretes Projekt sind Leistung, Ertrag und Erlös durch eigene Werte zu ersetzen. Ob sich eine Koordination lohnt, hängt zusätzlich vom Honorar und vom tatsächlich vermeidbaren Verzögerungsanteil ab. Die Fristen der Konformitätserklärung beruhen auf der VDE-AR-N 4110:2023-09, Abschnitt 11.5.4. Projektangaben beschreiben Einzelprojekte und sind keine statistische Auswertung.
+Die Wirtschaftlichkeitsbetrachtung nutzt die Modellrechnung aus dem Beitrag "Was kostet die technische Gesamtkoordination eines Netzanschlusses?" (10.000 kWp, 1.000 kWh pro kWp und Jahr, 6 Cent pro kWh, rund 11.500 € pro Woche). Der Wert steigt bei sonst gleichen Annahmen proportional zur Anlagenleistung; für ein konkretes Projekt sind Leistung, Ertrag und Erlös durch eigene Werte zu ersetzen. Ob sich eine Koordination lohnt, hängt zusätzlich vom Honorar und vom tatsächlich vermeidbaren Verzögerungsanteil ab. Die Fristen der Konformitätserklärung beruhen auf der VDE-AR-N 4110:2023-09, Abschnitt 11.5.4, die Schwellen für das Anlagenzertifikat auf § 2 Abs. 4 NELEV. Am 1. Januar 2027 tritt die VDE-AR-N 4110:2027-01 in Kraft; ob für ein laufendes Projekt noch die bisherige Fassung gilt, hängt von den Übergangsbestimmungen und den Vorgaben des zuständigen Netzbetreibers ab. Projektangaben beschreiben Einzelprojekte und sind keine statistische Auswertung.
 
 ## Zum Mitnehmen: Ihre Break-even-Rechnung in drei Zeilen
 
@@ -351,7 +351,7 @@ Fällt Zeile 2 auf wenige Wochen, ist die Koordination wirtschaftlich robust; li
 
 ### Ab welcher Anlagengröße lohnt sich ein Netzanschlusskoordinator?
 
-Der Projektfokus von MGI liegt auf Mischanlagen ab 135 kW sowie auf reinen Einspeiseanlagen ab 1 MW. Ab 135 kW greift die Anlagenzertifizierung nach VDE-AR-N 4110. Ob sich die Koordination im Einzelfall lohnt, ergibt sich aus der Break-even-Rechnung: Honorar geteilt durch den Schaden je vermeidbarer Verzögerungswoche.
+Der Projektfokus von MGI liegt auf Mischanlagen ab 135 kW sowie auf reinen Einspeiseanlagen ab 1 MW. Ab 135 kW gelten am Mittelspannungsnetz die Anforderungen der VDE-AR-N 4110; ein Anlagenzertifikat ist nach NELEV erst oberhalb von 270 kW Einspeiseleistung oder 500 kW installierter Leistung erforderlich. Ob sich die Koordination im Einzelfall lohnt, ergibt sich aus der Break-even-Rechnung: Honorar geteilt durch den Schaden je vermeidbarer Verzögerungswoche.
 
 ### Wie schnell amortisiert sich die Koordination?
 
@@ -373,7 +373,7 @@ Bei Anlagen unter 135 kW, die nach VDE-AR-N 4105 bewertet werden und kein Anlage
 
 Ja, in jeder Projektphase: Bestandsaufnahme, Lückenanalyse, Abstimmung mit Netzbetreiber und Zertifizierer, anschließend strukturierte Abarbeitung bis zur Konformitätserklärung und zur endgültigen Betriebserlaubnis. In einem Fall wurde eine Anlage, deren Betriebserlaubnis vor der Übernahme durch MGI entzogen worden war, wieder ans Netz gebracht - mit rund 100.000 € an Einsparungen (Unternehmensangabe).
 
-Fachautor: Rudjer Mardjonovic, Elektrotechnikermeister, DAS Energiewirtschaft, MBA-Student Energiewirtschaft, geschäftsführender Inhaber von Mardjonovic grid integration GmbH & Co. KG (MGI) · Letzte fachliche Prüfung: September 2026 · Bei der Erstellung wurden KI-Werkzeuge unterstützend eingesetzt; die fachliche Prüfung sowie die redaktionelle Verantwortung liegen beim Fachautor.
+Fachautor: Rudjer Mardjonovic, Elektrotechnikermeister, DAS Energiewirtschaft, MBA-Student Energiewirtschaft, geschäftsführender Inhaber von Mardjonovic grid integration GmbH & Co. KG (MGI) · Letzte fachliche Prüfung: Dezember 2026 · Bei der Erstellung wurden KI-Werkzeuge unterstützend eingesetzt; die fachliche Prüfung sowie die redaktionelle Verantwortung liegen beim Fachautor.
 
 ### Fachbeitrag: Welche Kosten entstehen durch Verzögerungen im Netzanschlussprozess? (Volltext)
 
@@ -513,7 +513,7 @@ Unser Beitrag "Welche Kosten entstehen durch Verzögerungen im Netzanschlussproz
 
 - Rückfragen und Nachbesserungsschleifen (Kostenart 4): Diese Kostenart entsteht überhaupt nur, wenn die Erstunterlagen unvollständig oder inkonsistent sind. Wird die Anlagenanmeldung von Anfang an technisch koordiniert - korrekte Formulare, vollständige Angaben, mit dem Netzbetreiber abgestimmte Werte -, entsteht der Anlass für die Rückfrage gar nicht erst.
 
-- Regelwechsel-Kosten (Kostenart 6): TAB-Stichtage, die neue Fassung der VDE-AR-N 4110 und die neue Fernwirk-Richtlinie haben feste Termine. Nur ein Projekt, das seinen Terminplan von Beginn an gegen diese Stichtage prüft, kann sie einhalten. Wer erst spät einsteigt, kann verpasste Stichtage nicht mehr rückgängig machen, sondern muss nach den dann geltenden, oft strengeren Anforderungen nachrüsten.
+- Regelwechsel-Kosten (Kostenart 6): Die TAB-Mittelspannung 2.1 der Bayernwerk Netz GmbH und die Netzrichtlinie N11-14.833-DE-BAGE zur Fernwirktechnik gelten seit dem 15.12.2026, die VDE-AR-N 4110:2027-01 ab dem 1. Januar 2027 - jeder dieser Stichtage hat feste Übergangsregeln. Nur ein Projekt, das seinen Terminplan von Beginn an gegen diese Stichtage prüft, kann sie einhalten. Wer erst spät einsteigt, kann verpasste Stichtage nicht mehr rückgängig machen, sondern muss nach den dann geltenden, oft strengeren Anforderungen nachrüsten.
 
 - Vertragliche Folgekosten (Kostenart 3): Ein realistischer Terminplan gegenüber Investoren und Stromabnehmern lässt sich nur aufstellen, wenn die Netzanschluss-Fristenkette von Anfang an bekannt ist.
 
@@ -551,7 +551,7 @@ Wenn Sie klären wollen, ab welchem Punkt Ihr Projekt steht und welche Entscheid
 
 ## Methodik dieses Beitrags
 
-Eine feste Ersparnis in Euro wird bewusst nicht genannt: Dafür müsste dasselbe Projekt einmal früh und einmal spät koordiniert werden, einen solchen Vergleich liefert kein reales Projekt. Die Größenordnung stammt aus der offen deklarierten Modellrechnung (10.000 kWp, 1.000 kWh pro kWp und Jahr, 6 Cent pro kWh, rund 11.500 € pro Woche; bei 100 MW rund 115.000 € pro Woche). Der zeitliche Ablauf stützt sich auf die VDE-AR-N 4110:2023-09 (t1 = 0 mit der Anmeldung). Der geschilderte Praxisfall ist ein Einzelfall aus der Projektpraxis des Fachautors und keine statistische Auswertung.
+Eine feste Ersparnis in Euro wird bewusst nicht genannt: Dafür müsste dasselbe Projekt einmal früh und einmal spät koordiniert werden, einen solchen Vergleich liefert kein reales Projekt. Die Größenordnung stammt aus der offen deklarierten Modellrechnung (10.000 kWp, 1.000 kWh pro kWp und Jahr, 6 Cent pro kWh, rund 11.500 € pro Woche; bei 100 MW rund 115.000 € pro Woche). Der zeitliche Ablauf stützt sich auf die VDE-AR-N 4110:2023-09 (t1 = 0 mit der Anmeldung); am 1. Januar 2027 tritt die VDE-AR-N 4110:2027-01 in Kraft. Der geschilderte Praxisfall ist ein Einzelfall aus der Projektpraxis des Fachautors und keine statistische Auswertung.
 
 ## Zum Mitnehmen: Checkliste - Was hängt bei Ihrem Projekt vom Zeitpunkt der Einbindung ab?
 
@@ -589,7 +589,7 @@ Ja. Der Beitrag "Lohnt sich ein Netzanschlusskoordinator wirtschaftlich?" beantw
 
 Nein. Anlagenzertifikat und Konformitätserklärung werden ausschließlich von unabhängigen, akkreditierten Zertifizierungsstellen ausgestellt. MGI übernimmt die technische Gesamtkoordination und bereitet die Unterlagen so auf, dass die Zertifizierungsstelle ohne Rückfragen ausstellen kann.
 
-Fachautor: Rudjer Mardjonovic, Elektrotechnikermeister, DAS Energiewirtschaft, MBA-Student Energiewirtschaft, geschäftsführender Inhaber von Mardjonovic grid integration GmbH & Co. KG (MGI) · Letzte fachliche Prüfung: September 2026 · Bei der Erstellung wurden KI-Werkzeuge unterstützend eingesetzt; die fachliche Prüfung sowie die redaktionelle Verantwortung liegen beim Fachautor.
+Fachautor: Rudjer Mardjonovic, Elektrotechnikermeister, DAS Energiewirtschaft, MBA-Student Energiewirtschaft, geschäftsführender Inhaber von Mardjonovic grid integration GmbH & Co. KG (MGI) · Letzte fachliche Prüfung: Dezember 2026 · Bei der Erstellung wurden KI-Werkzeuge unterstützend eingesetzt; die fachliche Prüfung sowie die redaktionelle Verantwortung liegen beim Fachautor.
 
 ## 10. Häufige Fragen (FAQ)
 
@@ -609,7 +609,7 @@ F: Kam es in MGI-Projekten schon zu Abschaltungen wegen versäumter Fristen?
 A: Nein. In den von MGI begleiteten Projekten kam es bislang zu keiner einzigen Abschaltung wegen versäumter Nachweisfristen (Unternehmensangabe). Ein Sanierungsfall betraf einen Industriekunden, dessen Betriebserlaubnis bereits vor der Übernahme durch MGI entzogen worden war; die Anlage wurde wieder ans Netz gebracht und ist vollständig konform.
 
 F: Ab welcher Anlagengröße lohnt sich die Koordination?
-A: Projektfokus von MGI sind Mischanlagen ab 135 kW und reine Einspeiseanlagen ab 1 MW. Ab 135 kW beginnt am Mittelspannungsnetz das Nachweisverfahren mit Anlagenzertifikat nach VDE-AR-N 4110 (Anlagenzertifikat B für 135 bis 950 kW, Anlagenzertifikat A darüber).
+A: Projektfokus von MGI sind Mischanlagen ab 135 kW und reine Einspeiseanlagen ab 1 MW. Ab 135 kW gelten am Mittelspannungsnetz die Anforderungen der VDE-AR-N 4110; ein Anlagenzertifikat ist nach § 2 Abs. 4 NELEV erst erforderlich, wenn die Einspeiseleistung 270 kW oder die installierte Leistung 500 kW übersteigt.
 
 F: Wie startet die Zusammenarbeit?
 A: Mit einem telefonischen Erstgespräch von maximal 30 Minuten (+49 8624 823373-0). Danach erhält der Interessent kurzfristig ein projektspezifisches Angebot mit klar definiertem Leistungsumfang.
