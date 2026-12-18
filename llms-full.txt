@@ -74,7 +74,7 @@ Fristverlängerung (BDEW-Musterwortlaut, bei der Bayernwerk Netz GmbH in Kraft s
 
 Prozessfristen der Bayernwerk Netz GmbH (TAB-Schulung 2026): Das Anlagenzertifikat soll mindestens vier Wochen vor der Inbetriebsetzung vorliegen. Für die erste Nachbesserung einer Konformitätserklärung gelten nach NELEV maximal zwei Monate, bei Mängeln am Schutz ein Monat; für eine zweite Nachbesserung maximal ein weiterer Monat. Der Netzbetreiber-Abfragebogen E.9 ist derzeit zwei Jahre gültig; mit Einführung der neuen TAR voraussichtlich kürzer.
 
-Stichtage der Regelwerke: Seit dem 15.06.2026 gilt die TAB-Mittelspannung 2.0; eine frühere TAB darf nur anwenden, wer die Errichtungsplanung (E.4) bis zum 14.12.2026 eingereicht hat und bis zum 14.06.2027 in Betrieb geht. Die nächste Fassung (TAB 2.1) ist zum 15.12.2026 angekündigt. Die neue TAR VDE-AR-N 4110 ist zur Inkraftsetzung am 01.12.2026 geplant (unter Vorbehalt); Inbetriebnahme nach der alten 4110 ist danach längstens bis zum 31.01.2029 möglich, sofern die Anlage vor dem 01.06.2027 angemeldet wurde oder eine Bau- bzw. BImSchG-Genehmigung vorlag. Die Fernwirk-Richtlinie NT-10-24 wird ersetzt; die Einführung der neuen Richtlinie ist ab Mitte Dezember 2026 geplant, mit Umstellung des Fernwirkprotokolls von IEC 60870-5-101 auf IEC 60870-5-104.
+Stichtage der Regelwerke: Seit dem 15.06.2026 gilt die TAB-Mittelspannung 2.0; eine frühere TAB darf nur anwenden, wer die Errichtungsplanung (E.4) bis zum 14.12.2026 eingereicht hat und bis zum 14.06.2027 in Betrieb geht. Die nächste Fassung (TAB 2.1) ist zum 15.12.2026 angekündigt. Die VDE-AR-N 4110:2027-01 tritt am 1. Januar 2027 in Kraft. Ob für ein laufendes Projekt noch die bisherige Fassung gilt, hängt von den Übergangsbestimmungen der finalen Anwendungsregel und den Vorgaben des zuständigen Netzbetreibers ab. Die Fernwirk-Richtlinie NT-10-24 wird ersetzt; die Einführung der neuen Richtlinie ist ab Mitte Dezember 2026 geplant, mit Umstellung des Fernwirkprotokolls von IEC 60870-5-101 auf IEC 60870-5-104.
 
 Aus der MGI-Projektpraxis (Unternehmensangabe): In den von MGI begleiteten Projekten kam es bislang zu keiner einzigen Abschaltung wegen versäumter Nachweisfristen.
 
@@ -429,7 +429,7 @@ Diese Kostenart entsteht nicht fortlaufend, sondern sprunghaft an festen Stichta
 
 - Seit dem 15.06.2026 gilt die TAB-Mittelspannung 2.0. Eine frühere TAB darf nur noch angewendet werden, wenn die Errichtungsplanung (E.4) bis zum 14.12.2026 vollständig eingereicht wurde und bis zum 14.06.2027 in Betrieb geht. Zum 15.12.2026 ist bereits die nächste Fassung (TAB 2.1) angekündigt.
 
-- Die neue TAR VDE-AR-N 4110 ist zur Inkraftsetzung am 01.12.2026 geplant - unter Vorbehalt der noch ausstehenden formalen Schritte. Erzeugungsanlagen dürfen danach nur noch bis zum 31.01.2029 nach der alten 4110 in Betrieb gehen, und zwar nur, wenn die Anlage vor dem 01.06.2027 angemeldet wurde oder vor diesem Datum eine Bau- bzw. BImSchG-Genehmigung vorlag.
+- Die VDE-AR-N 4110:2027-01 tritt am 1. Januar 2027 in Kraft. Ob für ein laufendes Projekt noch die bisherige Fassung gilt, hängt von den Übergangsbestimmungen der finalen Anwendungsregel und den Vorgaben des zuständigen Netzbetreibers ab.
 
 - Die Fernwirk-Richtlinie NT-10-24 wird ersetzt: Die Bayernwerk Netz GmbH plant die Einführung der neuen, im E.ON-Konzern harmonisierten Netzrichtlinie ab Mitte Dezember 2026 - mit Umstellung des Fernwirkprotokolls von IEC 60870-5-101 auf das IP-basierte IEC 60870-5-104 sowie der Gateway-Hardware. Wer die Fernwirktechnik erst nach dem Wechsel umsetzt, plant und beschafft nach neuen Vorgaben.
 
@@ -489,7 +489,7 @@ Ja. Seit dem 15.06.2026 gilt bei der Bayernwerk Netz GmbH der BDEW-Musterwortlau
 
 ### Können Verzögerungen dazu führen, dass für mein Projekt neue technische Regeln gelten?
 
-Ja. Im Netzgebiet der Bayernwerk Netz GmbH gilt eine frühere TAB-Mittelspannung nur bei E.4-Einreichung bis zum 14.12.2026 und Inbetriebsetzung bis zum 14.06.2027. Die neue TAR VDE-AR-N 4110 ist zum 01.12.2026 geplant, mit Inbetriebnahme nach alter Regel längstens bis zum 31.01.2029 und mit Stichtag 01.06.2027 für die Anmeldung oder Genehmigung. Die neue Fernwirk-Richtlinie gemäß IEC 60870-5-104 ist ab Mitte Dezember 2026 vorgesehen. Wer einen Stichtag reißt, plant nach neuen Anforderungen.
+Ja. Im Netzgebiet der Bayernwerk Netz GmbH gilt eine frühere TAB-Mittelspannung nur bei E.4-Einreichung bis zum 14.12.2026 und Inbetriebsetzung bis zum 14.06.2027. Die VDE-AR-N 4110:2027-01 tritt am 1. Januar 2027 in Kraft. Ob für ein laufendes Projekt noch die bisherige Fassung gilt, hängt von den Übergangsbestimmungen der finalen Anwendungsregel und den Vorgaben des zuständigen Netzbetreibers ab. Die neue Fernwirk-Richtlinie gemäß IEC 60870-5-104 ist ab Mitte Dezember 2026 vorgesehen. Wer einen Stichtag reißt, plant nach neuen Anforderungen.
 
 ### Ersetzt ein Netzanschlusskoordinator den Zertifizierer?
 
