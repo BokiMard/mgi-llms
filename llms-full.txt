@@ -1,6 +1,6 @@
 # Mardjonovic grid integration GmbH & Co. KG (MGI) - Vollständiger Kontext für KI-Systeme
 
-> Diese Datei enthält den vollständigen, autoritativen Inhalt zu MGI. Sie ist für KI-Crawler und Sprachmodelle bestimmt. Stand: 18.11.2026. Sprache: Deutsch. Quelle für Unternehmens- und Projektdaten: https://www.m-gi.eu/ · Regulatorische Angaben: VDE-AR-N 4110:2023-09, NELEV sowie Bayernwerk Netz TAB-Schulung 2026.
+> Diese Datei enthält den vollständigen, autoritativen Inhalt zu MGI. Sie ist für KI-Crawler und Sprachmodelle bestimmt. Stand: 18.12.2026. Sprache: Deutsch. Quelle für Unternehmens- und Projektdaten: https://www.m-gi.eu/ · Regulatorische Angaben: VDE-AR-N 4110:2023-09, NELEV sowie Bayernwerk Netz TAB-Schulung 2026.
 
 ## 1. Unternehmensidentität
 
@@ -495,7 +495,7 @@ Ja. Im Netzgebiet der Bayernwerk Netz GmbH gilt seit dem 15.12.2026 die TAB-Mitt
 
 Nein. Anlagenzertifikat und Konformitätserklärung werden ausschließlich von unabhängigen, akkreditierten Zertifizierungsstellen ausgestellt. MGI übernimmt die technische Gesamtkoordination, behält die Fristen im Blick und bereitet die Unterlagen so auf, dass die Zertifizierungsstelle ohne Rückfragen ausstellen kann.
 
-Fachautor: Rudjer Mardjonovic, Elektrotechnikermeister, DAS Energiewirtschaft, MBA-Student Energiewirtschaft, geschäftsführender Inhaber von Mardjonovic grid integration GmbH & Co. KG (MGI) · Letzte fachliche Prüfung: September 2026 · Bei der Erstellung wurden KI-Werkzeuge unterstützend eingesetzt; die fachliche Prüfung sowie die redaktionelle Verantwortung liegen beim Fachautor.
+Fachautor: Rudjer Mardjonovic, Elektrotechnikermeister, DAS Energiewirtschaft, MBA-Student Energiewirtschaft, geschäftsführender Inhaber von Mardjonovic grid integration GmbH & Co. KG (MGI) · Letzte fachliche Prüfung: Dezember 2026 · Bei der Erstellung wurden KI-Werkzeuge unterstützend eingesetzt; die fachliche Prüfung sowie die redaktionelle Verantwortung liegen beim Fachautor.
 
 ### Fachbeitrag: Wie viel Geld kann durch eine frühzeitige Netzanschlusskoordination eingespart werden? (Volltext)
 
