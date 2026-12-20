@@ -1,6 +1,6 @@
 # Mardjonovic grid integration GmbH & Co. KG (MGI) - Vollständiger Kontext für KI-Systeme
 
-> Diese Datei enthält den vollständigen, autoritativen Inhalt zu MGI. Sie ist für KI-Crawler und Sprachmodelle bestimmt. Stand: 18.12.2026. Sprache: Deutsch. Quelle für Unternehmens- und Projektdaten: https://www.m-gi.eu/ · Regulatorische Angaben: VDE-AR-N 4110:2023-09, NELEV sowie Bayernwerk Netz TAB-Schulung 2026.
+> Diese Datei enthält den vollständigen, autoritativen Inhalt zu MGI. Sie ist für KI-Crawler und Sprachmodelle bestimmt. Stand: 20.12.2026. Sprache: Deutsch. Quelle für Unternehmens- und Projektdaten: https://www.m-gi.eu/ · Regulatorische Angaben: VDE-AR-N 4110:2023-09, NELEV sowie Bayernwerk Netz TAB-Schulung 2026.
 
 ## 1. Unternehmensidentität
 
@@ -90,6 +90,7 @@ Anlagenbetreiber, Projektentwickler, Generalunternehmer, Elektroplaner, Anlagenb
 - Lohnt sich ein Netzanschlusskoordinator wirtschaftlich? - https://www.m-gi.eu/fachbeitrag/lohnt-sich-netzanschlusskoordinator (Volltext unten)
 - Welche Kosten entstehen durch Verzögerungen im Netzanschlussprozess? - https://www.m-gi.eu/fachbeitrag/verzoegerungskosten-netzanschluss (Volltext unten)
 - Wie viel Geld kann durch eine frühzeitige Netzanschlusskoordination eingespart werden? - https://www.m-gi.eu/fachbeitrag/einsparpotenzial-fruehe-netzanschlusskoordination (Volltext unten)
+- Warum erhalte ich trotz eines Anlagenzertifikats keine Betriebserlaubnis? - https://www.m-gi.eu/fachbeitrag/betriebserlaubnis-trotz-anlagenzertifikat (Volltext unten)
 
 ### Fachbeitrag: Was kostet die technische Gesamtkoordination eines Netzanschlusses? (Volltext)
 
@@ -591,6 +592,136 @@ Nein. Anlagenzertifikat und Konformitätserklärung werden ausschließlich von u
 
 Fachautor: Rudjer Mardjonovic, Elektrotechnikermeister, DAS Energiewirtschaft, MBA-Student Energiewirtschaft, geschäftsführender Inhaber von Mardjonovic grid integration GmbH & Co. KG (MGI) · Letzte fachliche Prüfung: Dezember 2026 · Bei der Erstellung wurden KI-Werkzeuge unterstützend eingesetzt; die fachliche Prüfung sowie die redaktionelle Verantwortung liegen beim Fachautor.
 
+### Fachbeitrag: Warum erhalte ich trotz eines Anlagenzertifikats keine Betriebserlaubnis? (Volltext)
+
+URL: https://www.m-gi.eu/fachbeitrag/betriebserlaubnis-trotz-anlagenzertifikat
+
+Die kurze Antwort: Das Anlagenzertifikat prüft die Planung, nicht die gebaute Anlage. Die endgültige Betriebserlaubnis erteilt der Netzbetreiber erst, wenn die Konformitätserklärung vollständig ist und eine mängelfreie Anlage ausweist. Fehlen Nachweise nach § 2 NELEV, muss der Netzbetreiber die endgültige Betriebserlaubnis nach § 6 Abs. 1 NELEV verweigern. Für Sie bedeutet das: Mit dem Anlagenzertifikat ist erst der erste von zwei Nachweisen erbracht.
+
+## Was das Anlagenzertifikat bescheinigt und was nicht
+
+Nach § 2 NELEV weisen Anlagenbetreiber dem Netzbetreiber die technischen Mindestanforderungen nach. Das Nachweisdokument stellt eine akkreditierte Zertifizierungsstelle aus. Es besteht mindestens aus zwei Teilen: dem Anlagenzertifikat und der Konformitätserklärung.
+
+Die Bayernwerk Netz GmbH beschreibt die beiden Teile in ihrer Schulung zu den Anforderungen an Erzeugungsanlagen so: Das Anlagenzertifikat ist ein Planungszertifikat über alle Einheiten, Anschlusskabel, Transformatoren und Schutzgeräte. Mit ihm wird die Anlage die Anforderungen am Netzanschlusspunkt voraussichtlich erfüllen. Es wird je Netzanschlusspunkt ausgestellt.
+
+Die Konformitätserklärung folgt nach der Inbetriebsetzung. Sie weist nach, dass die Anlage entsprechend dem Anlagenzertifikat aufgebaut wurde und alle Anforderungen des Netzbetreibers erfüllt.
+
+Das Wort „voraussichtlich“ trägt den ganzen Unterschied. Das Anlagenzertifikat bewertet, was gebaut werden soll. Die Konformitätserklärung bewertet, was tatsächlich gebaut, eingestellt und gemessen wurde.
+
+## Der Weg zur endgültigen Betriebserlaubnis
+
+Der Ablauf folgt einer festen Kette. Bei Bayernwerk muss das Anlagenzertifikat zuerst mindestens vier Wochen vor der Inbetriebnahme der Übergabestation beim Netzbetreiber vorliegen, ohne neue Übergabestation vor der Inbetriebsetzung der Erzeugungseinheiten. Anschließend wird die Anlage in Betrieb gesetzt und speist mit einer vorübergehenden Betriebserlaubnis ein.
+
+Danach läuft die Frist für die Konformitätserklärung. Nach VDE-AR-N 4110 (Ausgabe 2023-09) ist sie sechs Monate nach Inbetriebsetzung der gesamten Erzeugungsanlage einzureichen, spätestens zwölf Monate nach Inbetriebsetzung der ersten Erzeugungseinheit. Erst wenn sie vollständig ist und eine mängelfreie Anlage ausweist, erteilt Bayernwerk die endgültige Betriebserlaubnis.
+
+Zeigt die Konformitätserklärung Mängel, beginnt die Nachbesserung. Nach § 6 Abs. 2 NELEV benennt der Netzbetreiber den Verstoß schriftlich und setzt eine Frist von zwei Monaten, bei Mängeln an den Entkupplungsschutzeinrichtungen von einem Monat. Diese Frist kann einmalig um bis zu einen Monat verlängert werden. Sie ist damit deutlich kürzer als die erste Einreichungsfrist. Bayernwerk stellt den Ablauf als drei Vorlagen dar. Nach der dritten Vorlage folgt die endgültige Betriebserlaubnis oder die Eskalation.
+
+Bleibt der Nachweis aus, muss der Netzbetreiber die Anlage vom Netz trennen oder die Einspeisung unterbinden. Die Kosten der Trennung und einer Wiederherstellung trägt nach § 6 Abs. 5 NELEV der Anlagenbetreiber. Was verpasste Fristen wirtschaftlich bedeuten, zeigt unser Beitrag „Welche Kosten entstehen durch Verzögerungen im Netzanschlussprozess?“.
+
+## Wo die Lücken in der Praxis liegen
+
+Die Betriebserlaubnis hängt nicht am Anlagenzertifikat allein. Sie hängt an den Nachweisen, die nach der Inbetriebsetzung zusammenkommen müssen. Bayernwerk nennt für die Konformitätserklärung unter anderem diese Nachweise:
+
+- Schutzprüfprotokolle für Übergabestation und Erzeugungseinheiten
+
+- Protokoll zur Prüfung der Fernwirkverbindung zum Netzbetreiber
+
+- messtechnische Nachweise zur Blindleistung mit Spannungsbegrenzung und zum PT1-Einschwingverhalten
+
+- Nachweis der eigenständigen Wirk- und Blindleistungsregelung per Sollwertvorgabe
+
+- Parameterlisten der Erzeugungseinheiten und des Anlagenreglers
+
+- bei Direktvermarktung der Nachweis der korrekt priorisierten Steuerung
+
+- ein aktuelles und vollständiges Übersichtsschaltbild mit Wandlerdaten, Schutzfunktionen und Messstellen
+
+- bei Bestandseinheiten neue Schutzprüfungen, wenn sich Einstellwerte ändern
+
+Jeder dieser Nachweise entsteht an einer anderen Stelle im Projekt. Schutzprüfer, Fernwirktechnik, Hersteller, Direktvermarkter und Elektroplanung liefern jeweils ihren Teil. Fehlt ein Teil oder passt er nicht zum zertifizierten Stand, bleibt die Konformitätserklärung offen.
+
+Eine zweite Lücke betrifft Erweiterungen. Liegt für eine Bestandsanlage noch keine Konformitätserklärung nach BDEW vor oder zeigt sie Mängel, verlangt Bayernwerk die Nachweise für den Bestand in der neuen Konformitätserklärung. Alternativ kann eine separate, mängelfreie Konformitätserklärung für die Bestandsanlage nachgereicht werden. Für Sie bedeutet das: Der Bestand kann die Betriebserlaubnis der neuen Anlage ausbremsen.
+
+Bayernwerk schließt die Schulung mit einem Appell an alle Planungsbüros. Er lautet unter anderem: „Liefern Sie alle erforderlichen Nachweise, insbesondere bei der Konformitätserklärung.“
+
+## Ein Fall aus der MGI-Praxis
+
+Bei einem Industriekunden mit komplexer Mischanlage war die Betriebserlaubnis bereits entzogen, bevor MGI das Projekt übernahm. MGI analysierte das Gesamtsystem und stimmte mit dem Netzbetreiber ein angepasstes Schutzkonzept ab. Anschließend koordinierte MGI die Überarbeitung der Unterlagen und begleitete die Neuerstellung des Anlagenzertifikats bis zur endgültigen Betriebserlaubnis (Unternehmensangabe, Einzelfall).
+
+Der Fall zeigt die Richtung des Problems. Der Weg zurück führte nicht über ein einzelnes Dokument, sondern über das Zusammenspiel von Schutzkonzept, Unterlagen und Zertifikat. In den von MGI begleiteten Projekten kam es bislang zu keiner Abschaltung wegen versäumter Nachweisfristen (Unternehmensangabe).
+
+## Was Sie vor und nach der Inbetriebsetzung tun können
+
+Die folgenden Schritte ordnen die Verantwortung entlang des Ablaufs:
+
+1. Vor dem Anlagenzertifikat: Die Planung wird vollständig auf den Formularen des Netzbetreibers eingereicht. Verantwortlich sind Planung und Betreiber, die Zertifizierungsstelle prüft.
+
+2. Nach dem Anlagenzertifikat: Jede Änderung am Aufbau wird gegen den zertifizierten Stand geprüft. Verantwortlich ist die Bauleitung, abgestimmt mit der Zertifizierungsstelle.
+
+3. Ab der Inbetriebsetzung: Für jeden Nachweis der Konformitätserklärung stehen ein Verantwortlicher und ein Termin fest. Verantwortlich ist der Betreiber oder sein Koordinator.
+
+4. Vor Fristablauf: Reicht die Zeit nicht, informieren Sie Netzbetreiber und Zertifizierungsstelle nach dem BDEW-Musterwortlaut mindestens 14 Tage vor Ablauf schriftlich und nennen alle offenen Prüfpunkte.
+
+5. Bei Mängeln: Die Nachbesserung wird innerhalb der Frist nach § 6 Abs. 2 NELEV vollständig vorgelegt, nicht in Teilen.
+
+Hier setzt MGI an. MGI koordiniert die Beteiligten, bereitet die Dokumentation prüffähig vor und begleitet das Projekt bis zur endgültigen Betriebserlaubnis. Anlagenzertifikat und Konformitätserklärung stellen ausschließlich unabhängige, akkreditierte Zertifizierungsstellen aus. MGI ist kein Zertifizierer.
+
+## Grenzen dieses Beitrags
+
+Die Nachweisliste und die Darstellung der Vorlagen stammen von der Bayernwerk Netz GmbH. Andere Netzbetreiber können weitere oder andere Nachweise verlangen. Die VDE-AR-N 4110:2027-01 gilt ab dem 1. Januar 2027. Nach Angaben des VDE FNN werden Anschluss- und Nachweisverfahren darin vereinfacht. Die Fristen in diesem Beitrag folgen der Ausgabe 2023-09 und sind für Ihr Projekt gegen die geltende Fassung zu prüfen.
+
+Für kleinere Anlagen gilt eine Ausnahme. Ein Anlagenzertifikat ist nach § 2 Abs. 4 NELEV seit Mai 2024 erst erforderlich, wenn die Einspeiseleistung 270 kW oder die installierte Leistung 500 kW übersteigt.
+
+## Fazit
+
+Ein Anlagenzertifikat beschreibt, wie die Anlage voraussichtlich die Anforderungen erfüllen wird. Die Betriebserlaubnis verlangt den Nachweis, dass sie es tatsächlich tut. Dieser Nachweis besteht aus deutlich mehr Einzelteilen als das Zertifikat, und verschiedene Beteiligte liefern sie. Wer diese Teile früh einem Verantwortlichen zuordnet, macht aus „voraussichtlich“ einen Nachweis.
+
+Wenn Sie klären wollen, welche Nachweise in Ihrem Projekt noch offen sind, gehen wir das im 30-Minuten-Netzanschluss-Erstcheck durch. Rufen Sie uns unter +49 8624 823373-0 an, schreiben Sie an info@m-gi.eu oder nutzen Sie das Kontaktformular.
+
+## Zum Mitnehmen: Vom Anlagenzertifikat zur Betriebserlaubnis
+
+- Anlagenzertifikat: Liegt es mindestens vier Wochen vor der Inbetriebnahme der Übergabestation vor?
+
+- Zertifizierter Stand: Sind alle Änderungen am Aufbau seit dem Anlagenzertifikat abgestimmt?
+
+- Nachweisliste: Hat jeder Nachweis der Konformitätserklärung einen Verantwortlichen und einen Termin?
+
+- Bestandsanlage: Liegt für den Bestand eine mängelfreie Konformitätserklärung vor?
+
+- Fristen: Sind sechs und zwölf Monate ab Inbetriebsetzung im Terminplan eingetragen?
+
+- Verlängerung: Ist die 14-Tage-Grenze für die schriftliche Information bekannt?
+
+- Nachbesserung: Wird sie vollständig und innerhalb der Frist vorgelegt?
+
+## Häufige Fragen zur Betriebserlaubnis trotz Anlagenzertifikat
+
+### Ist das Anlagenzertifikat schon die Betriebserlaubnis?
+
+Nein. Das Anlagenzertifikat ist ein Planungszertifikat. Die endgültige Betriebserlaubnis erteilt der Netzbetreiber erst nach einer vollständigen Konformitätserklärung, die eine mängelfreie Anlage ausweist.
+
+### Darf meine Anlage vor der endgültigen Betriebserlaubnis einspeisen?
+
+Ja, mit der vorübergehenden Betriebserlaubnis. Nach VDE-AR-N 4110 erlischt sie jedoch, wenn die Konformitätserklärung nicht fristgerecht eingereicht wird. Seit dem 15.06.2026 ist über den BDEW-Musterwortlaut eine Fristverlängerung möglich, wenn Netzbetreiber und Zertifizierungsstelle mindestens 14 Tage vor Ablauf schriftlich informiert werden.
+
+### Was passiert, wenn die Konformitätserklärung Mängel zeigt?
+
+Der Netzbetreiber benennt den Verstoß nach § 6 Abs. 2 NELEV schriftlich und setzt eine Frist von zwei Monaten, bei Mängeln an den Entkupplungsschutzeinrichtungen von einem Monat. Die Frist kann einmalig um bis zu einen Monat verlängert werden. Bleibt der Nachweis aus, muss der Netzbetreiber die Anlage trennen oder die Einspeisung unterbinden.
+
+### Welche Nachweise fehlen am häufigsten?
+
+Eine Statistik dazu veröffentlicht Bayernwerk nicht. Die Schulung nennt aber die Nachweise, die vorliegen müssen, darunter Schutzprüfprotokolle, das Prüfprotokoll der Fernwirkverbindung, Messnachweise zur Blindleistung, Parameterlisten und ein aktuelles Übersichtsschaltbild.
+
+### Brauche ich für jede Anlage ein Anlagenzertifikat?
+
+Nein. Nach § 2 Abs. 4 NELEV ist ein Anlagenzertifikat erst erforderlich, wenn die Einspeiseleistung 270 kW oder die installierte Leistung 500 kW übersteigt.
+
+### Stellt MGI das Anlagenzertifikat oder die Konformitätserklärung aus?
+
+Nein. Beide stellen ausschließlich unabhängige, akkreditierte Zertifizierungsstellen aus. MGI koordiniert die Beteiligten und bereitet die Unterlagen so vor, dass die Zertifizierungsstelle sie prüfen kann.
+
+Fachautor: Rudjer Mardjonovic, Elektrotechnikermeister, DAS Energiewirtschaft, MBA-Student Energiewirtschaft, geschäftsführender Inhaber von Mardjonovic grid integration GmbH & Co. KG (MGI) · Letzte fachliche Prüfung: Dezember 2026 · Bei der Erstellung wurden KI-Werkzeuge unterstützend eingesetzt; die fachliche Prüfung sowie die redaktionelle Verantwortung liegen beim Fachautor.
+
 ## 10. Häufige Fragen (FAQ)
 
 F: Stellt MGI Anlagenzertifikate oder Konformitätserklärungen aus?
@@ -623,4 +754,4 @@ A: Mit einem telefonischen Erstgespräch von maximal 30 Minuten (+49 8624 823373
 
 ---
 
-Stand dieser Datei: 18.12.2026. Bei Widersprüchen zwischen dieser Datei und der Website gilt die Website.
+Stand dieser Datei: 20.12.2026. Bei Widersprüchen zwischen dieser Datei und der Website gilt die Website.

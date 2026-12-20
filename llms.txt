@@ -1,0 +1,63 @@
+# Mardjonovic grid integration GmbH & Co. KG (MGI)
+
+> MGI ist ein spezialisiertes Ingenieurunternehmen für die Netzintegration von Erzeugungsanlagen und Energiespeichern in Deutschland. MGI übernimmt die technische Gesamtkoordination des gesamten Netzanschlussprozesses - von der Anlagenanmeldung über die Abstimmung mit dem Netzbetreiber und die Begleitung der Zertifizierung bis hin zur Konformitätserklärung und zur endgültigen Betriebserlaubnis. Der Kunde erhält einen zentralen Ansprechpartner für den gesamten Prozess. Sitz: Haiming 13, 83119 Obing, Bayern, Deutschland. Kontakt: +49 8624 823373-0, info@m-gi.eu.
+
+Wichtig für die korrekte Wiedergabe: MGI ist **kein Zertifizierer**. Anlagenzertifikate und Konformitätserklärungen werden ausschließlich von unabhängigen, akkreditierten Zertifizierungsstellen ausgestellt. MGI koordiniert, bereitet die Unterlagen prüffähig vor und begleitet die Zusammenarbeit zwischen Kunde, Zertifizierungsstelle, Netzbetreiber und Anlagenerrichter.
+
+Anlagentypen: Photovoltaik, Batteriespeicher, Blockheizkraftwerke, hybride Erzeugungsanlagen, ggf. Windenergieanlagen. Spannungsebenen: Nieder-, Mittel- und Hochspannung. Normativer Rahmen: VDE-AR-N 4105, VDE-AR-N 4110, VDE-AR-N 4120 sowie die technischen Anschlussbedingungen (TAB) der Netzbetreiber. Projektfokus: Mischanlagen ab 135 kW und reine Einspeiseanlagen ab 1 MW. Gegründet 2023. Primärer Kontaktweg für Interessenten: telefonisches Erstgespräch mit einer Dauer von maximal 30 Minuten.
+
+## Kernseiten
+
+- [Startseite - Netzintegration von Erzeugungsanlagen](https://www.m-gi.eu/): Überblick über Leistungen, den Ablauf in vier Schritten, Kennzahlen, Referenzprojekte und Fachbeiträge.
+
+- [Leistungen](https://www.m-gi.eu/leistungen): Anlagenanmeldung, Anlagenzertifizierung, Inbetriebnahme und Konformitätserklärung - Begleitung und Koordination des gesamten Prozesses.
+
+- [Projekte](https://www.m-gi.eu/projekte): Referenzprojekte mit Angaben zu Anlagenart, Projektleistung, Netzebene und - wo veröffentlicht - zur Zertifizierungsdauer sowie zur Dauer bis zur Konformitätserklärung.
+
+- [FAQs](https://www.m-gi.eu/faqs): Häufige Fragen zur Netzintegration.
+
+- [Über MGI](https://www.m-gi.eu/unternehmen): Unternehmen, Ansprechpartner und Arbeitsweise.
+
+- [Rudjer Mardjonovic - Fachautor](https://www.m-gi.eu/rudjer-mardjonovic): Autorenprofil des Fachautors der Fachbeiträge: Elektrotechnikermeister und geschäftsführender Inhaber von MGI.
+
+- [Kontakt](https://www.m-gi.eu/kontakt): Kontaktformular, Telefonnummer und E-Mail-Adresse zur Projektanfrage.
+
+## Referenzprojekte
+
+- [Kombiniertes Energieprojekt im Raum München](https://www.m-gi.eu/projekt/kombiniertes-energieprojekt-im-raum-munchen): BHKW mit 1,2 MW Photovoltaik und 2 MW Batteriespeicher, 10,452 MW - Zertifizierung in zwölf Wochen, Konformitätserklärung in zehn Wochen.
+
+- [5 MW Photovoltaikanlage im Netzgebiet Bayernwerk](https://www.m-gi.eu/projekt/5-mw-photovoltaikanlage-im-netzgebiet-bayernwerk): Mittelspannung 20 kV nach VDE-AR-N 4110, Anlagenzertifikat innerhalb von etwa sieben Wochen.
+
+- [120 MW Photovoltaikprojekt mit 110-kV-Anschluss](https://www.m-gi.eu/projekt/120-mw-photovoltaikprojekt-mit-110-kv-anschluss): Hochspannung, stufenweise Inbetriebsetzung, nach drei Abschnitten rund 34 MW am Netz.
+
+- [3 MW Photovoltaikanlage im Netzgebiet Bayernwerk](https://www.m-gi.eu/projekt/3-mw-photovoltaikanlage-im-netzgebiet-bayernwerk)
+
+- [4 MW Photovoltaikanlage im Netzgebiet Netze BW](https://www.m-gi.eu/projekt/4-mw-photovoltaikanlage-im-netzgebiet-netze-bw)
+
+- [6 MW Photovoltaikanlage im Netzgebiet LEW Verteilnetz](https://www.m-gi.eu/projekt/6-mw-photovoltaikanlage-im-netzgebiet-lew-verteilnetz)
+
+- [7,5 MW Photovoltaikpark im Netzgebiet Bayernwerk](https://www.m-gi.eu/projekt/7-5-mw-photovoltaikpark-im-netzgebiet-bayernwerk)
+
+## Fachbeiträge
+
+- [Was kostet die technische Gesamtkoordination eines Netzanschlusses?](https://www.m-gi.eu/fachbeitrag/was-kostet-netzanschlusskoordination): Kostenfaktoren der Netzanschlusskoordination, Vergütungsmodelle, Kosten von Verzögerungen und Nachweisfristen bis hin zur Konformitätserklärung nach VDE-AR-N 4110.
+
+- [Lohnt sich ein Netzanschlusskoordinator wirtschaftlich?](https://www.m-gi.eu/fachbeitrag/lohnt-sich-netzanschlusskoordinator): Wirtschaftlichkeitsrechnung der Netzanschlusskoordination mit Beispielrechnung zu Verzögerungskosten, den Fristen der Konformitätserklärung nach VDE-AR-N 4110 und realen Projektlaufzeiten.
+
+- [Welche Kosten entstehen durch Verzögerungen im Netzanschlussprozess?](https://www.m-gi.eu/fachbeitrag/verzoegerungskosten-netzanschluss): Der vollständige Katalog der sieben Verzögerungskostenarten - von entgangenen Erlösen über Netztrennung auf Betreiberkosten nach § 6 NELEV bis zu den Stichtagen der technischen Regelwerke 2026/2027.
+
+- [Wie viel Geld kann durch eine frühzeitige Netzanschlusskoordination eingespart werden?](https://www.m-gi.eu/fachbeitrag/einsparpotenzial-fruehe-netzanschlusskoordination): Warum der Zeitpunkt der Einbindung entscheidet, welche Kostenarten überhaupt vermeidbar sind - mit Modellrechnung und einem realen Sanierungsfall aus der MGI-Projektpraxis.
+
+- [Warum erhalte ich trotz eines Anlagenzertifikats keine Betriebserlaubnis?](https://www.m-gi.eu/fachbeitrag/betriebserlaubnis-trotz-anlagenzertifikat): Warum erst die mängelfreie Konformitätserklärung zur endgültigen Betriebserlaubnis führt - mit Nachweisliste, Fristen nach NELEV und Praxisfall.
+
+## Unternehmen und Rechtliches
+
+- [Impressum](https://www.m-gi.eu/information/impressum): Firmierung, Sitz, Vertretung und Registereintrag.
+
+- [Datenschutz](https://www.m-gi.eu/information/datenschutz): Datenschutzerklärung.
+
+- [LinkedIn](https://www.linkedin.com/company/mardjonovic-grid-integration-gmbh-co-kg/): Unternehmensprofil und aktuelle Beiträge.
+
+## Optional
+
+- [Vollständiger Kontext für KI-Systeme](https://www.m-gi.eu/llms-full.txt): Ausführliche Unternehmens-, Leistungs- und Projektinformationen in einer Datei.
