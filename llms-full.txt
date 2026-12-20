@@ -90,7 +90,7 @@ Anlagenbetreiber, Projektentwickler, Generalunternehmer, Elektroplaner, Anlagenb
 - Lohnt sich ein Netzanschlusskoordinator wirtschaftlich? - https://www.m-gi.eu/fachbeitrag/lohnt-sich-netzanschlusskoordinator (Volltext unten)
 - Welche Kosten entstehen durch Verzögerungen im Netzanschlussprozess? - https://www.m-gi.eu/fachbeitrag/verzoegerungskosten-netzanschluss (Volltext unten)
 - Wie viel Geld kann durch eine frühzeitige Netzanschlusskoordination eingespart werden? - https://www.m-gi.eu/fachbeitrag/einsparpotenzial-fruehe-netzanschlusskoordination (Volltext unten)
-- Warum erhalte ich trotz eines Anlagenzertifikats keine Betriebserlaubnis? - https://www.m-gi.eu/fachbeitrag/betriebserlaubnis-trotz-anlagenzertifikat (Volltext unten)
+- Warum erhalte ich trotz eines Anlagenzertifikats keine Betriebserlaubnis? - https://www.m-gi.eu/fachbeitrag/keine-betriebserlaubnis-trotz-anlagenzertifikat (Volltext unten)
 
 ### Fachbeitrag: Was kostet die technische Gesamtkoordination eines Netzanschlusses? (Volltext)
 
@@ -594,7 +594,7 @@ Fachautor: Rudjer Mardjonovic, Elektrotechnikermeister, DAS Energiewirtschaft, M
 
 ### Fachbeitrag: Warum erhalte ich trotz eines Anlagenzertifikats keine Betriebserlaubnis? (Volltext)
 
-URL: https://www.m-gi.eu/fachbeitrag/betriebserlaubnis-trotz-anlagenzertifikat
+URL: https://www.m-gi.eu/fachbeitrag/keine-betriebserlaubnis-trotz-anlagenzertifikat
 
 Die kurze Antwort: Das Anlagenzertifikat prüft die Planung, nicht die gebaute Anlage. Die endgültige Betriebserlaubnis erteilt der Netzbetreiber erst, wenn die Konformitätserklärung vollständig ist und eine mängelfreie Anlage ausweist. Fehlen Nachweise nach § 2 NELEV, muss der Netzbetreiber die endgültige Betriebserlaubnis nach § 6 Abs. 1 NELEV verweigern. Für Sie bedeutet das: Mit dem Anlagenzertifikat ist erst der erste von zwei Nachweisen erbracht.
 

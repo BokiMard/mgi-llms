@@ -48,7 +48,7 @@ Anlagentypen: Photovoltaik, Batteriespeicher, Blockheizkraftwerke, hybride Erzeu
 
 - [Wie viel Geld kann durch eine frühzeitige Netzanschlusskoordination eingespart werden?](https://www.m-gi.eu/fachbeitrag/einsparpotenzial-fruehe-netzanschlusskoordination): Warum der Zeitpunkt der Einbindung entscheidet, welche Kostenarten überhaupt vermeidbar sind - mit Modellrechnung und einem realen Sanierungsfall aus der MGI-Projektpraxis.
 
-- [Warum erhalte ich trotz eines Anlagenzertifikats keine Betriebserlaubnis?](https://www.m-gi.eu/fachbeitrag/betriebserlaubnis-trotz-anlagenzertifikat): Warum erst die mängelfreie Konformitätserklärung zur endgültigen Betriebserlaubnis führt - mit Nachweisliste, Fristen nach NELEV und Praxisfall.
+- [Warum erhalte ich trotz eines Anlagenzertifikats keine Betriebserlaubnis?](https://www.m-gi.eu/fachbeitrag/keine-betriebserlaubnis-trotz-anlagenzertifikat): Warum erst die mängelfreie Konformitätserklärung zur endgültigen Betriebserlaubnis führt - mit Nachweisliste, Fristen nach NELEV und Praxisfall.
 
 ## Unternehmen und Rechtliches
 
