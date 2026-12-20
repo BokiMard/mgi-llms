@@ -50,6 +50,8 @@ Anlagentypen: Photovoltaik, Batteriespeicher, Blockheizkraftwerke, hybride Erzeu
 
 - [Warum erhalte ich trotz eines Anlagenzertifikats keine Betriebserlaubnis?](https://www.m-gi.eu/fachbeitrag/keine-betriebserlaubnis-trotz-anlagenzertifikat): Warum erst die mängelfreie Konformitätserklärung zur endgültigen Betriebserlaubnis führt - mit Nachweisliste, Fristen nach NELEV und Praxisfall.
 
+- [Warum verzögert sich mein Netzanschluss?](https://www.m-gi.eu/fachbeitrag/warum-verzoegert-sich-mein-netzanschluss): Wann die Acht-Wochen-Frist nach § 8 EEG beginnt, wie nachträgliche Planungsänderungen Unterlagen kippen, warum Nachweise den Bautermin bestimmen und welche Stichtage 2026/2027 gelten - mit Prüffragen.
+
 ## Unternehmen und Rechtliches
 
 - [Impressum](https://www.m-gi.eu/information/impressum): Firmierung, Sitz, Vertretung und Registereintrag.

@@ -91,6 +91,7 @@ Anlagenbetreiber, Projektentwickler, Generalunternehmer, Elektroplaner, Anlagenb
 - Welche Kosten entstehen durch Verzögerungen im Netzanschlussprozess? - https://www.m-gi.eu/fachbeitrag/verzoegerungskosten-netzanschluss (Volltext unten)
 - Wie viel Geld kann durch eine frühzeitige Netzanschlusskoordination eingespart werden? - https://www.m-gi.eu/fachbeitrag/einsparpotenzial-fruehe-netzanschlusskoordination (Volltext unten)
 - Warum erhalte ich trotz eines Anlagenzertifikats keine Betriebserlaubnis? - https://www.m-gi.eu/fachbeitrag/keine-betriebserlaubnis-trotz-anlagenzertifikat (Volltext unten)
+- Warum verzögert sich mein Netzanschluss? - https://www.m-gi.eu/fachbeitrag/warum-verzoegert-sich-mein-netzanschluss (Volltext unten)
 
 ### Fachbeitrag: Was kostet die technische Gesamtkoordination eines Netzanschlusses? (Volltext)
 
@@ -719,6 +720,111 @@ Nein. Nach § 2 Abs. 4 NELEV ist ein Anlagenzertifikat erst erforderlich, wenn d
 ### Stellt MGI das Anlagenzertifikat oder die Konformitätserklärung aus?
 
 Nein. Beide stellen ausschließlich unabhängige, akkreditierte Zertifizierungsstellen aus. MGI koordiniert die Beteiligten und bereitet die Unterlagen so vor, dass die Zertifizierungsstelle sie prüfen kann.
+
+Fachautor: Rudjer Mardjonovic, Elektrotechnikermeister, DAS Energiewirtschaft, MBA-Student Energiewirtschaft, geschäftsführender Inhaber von Mardjonovic grid integration GmbH & Co. KG (MGI) · Letzte fachliche Prüfung: Dezember 2026 · Bei der Erstellung wurden KI-Werkzeuge unterstützend eingesetzt; die fachliche Prüfung sowie die redaktionelle Verantwortung liegen beim Fachautor.
+
+### Fachbeitrag: Warum verzögert sich mein Netzanschluss? (Volltext)
+
+URL: https://www.m-gi.eu/fachbeitrag/warum-verzoegert-sich-mein-netzanschluss
+
+Die kurze Antwort: Auf der Projektseite gibt es vier Stellen, an denen sich ein Netzanschluss verzögern kann. Die Frist des Netzbetreibers läuft erst, wenn alle erforderlichen Informationen vorliegen. Planungsdaten ändern sich nach dem Antrag, und Anträge und Verträge müssen nachziehen. Nachweise und Bautermine passen nicht zueinander. Oder das Regelwerk ändert sich, während das Projekt läuft. Dazu kommt der Netzausbau, auf den Sie wenig Einfluss haben. Für Sie bedeutet das: Die ersten vier Stellen liegen auf der Projektseite und lassen sich dort steuern.
+
+## Wann die Frist des Netzbetreibers beginnt
+
+Für Anlagen nach dem EEG regelt § 8 EEG den Ablauf. Nach dem Anschlussbegehren übermittelt der Netzbetreiber unverzüglich einen genauen Zeitplan. Darin stehen die Arbeitsschritte und die Informationen, die er vom Anschlussbegehrenden braucht (§ 8 Abs. 5 EEG).
+
+Erst danach beginnt die eigentliche Frist. Spätestens acht Wochen nach Eingang der erforderlichen Informationen teilt der Netzbetreiber das Ergebnis seiner Netzverträglichkeitsprüfung mit (§ 8 Abs. 6 EEG). Dazu gehören ein Zeitplan für den Anschluss, der Verknüpfungspunkt und ein detaillierter Kostenvoranschlag.
+
+Der entscheidende Punkt steckt im Wort „erforderlich“. Fehlt eine Angabe, beginnen die acht Wochen nicht. Jede Rückfrage verschiebt also den Start der Prüfung. In der Praxis erwarten Netzbetreiber zudem ihre eigenen Vordrucke. Die Bayernwerk Netz GmbH bittet ausdrücklich darum, ihre aktuellen Formulare statt der Vordrucke aus dem Anhang der VDE-AR-N 4110 zu verwenden und das E.8 digital auszufüllen.
+
+## Wenn sich Planungsdaten nachträglich ändern
+
+Der Netzbetreiber prüft mit den Daten, die er beim Antrag bekommt. Ändern sich diese Daten später, passt sein Ergebnis nicht mehr zum Projekt. Bayernwerk zeigt das in seiner Schulung zu den Anforderungen an Erzeugungsanlagen an einem konkreten Fall.
+
+Bei vielen Erzeugungseinheiten hängt die maximale Wirkleistung von der Spannung ab. Bei 90 Prozent der Nennspannung liefern sie weniger als bei voller Spannung. Wird der Antrag mit der Leistung bei voller Spannung gestellt, ermittelt das spätere Anlagenzertifikat eine kleinere Leistung. Im Beispiel der Schulung liegt sie 15 Prozent niedriger.
+
+Die Folgen nennt Bayernwerk selbst. Der Netzanschlusspunkt liegt womöglich weiter entfernt als notwendig. E.8, E.9 und Netzanschlussvertrag passen nicht mehr zur neuen Leistung, und ihre Anpassung ist sehr aufwendig.
+
+Bayernwerk empfiehlt deshalb, schon im Antrag die reduzierte Leistung für den quasistationären Betrieb anzugeben, etwa aus der ZEREZ-Datenbank. Dann berücksichtigt der Netzbetreiber diesen Wert bei Netzanschlusspunkt, E.9 und Netzanschlussvertrag. Dasselbe Muster gilt für jede spätere Änderung an Leistung, Einheitentyp oder Schutzkonzept. Für Sie bedeutet das: Ein richtiger Wert im ersten Antrag erspart eine zweite Runde.
+
+## Wenn Nachweise und Bautermine nicht zusammenpassen
+
+In der Mittelspannung hängt der Termin der Inbetriebnahme an Nachweisen. Bei Bayernwerk muss das Anlagenzertifikat mindestens vier Wochen vor der Inbetriebnahme der Übergabestation vorliegen. Ohne neue Übergabestation muss es vor der Inbetriebsetzung der Erzeugungseinheiten vorliegen. Die Station kann also fertig sein und trotzdem warten.
+
+Die Dauer eines Anlagenzertifikats hängt auch an der Vollständigkeit der Unterlagen. In einem MGI-Projekt stellte die Zertifizierungsstelle das Anlagenzertifikat innerhalb von 6 Tagen aus, nachdem die Unterlagen vollständig und prüffähig vorlagen (Unternehmensangabe, Einzelfall). Bei einer 5-MW-Photovoltaikanlage im Netzgebiet Bayernwerk lag es nach etwa sieben Wochen vor.
+
+Nach der Inbetriebsetzung wiederholt sich das Muster bei der Konformitätserklärung. Warum das Anlagenzertifikat allein noch keine Betriebserlaubnis bringt, erklärt unser Beitrag „Warum erhalte ich trotz eines Anlagenzertifikats keine Betriebserlaubnis?“.
+
+## Wenn sich das Regelwerk während des Projekts ändert
+
+Ein Netzanschlussprojekt kann mitten in eine Änderung des Regelwerks laufen. Bei Bayernwerk gilt seit dem 15.12.2026 die TAB-Mittelspannung 2.1. Die bisher abgestimmte TAB darf nur anwenden, wer die Errichtungsplanung (E.4) bis zum 14.12.2026 vollständig eingereicht hat. Am 1. Januar 2027 tritt außerdem die VDE-AR-N 4110:2027-01 in Kraft.
+
+Ob ein laufendes Projekt noch nach der bisherigen Fassung weiterläuft, hängt von den Übergangsbestimmungen und den Vorgaben des Netzbetreibers ab. Wer einen Stichtag knapp verpasst, plant im ungünstigen Fall Teile der Anlage neu. Für Sie bedeutet das: Stichtage gehören in den Terminplan wie Liefertermine.
+
+## Was auf der Netzseite liegt
+
+Nicht jede Verzögerung lässt sich auf der Projektseite lösen. Reicht die Kapazität im Netz nicht, bleibt der Netzbetreiber nach § 8 Abs. 4 EEG trotzdem zum Anschluss verpflichtet. Die Pflicht gilt auch dann, wenn die Abnahme erst durch Optimierung, Verstärkung oder Ausbau des Netzes möglich wird. Der Zeitpunkt des Anschlusses hängt dann am Netzausbau.
+
+Für reine Batteriespeicher gilt ein anderer Rahmen. Ihr Anschluss richtet sich nach § 17 EnWG, der keine festen Bearbeitungsfristen nennt. Der Netzanschlussvorrang aus EEG und KWKG gilt nach § 17 Abs. 2a EnWG nicht gegenüber Energiespeicheranlagen.
+
+Auch hier bleibt Spielraum. Wer den Zeitplan des Netzbetreibers früh anfordert und im eigenen Terminplan führt, plant mit realen Terminen statt mit Annahmen.
+
+## Wie Sie die Ursache in Ihrem Projekt finden
+
+Ordnen Sie die Verzögerung zuerst einer der Stellen zu. Danach steht fest, wer jetzt handeln muss:
+
+1. Anschlussbegehren: Liegt der Zeitplan nach § 8 Abs. 5 EEG vor, und sind alle darin geforderten Informationen geliefert? Verantwortlich ist der Anschlussbegehrende.
+2. Planungsdaten: Stimmen Leistung, Einheitentyp und Schutzkonzept im Antrag mit dem aktuellen Stand der Planung überein? Verantwortlich sind Planung und Betreiber.
+3. Nachweise: Ist der Termin für das Anlagenzertifikat vom Termin der Übergabestation rückwärts geplant? Verantwortlich ist der Betreiber oder sein Koordinator, die Zertifizierungsstelle prüft.
+4. Regelwerk: Ist geklärt, ob für Ihr Projekt die bisherige oder die neue Fassung von TAB und VDE-AR-N 4110 gilt? Verantwortlich ist die Planung, abgestimmt mit dem Netzbetreiber.
+5. Netzausbau: Liegt ein Zeitplan des Netzbetreibers für notwendige Ausbaumaßnahmen vor? Verantwortlich ist der Netzbetreiber.
+
+Hier setzt MGI an. MGI koordiniert die Beteiligten, bereitet die Dokumentation prüffähig vor und begleitet das Projekt bis zur endgültigen Betriebserlaubnis. Anlagenzertifikat und Konformitätserklärung stellen ausschließlich unabhängige, akkreditierte Zertifizierungsstellen aus. MGI ist kein Zertifizierer.
+
+## Grenzen dieses Beitrags
+
+Die Fristen aus § 8 EEG gelten für Anlagen zur Erzeugung von Strom aus erneuerbaren Energien und Grubengas. Das Beispiel zur Wirkleistung, die Vier-Wochen-Regel und die TAB-Stichtage stammen von der Bayernwerk Netz GmbH. Andere Netzbetreiber können andere Formulare, Abläufe und Stichtage haben. Was eine Verzögerung kostet, behandelt unser Beitrag „Welche Kosten entstehen durch Verzögerungen im Netzanschlussprozess?“.
+
+## Fazit
+
+Die vier Stellen in diesem Beitrag haben eines gemeinsam. Sie liegen an Übergaben: vom Antrag zur Netzprüfung, von der Planung zum Zertifikat, vom alten zum neuen Regelwerk. Wer weiß, an welcher Übergabe das eigene Projekt steht, weiß auch, wer jetzt handeln muss.
+
+Wenn Sie klären wollen, an welcher Stelle Ihr Projekt steht, gehen wir das im 30-Minuten-Netzanschluss-Erstcheck durch. Rufen Sie uns unter +49 8624 823373-0 an, schreiben Sie an info@m-gi.eu oder nutzen Sie das Kontaktformular.
+
+## Zum Mitnehmen: Sechs Fragen bei einem verzögerten Netzanschluss
+
+- Anschlussbegehren: Hat der Netzbetreiber alle Informationen aus seinem Zeitplan erhalten?
+- Acht Wochen: Wann hat die Frist für die Netzverträglichkeitsprüfung begonnen?
+- Planungsdaten: Entspricht die beantragte Leistung der Leistung im Anlagenzertifikat?
+- Anlagenzertifikat: Liegt es vier Wochen vor der Inbetriebnahme der Übergabestation vor?
+- Stichtage: Gilt für Ihr Projekt die bisherige oder die neue Fassung von TAB und VDE-AR-N 4110?
+- Netzausbau: Gibt es einen Zeitplan für notwendige Ausbaumaßnahmen?
+
+## Häufige Fragen zu Verzögerungen beim Netzanschluss
+
+### Wie lange darf die Netzverträglichkeitsprüfung dauern?
+
+Bei Anlagen nach dem EEG teilt der Netzbetreiber das Ergebnis spätestens acht Wochen nach Eingang der erforderlichen Informationen mit (§ 8 Abs. 6 EEG). Die Frist beginnt erst, wenn alle Informationen vorliegen, die er in seinem Zeitplan nach § 8 Abs. 5 EEG angefordert hat.
+
+### Muss der Netzbetreiber anschließen, wenn das Netz ausgebaut werden muss?
+
+Ja, bei Anlagen nach dem EEG. Nach § 8 Abs. 4 EEG besteht die Anschlusspflicht auch, wenn die Abnahme erst durch Optimierung, Verstärkung oder Ausbau des Netzes möglich wird. Der Zeitpunkt des Anschlusses hängt dann am Netzausbau.
+
+### Gelten diese Fristen auch für Batteriespeicher?
+
+Nicht unmittelbar. Reine Batteriespeicher werden nach § 17 EnWG angeschlossen, der keine festen Bearbeitungsfristen nennt. Der Netzanschlussvorrang aus EEG und KWKG gilt nach § 17 Abs. 2a EnWG nicht gegenüber Energiespeicheranlagen.
+
+### Warum muss ich Unterlagen nach dem Anlagenzertifikat noch einmal anpassen?
+
+Weil sich Planungsdaten geändert haben. Bayernwerk nennt das Beispiel einer spannungsabhängigen Wirkleistung. Ist die im Anlagenzertifikat ermittelte Leistung kleiner als beantragt, passen E.8, E.9 und Netzanschlussvertrag nicht mehr, und die Anpassung ist sehr aufwendig.
+
+### Wann muss das Anlagenzertifikat vorliegen?
+
+Bei der Bayernwerk Netz GmbH mindestens vier Wochen vor der Inbetriebnahme der Übergabestation. Ohne neue Übergabestation muss es vor der Inbetriebsetzung der Erzeugungseinheiten vorliegen.
+
+### Kann MGI die Fristen des Netzbetreibers verkürzen?
+
+Nein. MGI koordiniert die Beteiligten und bereitet die Unterlagen prüffähig vor, mit dem Ziel, dass Netzbetreiber und Zertifizierungsstelle ohne Rückfragen arbeiten können. Fristen des Netzbetreibers und den Netzausbau bestimmt MGI nicht.
 
 Fachautor: Rudjer Mardjonovic, Elektrotechnikermeister, DAS Energiewirtschaft, MBA-Student Energiewirtschaft, geschäftsführender Inhaber von Mardjonovic grid integration GmbH & Co. KG (MGI) · Letzte fachliche Prüfung: Dezember 2026 · Bei der Erstellung wurden KI-Werkzeuge unterstützend eingesetzt; die fachliche Prüfung sowie die redaktionelle Verantwortung liegen beim Fachautor.
 
