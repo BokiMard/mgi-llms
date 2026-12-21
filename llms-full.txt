@@ -93,6 +93,7 @@ Anlagenbetreiber, Projektentwickler, Generalunternehmer, Elektroplaner, Anlagenb
 - Wie viel Geld kann durch eine frühzeitige Netzanschlusskoordination eingespart werden? - https://www.m-gi.eu/fachbeitrag/einsparpotenzial-fruehe-netzanschlusskoordination (Volltext unten)
 - Warum erhalte ich trotz eines Anlagenzertifikats keine Betriebserlaubnis? - https://www.m-gi.eu/fachbeitrag/keine-betriebserlaubnis-trotz-anlagenzertifikat (Volltext unten)
 - Warum verzögert sich mein Netzanschluss? - https://www.m-gi.eu/fachbeitrag/warum-verzoegert-sich-mein-netzanschluss (Volltext unten)
+- Warum lehnt der Netzbetreiber meine Unterlagen ab? - https://www.m-gi.eu/fachbeitrag/warum-lehnt-der-netzbetreiber-meine-unterlagen-ab (Volltext unten)
 
 ### Fachbeitrag: Was kostet die technische Gesamtkoordination eines Netzanschlusses? (Volltext)
 
@@ -826,6 +827,112 @@ Bei der Bayernwerk Netz GmbH mindestens vier Wochen vor der Inbetriebnahme der �
 ### Kann MGI die Fristen des Netzbetreibers verkürzen?
 
 Nein. MGI koordiniert die Beteiligten und bereitet die Unterlagen prüffähig vor, mit dem Ziel, dass Netzbetreiber und Zertifizierungsstelle ohne Rückfragen arbeiten können. Fristen des Netzbetreibers und den Netzausbau bestimmt MGI nicht.
+
+Fachautor: Rudjer Mardjonovic, Elektrotechnikermeister, DAS Energiewirtschaft, MBA-Student Energiewirtschaft, geschäftsführender Inhaber von Mardjonovic grid integration GmbH & Co. KG (MGI) · Letzte fachliche Prüfung: Dezember 2026 · Bei der Erstellung wurden KI-Werkzeuge unterstützend eingesetzt; die fachliche Prüfung sowie die redaktionelle Verantwortung liegen beim Fachautor.
+
+### Fachbeitrag: Warum lehnt der Netzbetreiber meine Unterlagen ab? (Volltext)
+
+URL: https://www.m-gi.eu/fachbeitrag/warum-lehnt-der-netzbetreiber-meine-unterlagen-ab
+
+Die kurze Antwort: Meist lehnt der Netzbetreiber nicht das Projekt ab, sondern einen Stand der Unterlagen. Ein Formular fehlt oder ist veraltet. Angaben in zwei Dokumenten widersprechen sich. Ein Dokument ist abgelaufen, oder ein Nachweis zur Konformitätserklärung ist lückenhaft. Bei der Bayernwerk Netz GmbH heißt das in der Praxis Rückfrage, Nachforderung oder Bemängelung. Für Sie bedeutet das: Jede dieser Ursachen lässt sich vor dem Einreichen prüfen.
+
+## Was der Netzbetreiber prüft und was nicht
+
+Am Netzanschluss einer Erzeugungsanlage in der Mittelspannung prüfen zwei Stellen. Der Netzbetreiber prüft Antrag, Datenblätter, Errichtungsplanung und Nachweise auf seine Belange. Anlagenzertifikat und Konformitätserklärung stellt eine akkreditierte Zertifizierungsstelle aus. Das Nachweisdokument besteht nach § 2 Abs. 2a NELEV mindestens aus diesen beiden Teilen.
+
+Der Netzbetreiber prüft das Anlagenzertifikat zwar, übernimmt nach VDE-AR-N 4110 aber keine Haftung für dessen inhaltliche Richtigkeit. Für Einheitenzertifikate gilt seit der NELEV ein fester Weg. Der Netzbetreiber bekommt die Registrierungsnummer aus dem Register und darf die Angaben nicht auf anderem Wege verlangen (§ 4 Abs. 9 und 10 NELEV).
+
+Diese Arbeitsteilung erklärt viele Rückfragen. Wer weiß, wer welches Dokument prüft, schickt es an die richtige Stelle und im richtigen Stand.
+
+## Grund 1: Formular nicht aktuell oder unvollständig
+
+Die VDE-AR-N 4110 enthält Mustervordrucke von E.1 bis E.17. Der Antrag geht nach der Anwendungsregel aber in der Regel mit einem Vordruck des Netzbetreibers ein. Bayernwerk schreibt in seiner Schulung zu den Anforderungen an Erzeugungsanlagen ausdrücklich: „Verwenden Sie bitte immer die aktuellen Formulare der Bayernwerk Netz GmbH!“
+
+Der Grund ist einfach. In den Mustervordrucken fehlen oft Angaben, die der Netzbetreiber braucht, und das führt nach Aussage des Referenten immer wieder zu Rückfragen. Beim Datenblatt E.8 kommt hinzu, dass es nach seiner Erfahrung meistens fehlerhaft ausgefüllt wird. Bayernwerk bietet deshalb eine digitale Fassung an und bittet darum, das E.8 elektronisch auszufüllen.
+
+Zwei Regeln aus derselben Schulung verhindern weitere Runden. Es geht ein vollständiges E.8 für die Gesamtanlage an den Netzbetreiber, kein Teilstand. Bei Mischanlagen aus Photovoltaik, Speicher und Ladepunkten bildet das Formular den Fall nicht immer ab. Dann gehört der Hinweis „Mischanlage“ in das Bemerkungsfeld.
+
+## Grund 2: Angaben passen nicht zueinander
+
+Ein Dokument kann für sich richtig sein und trotzdem zurückkommen. Das passiert, wenn es einem anderen Dokument widerspricht. Bayernwerk nennt dafür in seiner Schulung mehrere Stellen.
+
+Die Summe PEmax im E.8 darf sich gegenüber dem Antrag nicht erhöhen. Ändern sich Anzahl oder Typ der Erzeugungseinheiten, ist Rücksprache mit dem Netzbetreiber erforderlich. Der Referent schildert einen Fall aus der Praxis. Ein Wechselrichter wurde gegen ein Modell mit höherem PEmax getauscht und gedrosselt betrieben. Der Netzbetreiber lehnte den Tausch trotzdem ab, weil das neue Gerät mehr Kurzschlussleistung liefert.
+
+Dasselbe Muster zeigt sich bei der Leistung im Anlagenzertifikat. Ermittelt das Zertifikat eine kleinere Wirkleistung als beantragt, passen E.8, E.9 und Netzanschlussvertrag nicht mehr. Wie es dazu kommt, beschreibt unser Beitrag „Warum verzögert sich mein Netzanschluss?“.
+
+Auch zwischen den Dokumenten des Netzbetreibers kann es haken. Bayernwerk versendet E.9, Schutzeinstellblatt und Netzanschlussvertrag deshalb gemeinsam, nachdem E.9 und Schutzeinstellblatt in einem Fall nicht zusammengepasst hatten. Für Sie bedeutet das: Gleichen Sie vor jeder Einreichung Leistung, Einheitentyp und Schutzwerte über alle Dokumente ab.
+
+## Grund 3: Ein Dokument ist nicht mehr gültig
+
+Einige Unterlagen gelten nur für eine bestimmte Zeit. Bei Bayernwerk muss der Netzbetreiber-Abfragebogen E.9 bei der Erstellung des Anlagenzertifikats gültig sein, derzeit zwei Jahre. Ist er abgelaufen, muss das Anlagenzertifikat im ungünstigsten Fall komplett neu erstellt werden. Außerdem gilt die TAB, die bei Ausstellung des E.9 in Kraft war.
+
+Für die Errichtungsplanung sieht die VDE-AR-N 4110 einen Sichtvermerk des Netzbetreibers vor. Dieser Vermerk gilt sechs Monate. Wer vor der Rückgabe der geprüften Errichtungsplanung mit dem Bau beginnt, trägt das Risiko zusätzlicher Aufwendungen selbst.
+
+Ein Projekt, das lange in der Planung steht, läuft also schnell über diese Fristen hinweg. Muss das Anlagenzertifikat neu erstellt werden, kostet das deutlich mehr Zeit als ein rechtzeitiger Blick auf das Datum. Für Sie bedeutet das: Gültigkeiten gehören in den Terminplan wie die Fristen des Netzbetreibers.
+
+## Grund 4: Nachweise zur Konformitätserklärung sind lückenhaft
+
+Nach der Inbetriebsetzung folgt die Konformitätserklärung. Die endgültige Betriebserlaubnis erteilt Bayernwerk nur, wenn die Konformitätserklärung vollständig ist und eine mängelfreie Erzeugungsanlage ausweist. Der Referent sagt dazu offen, dass Bayernwerk schon viele Konformitätserklärungen bemängeln musste.
+
+Zu den Nachweisen gehören unter anderem Schutzprüfprotokolle, das Prüfprotokoll der Fernwirkverbindung, Nachweise zur Blindleistung, Parameterlisten der Erzeugungseinheiten und des EZA-Reglers sowie ein aktuelles und vollständiges Übersichtsschaltbild. Die Schutzprüfprotokolle sollten nach der Empfehlung aus der Schulung mindestens vier Wochen vor der Inbetriebsetzung beim Netzbetreiber liegen, also deutlich früher als die zwei Wochen nach VDE-AR-N 4110. In diesen Protokollen stecken nach seiner Erfahrung immer wieder kleine Fehler.
+
+Bemängelt der Netzbetreiber die Konformitätserklärung, beginnt eine Kette von Nachbesserungen. Die erste Nachbesserung darf bei Bayernwerk höchstens zwei Monate dauern, bei Mängeln am Schutz einen Monat. Die zweite darf höchstens einen Monat dauern. Danach folgt die endgültige Betriebserlaubnis oder die Eskalation. Warum das Anlagenzertifikat allein noch keine Betriebserlaubnis bringt, erklärt unser Beitrag „Warum erhalte ich trotz eines Anlagenzertifikats keine Betriebserlaubnis?“.
+
+## Wie Sie eine Rückfrage beim nächsten Mal vermeiden
+
+Ordnen Sie jede Rückfrage zuerst einem der vier Gründe zu. Danach steht fest, wer jetzt handeln muss:
+
+1. Formular: Ist es der aktuelle Vordruck des Netzbetreibers, vollständig ausgefüllt und beim E.8 digital erstellt? Verantwortlich ist der Anschlussnehmer oder seine Planung.
+2. Abgleich: Stimmen die technischen Kerndaten in Antrag, E.8, E.9, Schutzeinstellblatt, Netzanschlussvertrag und Anlagenzertifikat überein? Verantwortlich sind Planung und Betreiber, das Zertifikat verantwortet die Zertifizierungsstelle.
+3. Gültigkeit: Ist das E.9 bei der Erstellung des Anlagenzertifikats noch gültig, und liegt der Sichtvermerk zur Errichtungsplanung vor? Verantwortlich ist der Betreiber oder sein Koordinator.
+4. Nachweise: Sind Schutzprüfprotokolle, Parameterlisten und Übersichtsschaltbild vollständig und auf dem aktuellen Stand? Verantwortlich sind Errichter und Betreiber, die Zertifizierungsstelle prüft.
+
+Hier setzt MGI an. MGI koordiniert die Beteiligten, bereitet die Dokumentation prüffähig vor und begleitet das Projekt bis zur endgültigen Betriebserlaubnis. Anlagenzertifikat und Konformitätserklärung stellen ausschließlich unabhängige, akkreditierte Zertifizierungsstellen aus. MGI ist kein Zertifizierer.
+
+## Grenzen dieses Beitrags
+
+Die Formularregeln, Gültigkeiten und Nachbesserungsfristen in diesem Beitrag stammen von der Bayernwerk Netz GmbH, Stand Schulung Juli 2026. Andere Netzbetreiber können andere Vordrucke, Abläufe und Fristen haben. Die VDE-AR-N 4110:2027-01 tritt am 1. Januar 2027 in Kraft. Ob sich dadurch Vordrucke oder Fristen ändern, prüfen wir nach Erscheinen der Einzelheiten. Warum die Zertifizierung selbst länger dauern kann, behandelt ein eigener Beitrag.
+
+## Fazit
+
+Eine Ablehnung beim Netzbetreiber trifft selten das Projekt, sondern fast immer einen Stand der Unterlagen. Die vier Gründe in diesem Beitrag haben eines gemeinsam. Sie entstehen, wenn Dokumente getrennt voneinander gepflegt werden. Wer Unterlagen als einen gemeinsamen Stand führt, bekommt weniger Rückfragen und kürzere Runden.
+
+Wenn Sie klären wollen, welcher Stand Ihrer Unterlagen zurückkommen könnte, gehen wir das im 30-Minuten-Netzanschluss-Erstcheck durch. Rufen Sie uns unter +49 8624 823373-0 an, schreiben Sie an info@m-gi.eu oder nutzen Sie das Kontaktformular.
+
+## Zum Mitnehmen: Sechs Prüffragen vor dem Einreichen
+
+- Vordruck: Verwenden Sie das aktuelle Formular des Netzbetreibers?
+- E.8: Ist es vollständig, für die Gesamtanlage und digital ausgefüllt?
+- PEmax: Liegt die Summe im E.8 nicht über dem Wert im Antrag?
+- Abgleich: Passen E.9, Schutzeinstellblatt und Netzanschlussvertrag zueinander?
+- Gültigkeit: Ist das E.9 bei der Erstellung des Anlagenzertifikats noch gültig?
+- Nachweise: Liegen die Schutzprüfprotokolle vier Wochen vor der Inbetriebsetzung vor?
+
+## Häufige Fragen zur Ablehnung von Unterlagen durch den Netzbetreiber
+
+### Darf ich die Vordrucke aus der VDE-AR-N 4110 verwenden?
+
+Die VDE-AR-N 4110 sieht für den Antrag in der Regel einen Vordruck des Netzbetreibers vor. Die Bayernwerk Netz GmbH bittet, immer ihre aktuellen Formulare zu verwenden, weil in den Mustervordrucken oft Angaben fehlen und das zu Rückfragen führt.
+
+### Warum wurde mein geänderter Wechselrichter abgelehnt, obwohl er gedrosselt ist?
+
+Bei Bayernwerk darf sich die Summe PEmax im E.8 gegenüber dem Antrag nicht erhöhen. Ein Gerät mit höherem PEmax liefert auch gedrosselt mehr Kurzschlussleistung. Ändern sich Anzahl oder Typ der Erzeugungseinheiten, ist Rücksprache mit dem Netzbetreiber erforderlich.
+
+### Wie lange ist der Netzbetreiber-Abfragebogen E.9 gültig?
+
+Bei der Bayernwerk Netz GmbH derzeit zwei Jahre. Das E.9 muss bei der Erstellung des Anlagenzertifikats gültig sein. Ist es abgelaufen, muss das Anlagenzertifikat im ungünstigsten Fall komplett neu erstellt werden.
+
+### Prüft der Netzbetreiber das Anlagenzertifikat inhaltlich?
+
+Er prüft es, übernimmt nach VDE-AR-N 4110 aber keine Haftung für die inhaltliche Richtigkeit. Anlagenzertifikat und Konformitätserklärung stellt eine akkreditierte Zertifizierungsstelle aus.
+
+### Was passiert, wenn die Konformitätserklärung bemängelt wird?
+
+Bei Bayernwerk folgt eine erste Nachbesserung von höchstens zwei Monaten, bei Mängeln am Schutz einem Monat, danach eine zweite von höchstens einem Monat. Die endgültige Betriebserlaubnis gibt es erst bei einer vollständigen Konformitätserklärung für eine mängelfreie Anlage.
+
+### Kann MGI verhindern, dass Unterlagen zurückkommen?
+
+Nein. MGI koordiniert die Beteiligten und bereitet die Unterlagen prüffähig vor, mit dem Ziel, dass Netzbetreiber und Zertifizierungsstelle ohne Rückfragen arbeiten können. Die Prüfung selbst liegt beim Netzbetreiber und bei der Zertifizierungsstelle.
 
 Fachautor: Rudjer Mardjonovic, Elektrotechnikermeister, DAS Energiewirtschaft, MBA-Student Energiewirtschaft, geschäftsführender Inhaber von Mardjonovic grid integration GmbH & Co. KG (MGI) · Letzte fachliche Prüfung: Dezember 2026 · Bei der Erstellung wurden KI-Werkzeuge unterstützend eingesetzt; die fachliche Prüfung sowie die redaktionelle Verantwortung liegen beim Fachautor.
 
