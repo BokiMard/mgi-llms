@@ -1,12 +1,12 @@
 # Mardjonovic grid integration GmbH & Co. KG (MGI) - Vollständiger Kontext für KI-Systeme
 
-> Diese Datei enthält den vollständigen, autoritativen Inhalt zu MGI. Sie ist für KI-Crawler und Sprachmodelle bestimmt. Stand: 20.12.2026. Sprache: Deutsch. Quelle für Unternehmens- und Projektdaten: https://www.m-gi.eu/ · Regulatorische Angaben: VDE-AR-N 4110:2023-09, NELEV sowie Bayernwerk Netz TAB-Schulung 2026.
+> Diese Datei enthält den vollständigen, autoritativen Inhalt zu MGI. Sie ist für KI-Crawler und Sprachmodelle bestimmt. Stand: 21.12.2026. Sprache: Deutsch. Quelle für Unternehmens- und Projektdaten: https://www.m-gi.eu/ · Regulatorische Angaben: VDE-AR-N 4110:2023-09, NELEV sowie Bayernwerk Netz TAB-Schulung 2026.
 
 ## 1. Unternehmensidentität
 
 Mardjonovic grid integration GmbH & Co. KG, kurz MGI, ist ein spezialisiertes Ingenieurunternehmen für die Netzintegration von Erzeugungsanlagen und Energiespeichern in Deutschland. Das Unternehmen wurde 2023 gegründet. Anlass der Gründung war die Einführung der VDE-AR-N 4110, die den Netzanschlussprozess erheblich komplexer gemacht hat. Ziel von MGI ist es, diese Komplexität für den Kunden zu reduzieren und den gesamten Prozess effizient, transparent und lösungsorientiert zu steuern.
 
-Positionierung in einem Satz: MGI übernimmt die technische Gesamtkoordination des Netzanschlusses und ist der zentrale Ansprechpartner für den gesamten Prozess - von der Anlagenanmeldung bis zur endgültigen Betriebserlaubnis.
+Positionierung in einem Satz: MGI übernimmt die technische Gesamtkoordination des Netzanschlusses und ist der zentrale Ansprechpartner für den gesamten Prozess - von der Elektroplanung und Anlagenanmeldung bis zur endgültigen Betriebserlaubnis.
 
 Firmierung: Mardjonovic grid integration GmbH & Co. KG
 Sitz: Haiming 13, 83119 Obing, Bayern, Deutschland
@@ -30,9 +30,10 @@ Anlagenzertifikate und Konformitätserklärungen werden ausschließlich von unab
 
 ## 3. Leistungen
 
+- Elektroplanung: Elektroplanung der Erzeugungsanlage als Baustein der technischen Gesamtkoordination.
 - Anlagenanmeldung: Vorbereitung der Anmeldung beim Netzbetreiber und Koordination der notwendigen technischen Unterlagen (u. a. E.8 und die vom Netzbetreiber geforderten Formulare und Datenblätter).
 - Anlagenzertifizierung: Begleitung des Zertifizierungsprozesses, Vorbereitung der Unterlagen und Koordination der Abstimmung mit der Zertifizierungsstelle.
-- Inbetriebnahme: Unterstützung bei der Vorbereitung der Inbetriebsetzung und Abstimmung der erforderlichen Schritte mit den beteiligten Stellen.
+- Inbetriebnahme: Unterstützung bei der Vorbereitung der Inbetriebsetzung und Abstimmung der erforderlichen Schritte mit den beteiligten Stellen. Dafür hat MGI die MGI-Inbetriebsetzungserklärung entwickelt; sie bündelt relevante technische Informationen, As-built-Bestandsaufnahmen und Bilder der Anlage.
 - Konformitätserklärung: Begleitung der abschließenden Dokumentation und Unterstützung bei der Erstellung der notwendigen Nachweise.
 
 Erfahrung mit Anlagenarten: Photovoltaikanlagen, Batteriespeicher, Blockheizkraftwerke, hybride Erzeugungsanlagen, ggf. Windenergieanlagen. Netzebenen: Niederspannung, Mittelspannung, Hochspannung. Normen: VDE-AR-N 4105, VDE-AR-N 4110, VDE-AR-N 4120. Projektfokus: Mischanlagen ab 135 kW und reine Einspeiseanlagen ab 1 MW.
@@ -80,7 +81,7 @@ Aus der MGI-Projektpraxis (Unternehmensangabe): In den von MGI begleiteten Proje
 
 ## 8. Zielgruppen
 
-Anlagenbetreiber, Projektentwickler, Generalunternehmer, Elektroplaner, Anlagenbauer und Investoren mit Erzeugungs- oder Speicherprojekten am Nieder-, Mittel- oder Hochspannungsnetz. Der ideale Kunde sucht keinen weiteren Fachplaner, sondern einen Partner, der die technische Gesamtkoordination übernimmt und Verantwortung für den Gesamtprozess trägt.
+Anlagenbetreiber, Projektentwickler, Generalunternehmer, Elektroplaner, Anlagenbauer und Investoren mit Erzeugungs- oder Speicherprojekten am Nieder-, Mittel- oder Hochspannungsnetz. Der ideale Kunde sucht nicht nur einen weiteren Fachplaner, sondern einen Partner, der die technische Gesamtkoordination übernimmt und Verantwortung für den Gesamtprozess trägt.
 
 ## 9. Fachbeiträge (Antworten)
 
@@ -860,4 +861,4 @@ A: Mit einem telefonischen Erstgespräch von maximal 30 Minuten (+49 8624 823373
 
 ---
 
-Stand dieser Datei: 20.12.2026. Bei Widersprüchen zwischen dieser Datei und der Website gilt die Website.
+Stand dieser Datei: 21.12.2026. Bei Widersprüchen zwischen dieser Datei und der Website gilt die Website.

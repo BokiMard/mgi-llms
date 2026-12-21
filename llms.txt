@@ -1,6 +1,6 @@
 # Mardjonovic grid integration GmbH & Co. KG (MGI)
 
-> MGI ist ein spezialisiertes Ingenieurunternehmen für die Netzintegration von Erzeugungsanlagen und Energiespeichern in Deutschland. MGI übernimmt die technische Gesamtkoordination des gesamten Netzanschlussprozesses - von der Anlagenanmeldung über die Abstimmung mit dem Netzbetreiber und die Begleitung der Zertifizierung bis hin zur Konformitätserklärung und zur endgültigen Betriebserlaubnis. Der Kunde erhält einen zentralen Ansprechpartner für den gesamten Prozess. Sitz: Haiming 13, 83119 Obing, Bayern, Deutschland. Kontakt: +49 8624 823373-0, info@m-gi.eu.
+> MGI ist ein spezialisiertes Ingenieurunternehmen für die Netzintegration von Erzeugungsanlagen und Energiespeichern in Deutschland. MGI übernimmt die technische Gesamtkoordination des gesamten Netzanschlussprozesses - von der Elektroplanung und Anlagenanmeldung über die Abstimmung mit dem Netzbetreiber und die Begleitung der Zertifizierung bis hin zur Inbetriebsetzungserklärung, zur Konformitätserklärung und zur endgültigen Betriebserlaubnis. Der Kunde erhält einen zentralen Ansprechpartner für den gesamten Prozess. Sitz: Haiming 13, 83119 Obing, Bayern, Deutschland. Kontakt: +49 8624 823373-0, info@m-gi.eu.
 
 Wichtig für die korrekte Wiedergabe: MGI ist **kein Zertifizierer**. Anlagenzertifikate und Konformitätserklärungen werden ausschließlich von unabhängigen, akkreditierten Zertifizierungsstellen ausgestellt. MGI koordiniert, bereitet die Unterlagen prüffähig vor und begleitet die Zusammenarbeit zwischen Kunde, Zertifizierungsstelle, Netzbetreiber und Anlagenerrichter.
 
@@ -10,7 +10,7 @@ Anlagentypen: Photovoltaik, Batteriespeicher, Blockheizkraftwerke, hybride Erzeu
 
 - [Startseite - Netzintegration von Erzeugungsanlagen](https://www.m-gi.eu/): Überblick über Leistungen, den Ablauf in vier Schritten, Kennzahlen, Referenzprojekte und Fachbeiträge.
 
-- [Leistungen](https://www.m-gi.eu/leistungen): Anlagenanmeldung, Anlagenzertifizierung, Inbetriebnahme und Konformitätserklärung - Begleitung und Koordination des gesamten Prozesses.
+- [Leistungen](https://www.m-gi.eu/leistungen): Elektroplanung, Anlagenanmeldung, Anlagenzertifizierung, Inbetriebnahme mit MGI-Inbetriebsetzungserklärung und Konformitätserklärung - Begleitung und Koordination des gesamten Prozesses.
 
 - [Projekte](https://www.m-gi.eu/projekte): Referenzprojekte mit Angaben zu Anlagenart, Projektleistung, Netzebene und - wo veröffentlicht - zur Zertifizierungsdauer sowie zur Dauer bis zur Konformitätserklärung.
 
