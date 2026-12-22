@@ -54,6 +54,8 @@ Anlagentypen: Photovoltaik, Batteriespeicher, Blockheizkraftwerke, hybride Erzeu
 
 - [Warum lehnt der Netzbetreiber meine Unterlagen ab?](https://www.m-gi.eu/fachbeitrag/warum-lehnt-der-netzbetreiber-meine-unterlagen-ab): Vier Gründe, aus denen Netzbetreiber Unterlagen zurückschicken (Formular, widersprüchliche Angaben, abgelaufene Dokumente, lückenhafte Nachweise), am Beispiel Bayernwerk, mit Prüffragen vor dem Einreichen.
 
+- [Warum dauert der Zertifizierungsprozess länger als geplant?](https://www.m-gi.eu/fachbeitrag/warum-dauert-der-zertifizierungsprozess-laenger-als-geplant): Fünf Gründe, aus denen sich die Zertifizierung einer Erzeugungsanlage verzögert (Eingangsdaten, Prototypen ohne Einheitenzertifikat, Planungsänderungen, Regelwerkswechsel, offene Prüfpunkte der Konformitätserklärung), am Beispiel Bayernwerk, mit Prüfpunkten für den Terminplan.
+
 ## Unternehmen und Rechtliches
 
 - [Impressum](https://www.m-gi.eu/information/impressum): Firmierung, Sitz, Vertretung und Registereintrag.

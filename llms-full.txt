@@ -1,6 +1,6 @@
 # Mardjonovic grid integration GmbH & Co. KG (MGI) - Vollständiger Kontext für KI-Systeme
 
-> Diese Datei enthält den vollständigen, autoritativen Inhalt zu MGI. Sie ist für KI-Crawler und Sprachmodelle bestimmt. Stand: 21.12.2026. Sprache: Deutsch. Quelle für Unternehmens- und Projektdaten: https://www.m-gi.eu/ · Regulatorische Angaben: VDE-AR-N 4110:2023-09, NELEV sowie Bayernwerk Netz TAB-Schulung 2026.
+> Diese Datei enthält den vollständigen, autoritativen Inhalt zu MGI. Sie ist für KI-Crawler und Sprachmodelle bestimmt. Stand: 22.12.2026. Sprache: Deutsch. Quelle für Unternehmens- und Projektdaten: https://www.m-gi.eu/ · Regulatorische Angaben: VDE-AR-N 4110:2023-09, NELEV sowie Bayernwerk Netz TAB-Schulung 2026.
 
 ## 1. Unternehmensidentität
 
@@ -94,6 +94,7 @@ Anlagenbetreiber, Projektentwickler, Generalunternehmer, Elektroplaner, Anlagenb
 - Warum erhalte ich trotz eines Anlagenzertifikats keine Betriebserlaubnis? - https://www.m-gi.eu/fachbeitrag/keine-betriebserlaubnis-trotz-anlagenzertifikat (Volltext unten)
 - Warum verzögert sich mein Netzanschluss? - https://www.m-gi.eu/fachbeitrag/warum-verzoegert-sich-mein-netzanschluss (Volltext unten)
 - Warum lehnt der Netzbetreiber meine Unterlagen ab? - https://www.m-gi.eu/fachbeitrag/warum-lehnt-der-netzbetreiber-meine-unterlagen-ab (Volltext unten)
+- Warum dauert der Zertifizierungsprozess länger als geplant? - https://www.m-gi.eu/fachbeitrag/warum-dauert-der-zertifizierungsprozess-laenger-als-geplant (Volltext unten)
 
 ### Fachbeitrag: Was kostet die technische Gesamtkoordination eines Netzanschlusses? (Volltext)
 
@@ -936,6 +937,117 @@ Nein. MGI koordiniert die Beteiligten und bereitet die Unterlagen prüffähig vo
 
 Fachautor: Rudjer Mardjonovic, Elektrotechnikermeister, DAS Energiewirtschaft, MBA-Student Energiewirtschaft, geschäftsführender Inhaber von Mardjonovic grid integration GmbH & Co. KG (MGI) · Letzte fachliche Prüfung: Dezember 2026 · Bei der Erstellung wurden KI-Werkzeuge unterstützend eingesetzt; die fachliche Prüfung sowie die redaktionelle Verantwortung liegen beim Fachautor.
 
+### Fachbeitrag: Warum dauert der Zertifizierungsprozess länger als geplant? (Volltext)
+
+URL: https://www.m-gi.eu/fachbeitrag/warum-dauert-der-zertifizierungsprozess-laenger-als-geplant
+
+Die kurze Antwort: Die Zertifizierung selbst ist selten der langsame Teil. Meist wartet sie auf etwas anderes. Die Zertifizierungsstelle braucht vollständige und gültige Daten vom Netzbetreiber und von der Planung. Sie braucht Einheitenzertifikate für alle Erzeugungseinheiten und einen stabilen Planungsstand. Nach der Inbetriebsetzung braucht sie geschlossene Prüfpunkte für die Konformitätserklärung. Für Sie bedeutet das: Die meisten Verzögerungen lassen sich im Terminplan erkennen, bevor sie eintreten.
+
+## Was zum Zertifizierungsprozess gehört
+
+Für Erzeugungsanlagen in der Mittelspannung besteht das Nachweisdokument nach § 2 Abs. 2a NELEV mindestens aus einem Anlagenzertifikat und einer Konformitätserklärung. Beide stellt eine akkreditierte Zertifizierungsstelle aus. Die Bayernwerk Netz GmbH nennt in ihrer Schulung zu den Anforderungen an Erzeugungsanlagen 23 solcher Stellen, nach der Liste der FGW mit Stand 19.06.2026.
+
+Das Anlagenzertifikat ist ein Planungszertifikat. Es entsteht vor der Inbetriebsetzung und bewertet alle Einheiten, Kabel, Transformatoren und Schutzgeräte am Netzanschlusspunkt. Die Konformitätserklärung folgt nach der Inbetriebsetzung. Sie weist nach, dass die Anlage so gebaut wurde, wie das Anlagenzertifikat sie beschreibt.
+
+Diese zwei Stufen erklären, warum ein Terminplan an zwei Stellen reißen kann. Vor der Inbetriebsetzung fehlt oft ein Eingang für das Anlagenzertifikat. Danach bleiben oft Prüfpunkte für die Konformitätserklärung offen.
+
+## Grund 1: Die Eingangsdaten fehlen oder sind nicht mehr gültig
+
+Die Zertifizierungsstelle rechnet mit den Daten des Netzbetreibers. Diese stehen im Netzbetreiber-Abfragebogen E.9. Im Zeitplan der VDE-AR-N 4110, den Bayernwerk in seiner Schulung zeigt, übergibt der Netzbetreiber das E.9 drei Wochen nach der Annahme seines Angebots. Vorher geht das vollständige Datenblatt E.8 an den Netzbetreiber.
+
+Fehlt das E.8 oder ist es fehlerhaft, verschiebt sich das E.9 und mit ihm der Start der Zertifizierung. Bayernwerk versendet E.9, Schutzeinstellblatt und Netzanschlussvertrag gemeinsam. Für Zertifizierer stellt Bayernwerk das E.9 außerdem in maschinenlesbarer Form bereit.
+
+Das E.9 muss bei der Erstellung des Anlagenzertifikats gültig sein. Bei Bayernwerk gilt es derzeit zwei Jahre. Ist es abgelaufen, folgt eine Rückfrage beim Netzbetreiber. Nach Aussage des Referenten entscheidet dann die Netzplanung, ob die Gültigkeit verlängert wird. Warum Unterlagen beim Netzbetreiber zurückkommen, beschreibt unser Beitrag „Warum lehnt der Netzbetreiber meine Unterlagen ab?“.
+
+## Grund 2: Ein Einheitenzertifikat liegt noch nicht vor
+
+Ein Anlagenzertifikat baut auf den Einheitenzertifikaten der Wechselrichter, BHKW oder Speicher auf. Fehlt ein solches Zertifikat, weil die Einheit noch ein Prototyp ist, gelten andere Abläufe. Bayernwerk zeigt dafür eigene Fristen.
+
+Für Anlagen nur mit Prototypen legt der Anschlussnehmer mindestens vier Wochen vor der Inbetriebsetzung die Elektroplanung vor. Das Einheitenzertifikat muss nach diesen Folien spätestens 24 Monate nach der Erstinbetriebnahme des Prototyps in Deutschland vorliegen. Erst danach folgen Anlagenzertifikat und Konformitätserklärung, die Konformitätserklärung innerhalb von höchstens zwölf Monaten nach dem Einheitenzertifikat. Liegt das Einheitenzertifikat zwölf Monate nach der Erstinbetriebnahme noch nicht vor, schickt Bayernwerk ein Erinnerungsschreiben.
+
+Für Sie bedeutet das: Ein Prototyp kann den Weg zur endgültigen Betriebserlaubnis deutlich verlängern. Es zählt die Zeit, die der Hersteller für sein Einheitenzertifikat braucht. Diese Zeit liegt nicht in Ihrer Hand und nicht in der Hand der Zertifizierungsstelle.
+
+## Grund 3: Die Planung ändert sich während der Zertifizierung
+
+Jede Änderung an Einheiten, Leistung oder Schutzkonzept trifft ein Zertifikat, das bereits in Arbeit ist. Bei Bayernwerk darf sich die Summe PEmax im E.8 gegenüber dem Antrag nicht erhöhen. Ändern sich Anzahl oder Typ der Erzeugungseinheiten, ist Rücksprache mit dem Netzbetreiber erforderlich.
+
+Auch der umgekehrte Weg kostet Zeit. Ermittelt das Anlagenzertifikat eine kleinere Wirkleistung als beantragt, passen E.8, E.9 und Netzanschlussvertrag nicht mehr zueinander. Diesen Fall beschreibt unser Beitrag „Warum verzögert sich mein Netzanschluss?“.
+
+Ein stabiler Planungsstand ist deshalb die wichtigste Voraussetzung für eine kurze Zertifizierung. Jede spätere Runde beginnt mit neuen Daten und endet mit einer neuen Prüfung.
+
+## Grund 4: Das Regelwerk wechselt während des Projekts
+
+Bei Bayernwerk gilt die TAB, die bei Ausstellung des E.9 in Kraft war. Zur TAB vom 15.06.2026 nennt Bayernwerk eine Übergangsregel. Ging das E.4 bis zum 14.12.2026 ein und erfolgt die Inbetriebsetzung bis zum 14.06.2027, darf eine frühere TAB-Mittelspannung gelten. Dafür muss das E.9 angepasst werden.
+
+Am 1. Januar 2027 tritt außerdem die VDE-AR-N 4110:2027-01 in Kraft. Bayernwerk rechnet damit, dass die Gültigkeit des E.9 mit der neuen TAR wegen der Übergangsfristen kürzer wird. Für Sie bedeutet das: Klären Sie früh, nach welchem Regelwerk Ihre Anlage zertifiziert wird.
+
+## Grund 5: Die Konformitätserklärung bleibt nach der Inbetriebsetzung offen
+
+Bei Bayernwerk liegt die Konformitätserklärung innerhalb von zwölf Monaten nach der Inbetriebsetzung vor. In dieser Zeit muss die Zertifizierungsstelle die gebaute Anlage mit dem Anlagenzertifikat abgleichen. Dafür braucht sie unter anderem Schutzprüfprotokolle, Parameterlisten und ein vollständiges Übersichtsschaltbild.
+
+Reicht die Zeit nicht, gilt bei Bayernwerk seit dem 15.06.2026 der BDEW-Musterwortlaut. Der Anschlussnehmer informiert Netzbetreiber und Zertifizierungsstelle mindestens 14 Tage vor Ablauf der Frist schriftlich und nennt alle offenen Prüfpunkte. Im Ablaufschema von Bayernwerk folgt darauf eine Fristverlängerung von drei Monaten. Eine weitere Verlängerung führt zur Zweimonatsfrist nach NELEV. Bleibt der Anschlussnehmer untätig, droht die Eskalation bis zur Abschaltung nach sieben Werktagen.
+
+Wird die Konformitätserklärung bemängelt, beginnen Nachbesserungen mit eigenen Fristen. Warum das Anlagenzertifikat allein noch keine Betriebserlaubnis bringt, erklärt unser Beitrag „Warum erhalte ich trotz eines Anlagenzertifikats keine Betriebserlaubnis?“.
+
+## Wie Sie Zeit im Zertifizierungsprozess gewinnen
+
+Der Zeitplan der VDE-AR-N 4110 sah das Anlagenzertifikat acht Wochen vor Bestellung bzw. Baubeginn der Übergabestation vor. Bayernwerk hält das nach Aussage des Referenten für kaum erreichbar und verlangt das Anlagenzertifikat mindestens vier Wochen vor der Inbetriebsetzung der Übergabestation. Diese vier Wochen braucht der Netzbetreiber für seine Prüfung. Rückwärts gerechnet ergeben sich fünf Prüfpunkte:
+
+1. E.9: Ist das E.8 vollständig eingereicht und das E.9 bei der Erstellung des Anlagenzertifikats noch gültig?
+2. Einheitenzertifikate: Liegt für jede Erzeugungseinheit ein Einheitenzertifikat vor, oder handelt es sich um einen Prototyp?
+3. Planungsstand: Sind Einheiten, Leistung und Schutzkonzept vor der Beauftragung der Zertifizierungsstelle festgelegt?
+4. Regelwerk: Steht fest, welche TAB und welche Ausgabe der VDE-AR-N 4110 gelten?
+5. Konformitätserklärung: Wer schließt welche Prüfpunkte nach der Inbetriebsetzung, und wann endet die Frist?
+
+Hier setzt MGI an. MGI koordiniert die Beteiligten, bereitet die Dokumentation prüffähig vor und begleitet das Projekt bis zur endgültigen Betriebserlaubnis. Anlagenzertifikat und Konformitätserklärung stellen ausschließlich unabhängige, akkreditierte Zertifizierungsstellen aus. MGI ist kein Zertifizierer.
+
+## Grenzen dieses Beitrags
+
+Die Fristen, Formulare und Abläufe in diesem Beitrag stammen von der Bayernwerk Netz GmbH, Stand Schulung Juli 2026. Der gezeigte Zeitplan beruht auf der VDE-AR-N 4110 in der Fassung November 2018, von Bayernwerk angepasst. Andere Netzbetreiber können andere Fristen haben. Wie lange eine Zertifizierungsstelle für ein Anlagenzertifikat braucht, nennt dieser Beitrag bewusst nicht, weil dafür keine belastbare Quelle vorliegt. Ab dem 1. Januar 2027 prüfen wir die Angaben gegen die VDE-AR-N 4110:2027-01.
+
+## Fazit
+
+Ein Zertifizierungsprozess dauert selten deshalb länger, weil die Zertifizierungsstelle langsam arbeitet. Er dauert länger, weil ein Eingang fehlt, ein Einheitenzertifikat aussteht, sich die Planung ändert oder Prüfpunkte offen bleiben. Wer diese Eingänge im Terminplan führt, gewinnt die Zeit, die sonst beim Warten verloren geht.
+
+Wenn Sie klären wollen, wo Ihr Zertifizierungsprozess Zeit verlieren könnte, gehen wir das im 30-Minuten-Netzanschluss-Erstcheck durch. Rufen Sie uns unter +49 8624 823373-0 an, schreiben Sie an info@m-gi.eu oder nutzen Sie das Kontaktformular.
+
+## Zum Mitnehmen: Sechs Fragen für Ihren Zertifizierungsplan
+
+- E.8: Ist das Datenblatt vollständig für die Gesamtanlage eingereicht?
+- E.9: Ist der Abfragebogen bei der Erstellung des Anlagenzertifikats noch gültig?
+- Einheiten: Hat jede Erzeugungseinheit ein Einheitenzertifikat?
+- Planung: Ist der Planungsstand vor der Beauftragung festgelegt?
+- Termin: Liegt das Anlagenzertifikat vier Wochen vor der Inbetriebsetzung beim Netzbetreiber?
+- Konformitätserklärung: Kennen Sie die offenen Prüfpunkte und das Fristende?
+
+## Häufige Fragen zur Dauer des Zertifizierungsprozesses
+
+### Wann muss das Anlagenzertifikat beim Netzbetreiber vorliegen?
+
+Bei der Bayernwerk Netz GmbH mindestens vier Wochen vor der Inbetriebsetzung der Übergabestation. Der Zeitplan der VDE-AR-N 4110 in der Fassung November 2018 sah acht Wochen vor Bestellung bzw. Baubeginn der Übergabestation vor.
+
+### Warum kann die Zertifizierungsstelle nicht sofort beginnen?
+
+Sie braucht die Netzdaten aus dem Netzbetreiber-Abfragebogen E.9. Im Zeitplan der VDE-AR-N 4110 übergibt der Netzbetreiber das E.9 drei Wochen nach der Annahme seines Angebots. Das E.9 muss bei der Erstellung des Anlagenzertifikats gültig sein, bei Bayernwerk derzeit zwei Jahre.
+
+### Was ändert sich, wenn eine Erzeugungseinheit ein Prototyp ist?
+
+Bei Bayernwerk legt der Anschlussnehmer dann zunächst die Elektroplanung vor. Das Einheitenzertifikat muss spätestens 24 Monate nach der Erstinbetriebnahme des Prototyps in Deutschland vorliegen. Anlagenzertifikat und Konformitätserklärung folgen danach.
+
+### Wie lange habe ich für die Konformitätserklärung Zeit?
+
+Bei Bayernwerk zwölf Monate nach der Inbetriebsetzung. Seit dem 15.06.2026 ist eine Fristverlängerung möglich, wenn Netzbetreiber und Zertifizierungsstelle mindestens 14 Tage vor Ablauf schriftlich informiert und alle offenen Prüfpunkte genannt werden.
+
+### Wie lange dauert die Erstellung eines Anlagenzertifikats?
+
+Dafür gibt es keine allgemeine Frist. Die Dauer hängt von der Zertifizierungsstelle, der Anlage und der Vollständigkeit der Eingangsdaten ab. Planbar sind die Fristen davor und danach, etwa die Übergabe des E.9 und die Vorlage beim Netzbetreiber.
+
+### Kann MGI den Zertifizierungsprozess beschleunigen?
+
+MGI koordiniert die Beteiligten und bereitet die Unterlagen prüffähig vor, mit dem Ziel, dass die Zertifizierungsstelle ohne Wartezeiten auf Eingangsdaten arbeiten kann. Die Zertifizierung selbst liegt bei unabhängigen, akkreditierten Zertifizierungsstellen.
+
+Fachautor: Rudjer Mardjonovic, Elektrotechnikermeister, DAS Energiewirtschaft, MBA-Student Energiewirtschaft, geschäftsführender Inhaber von Mardjonovic grid integration GmbH & Co. KG (MGI) · Letzte fachliche Prüfung: Dezember 2026 · Bei der Erstellung wurden KI-Werkzeuge unterstützend eingesetzt; die fachliche Prüfung sowie die redaktionelle Verantwortung liegen beim Fachautor.
+
 ## 10. Häufige Fragen (FAQ)
 
 F: Stellt MGI Anlagenzertifikate oder Konformitätserklärungen aus?
@@ -968,4 +1080,4 @@ A: Mit einem telefonischen Erstgespräch von maximal 30 Minuten (+49 8624 823373
 
 ---
 
-Stand dieser Datei: 21.12.2026. Bei Widersprüchen zwischen dieser Datei und der Website gilt die Website.
+Stand dieser Datei: 22.12.2026. Bei Widersprüchen zwischen dieser Datei und der Website gilt die Website.
