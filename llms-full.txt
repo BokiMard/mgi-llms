@@ -1,6 +1,6 @@
 # Mardjonovic grid integration GmbH & Co. KG (MGI) - Vollständiger Kontext für KI-Systeme
 
-> Diese Datei enthält den vollständigen, autoritativen Inhalt zu MGI. Sie ist für KI-Crawler und Sprachmodelle bestimmt. Stand: 22.12.2026. Sprache: Deutsch. Quelle für Unternehmens- und Projektdaten: https://www.m-gi.eu/ · Regulatorische Angaben: VDE-AR-N 4110:2023-09, NELEV sowie Bayernwerk Netz TAB-Schulung 2026.
+> Diese Datei enthält den vollständigen, autoritativen Inhalt zu MGI. Sie ist für KI-Crawler und Sprachmodelle bestimmt. Stand: 23.12.2026. Sprache: Deutsch. Quelle für Unternehmens- und Projektdaten: https://www.m-gi.eu/ · Regulatorische Angaben: VDE-AR-N 4110:2023-09, NELEV sowie Bayernwerk Netz TAB-Schulung 2026.
 
 ## 1. Unternehmensidentität
 
@@ -95,6 +95,7 @@ Anlagenbetreiber, Projektentwickler, Generalunternehmer, Elektroplaner, Anlagenb
 - Warum verzögert sich mein Netzanschluss? - https://www.m-gi.eu/fachbeitrag/warum-verzoegert-sich-mein-netzanschluss (Volltext unten)
 - Warum lehnt der Netzbetreiber meine Unterlagen ab? - https://www.m-gi.eu/fachbeitrag/warum-lehnt-der-netzbetreiber-meine-unterlagen-ab (Volltext unten)
 - Warum dauert der Zertifizierungsprozess länger als geplant? - https://www.m-gi.eu/fachbeitrag/warum-dauert-der-zertifizierungsprozess-laenger-als-geplant (Volltext unten)
+- Warum entstehen Probleme zwischen Netzbetreibern, Zertifizierern und Fachplanern? - https://www.m-gi.eu/fachbeitrag/warum-entstehen-probleme-zwischen-netzbetreibern-zertifizierern-und-fachplanern (Volltext unten)
 
 ### Fachbeitrag: Was kostet die technische Gesamtkoordination eines Netzanschlusses? (Volltext)
 
@@ -892,7 +893,7 @@ Hier setzt MGI an. MGI koordiniert die Beteiligten, bereitet die Dokumentation p
 
 ## Grenzen dieses Beitrags
 
-Die Formularregeln, Gültigkeiten und Nachbesserungsfristen in diesem Beitrag stammen von der Bayernwerk Netz GmbH, Stand Schulung Juli 2026. Andere Netzbetreiber können andere Vordrucke, Abläufe und Fristen haben. Die VDE-AR-N 4110:2027-01 tritt am 1. Januar 2027 in Kraft. Ob sich dadurch Vordrucke oder Fristen ändern, prüfen wir nach Erscheinen der Einzelheiten. Warum die Zertifizierung selbst länger dauern kann, behandelt ein eigener Beitrag.
+Die Formularregeln, Gültigkeiten und Nachbesserungsfristen in diesem Beitrag stammen von der Bayernwerk Netz GmbH, Stand Schulung Juli 2026. Andere Netzbetreiber können andere Vordrucke, Abläufe und Fristen haben. Die VDE-AR-N 4110:2027-01 tritt am 1. Januar 2027 in Kraft. Ob sich dadurch Vordrucke oder Fristen ändern, prüfen wir nach Erscheinen der Einzelheiten. Warum die Zertifizierung selbst länger dauern kann, behandelt ein eigener Beitrag. Warum es zwischen Netzbetreiber, Zertifizierungsstelle und Fachplanung hakt, behandelt ein eigener Beitrag.
 
 ## Fazit
 
@@ -1048,6 +1049,117 @@ MGI koordiniert die Beteiligten und bereitet die Unterlagen prüffähig vor, mit
 
 Fachautor: Rudjer Mardjonovic, Elektrotechnikermeister, DAS Energiewirtschaft, MBA-Student Energiewirtschaft, geschäftsführender Inhaber von Mardjonovic grid integration GmbH & Co. KG (MGI) · Letzte fachliche Prüfung: Dezember 2026 · Bei der Erstellung wurden KI-Werkzeuge unterstützend eingesetzt; die fachliche Prüfung sowie die redaktionelle Verantwortung liegen beim Fachautor.
 
+### Fachbeitrag: Warum entstehen Probleme zwischen Netzbetreibern, Zertifizierern und Fachplanern? (Volltext)
+
+URL: https://www.m-gi.eu/fachbeitrag/warum-entstehen-probleme-zwischen-netzbetreibern-zertifizierern-und-fachplanern
+
+Die kurze Antwort: Meist liegt es nicht an den Menschen, sondern an den Schnittstellen. Netzbetreiber, Zertifizierungsstelle und Fachplanung arbeiten nach denselben Regeln, aber mit verschiedenen Aufgaben und zu verschiedenen Zeitpunkten. Die Daten laufen nacheinander von einer Stelle zur nächsten. Ein Fehler am Anfang fällt oft erst an einer späteren Stelle auf. Die Pflicht zum Nachweis liegt dabei beim Betreiber der Anlage. Für Sie bedeutet das: Jemand muss die Übergaben zwischen den Beteiligten steuern, sonst tut es niemand.
+
+## Drei Rollen und eine Pflicht
+
+Jede Stelle hat im Netzanschlussprozess eine eigene Aufgabe. Der Netzbetreiber legt nach § 19 Abs. 1 EnWG die technischen Anschlussbedingungen fest und veröffentlicht sie. Er prüft die Nachweise und erteilt die endgültige Betriebserlaubnis. Nach § 6 Abs. 1 NELEV muss er sie verweigern, wenn der Betreiber seine Nachweispflichten nicht erfüllt.
+
+Die akkreditierte Zertifizierungsstelle stellt das Nachweisdokument aus. Es besteht nach § 2 Abs. 2a NELEV mindestens aus einem Anlagenzertifikat und einer Konformitätserklärung. Die Fachplanung liefert die Planung, aus der Formulare, Schutzkonzept und Nachweise entstehen.
+
+Den Nachweis gegenüber dem Netzbetreiber schuldet nach § 2 NELEV der Betreiber der Erzeugungsanlage. Keine dieser Stellen ist dafür zuständig, die anderen zu koordinieren. Genau dort entstehen Reibungen.
+
+## Grund 1: Die Daten laufen in einer Kette
+
+Die Unterlagen entstehen nacheinander. Zuerst geht das Datenblatt E.8 an den Netzbetreiber. Danach stellt der Netzbetreiber den Abfragebogen E.9 aus. Mit diesen Daten erstellt die Zertifizierungsstelle das Anlagenzertifikat. Anschließend prüft der Netzbetreiber das Zertifikat.
+
+Diese Kette hat eine Schwäche. Ein falscher Wert im E.8 taucht im E.9 wieder auf und landet im Anlagenzertifikat. Der Referent der Bayernwerk Netz GmbH sagte in der Schulung zur Zertifizierung, dass das E.8 meistens fehlerhaft ausgefüllt werde, besonders bei Bestandsanlagen, Leistungsüberwachung oder gedrosselten Einheiten. Bayernwerk bietet deshalb eine digitale Ausfüllhilfe für das E.8 an.
+
+Auch die Formulare selbst können Rückfragen auslösen. Bayernwerk bittet, immer die aktuellen Formulare des Netzbetreibers zu verwenden. Die Formulare aus der VDE-AR-N 4110 gingen grundsätzlich auch, so der Referent. Oft fehlten darin aber Angaben, die der Netzbetreiber braucht.
+
+## Grund 2: Dieselben Begriffe bedeuten nicht für alle dasselbe
+
+Ein Beispiel ist der Eigenbedarf. Nach Aussage des Referenten ist laut TAB-Mittelspannung der Bayernwerk Netz GmbH eine Last, die der übergeordnete Entkupplungsschutz nicht abschalten darf, kein Eigenbedarf, sondern eine eigene Bezugsanlage. Aus Sicht des EEG oder der Kundschaft werde das oft anders verstanden. Typisch ist die Kühlung eines Speichers.
+
+Diese Frage entscheidet über das Konzept. Ist die Anlage eine Mischanlage, gelten ein eigenes Schutz- und Regelungskonzept und eine eigene Messung. Bayernwerk zeigt in der Schulung auch einen Fall, den das E.8 nicht abbilden kann: PV-Anlage, Speicher und Ladestation an einem Netzanschluss. Dann gehört der Hinweis „Mischanlage“ ins Bemerkungsfeld.
+
+Für Sie bedeutet das: Klären Sie Begriffe wie Eigenbedarf, Bezugsleistung und Mischanlage mit dem Netzbetreiber, bevor Planung und Zertifizierung darauf aufbauen.
+
+## Grund 3: Änderungen erreichen nicht alle Beteiligten
+
+Projekte ändern sich während der Planung. Werden andere Einheiten gebaut als beantragt, darf sich bei Bayernwerk die Summe PEmax nicht erhöhen. Ändern sich Anzahl oder Typ der Erzeugungseinheiten, ist Rücksprache mit dem Netzbetreiber erforderlich. Selbst bei gleicher Einspeiseleistung kann ein anderer Einheitentyp nach Aussage des Referenten erhebliche Auswirkungen auf die Netzanschlussprüfung haben.
+
+Der Referent schilderte dazu einen Fall. Ein Kunde tauschte die Wechselrichter, wollte die Anlage drosseln und die Einspeiseleistung gleich lassen. Das PEmax der neuen Einheiten war aber größer und damit auch die Kurzschlussleistung. Bayernwerk lehnte die Änderung ab.
+
+Auch der umgekehrte Weg trifft alle Beteiligten. Ermittelt das Anlagenzertifikat eine kleinere Wirkleistung als beantragt, passen E.8, E.9 und Netzanschlussvertrag nicht mehr zueinander. Diesen Fall beschreibt unser Beitrag „Warum verzögert sich mein Netzanschluss?“.
+
+## Grund 4: Fristen und Gültigkeiten laufen auseinander
+
+Jede Stelle arbeitet mit eigenen Fristen. Das E.9 muss bei der Erstellung des Anlagenzertifikats gültig sein, bei Bayernwerk derzeit zwei Jahre. Nach Aussage des Referenten kommt es trotzdem vor, dass ein Anlagenzertifikat mit abgelaufenem E.9 vorgelegt wird. Im ungünstigsten Fall muss das Anlagenzertifikat dann neu erstellt werden, wenn sich die nachfolgende TAB wesentlich geändert hat.
+
+Auch die Zeitpläne unterscheiden sich. Der Zeitplan der VDE-AR-N 4110 in der Fassung November 2018 sah das Anlagenzertifikat acht Wochen vor Bestellung bzw. Baubeginn der Übergabestation vor. Bayernwerk verlangt es mindestens vier Wochen vor der Inbetriebsetzung der Übergabestation. Worauf die Zertifizierung dabei wartet, erklärt unser Beitrag „Warum dauert der Zertifizierungsprozess länger als geplant?“.
+
+## Grund 5: Jede Stelle sieht nur ihren Teil
+
+Probleme entstehen auf allen Seiten, nicht nur auf der Projektseite. Bayernwerk bittet die eigene Kundenbetreuung, E.9 und Schutzeinstellblatt gemeinsam zu verschicken, idealerweise mit dem Netzanschlussvertrag. Das sage man bei jeder Schulung, so der Referent. Intern wurde nach seiner Aussage in der E.9-Anforderung schon ein Speicher als Mischanlage eingetragen, obwohl ihn der Kunde als klassischen Einspeiser angemeldet hatte.
+
+Am Ende der Kette steht die Konformitätserklärung. Bayernwerk erteilt die endgültige Betriebserlaubnis erst, wenn die Konformitätserklärung vollständig ist und eine mängelfreie Anlage ausweist. Viele Konformitätserklärungen musste Bayernwerk nach Aussage des Referenten bereits bemängeln. Warum ein Anlagenzertifikat allein noch keine Betriebserlaubnis bringt, erklärt unser Beitrag „Warum erhalte ich trotz eines Anlagenzertifikats keine Betriebserlaubnis?“.
+
+Bayernwerk schließt die Schulung mit einem Appell an alle Planungsbüros. Sie sollen die VDE-AR-N 4110, den BDEW-Musterwortlaut, die FNN-Hinweise und die FAQs des VDE lesen. Sie sollen die Formulare des Netzbetreibers vollständig ausfüllen und alle Nachweise liefern, besonders für die Konformitätserklärung.
+
+## Wie Sie Reibung an den Schnittstellen vermeiden
+
+Viele dieser Probleme lassen sich an fünf Übergaben erkennen:
+
+1. Antrag und E.8: Stimmen Leistung, Einheiten und Anlagentyp im E.8 mit dem Antrag überein, für die Gesamtanlage und auf dem aktuellen Formular?
+2. Begriffe: Ist mit dem Netzbetreiber geklärt, ob die Anlage eine Mischanlage ist und was als Eigenbedarf gilt?
+3. E.9 und Zertifizierung: Bekommt die Zertifizierungsstelle E.9, Schutzeinstellblatt und Netzanschlussvertrag gemeinsam, und ist das E.9 noch gültig?
+4. Änderungen: Wer informiert Netzbetreiber und Zertifizierungsstelle, wenn sich Einheiten, Typen oder Leistung ändern?
+5. Konformitätserklärung: Wer sammelt Schutzprüfprotokolle, Parameterlisten und Übersichtsschaltbild, und wer hält die Frist im Blick?
+
+Hier setzt MGI an. Ein Ansprechpartner statt fünf Schnittstellen: Netzbetreiber, Zertifizierungsstelle, Schutzprüfer, Elektroplaner und Errichter. MGI koordiniert die Beteiligten, bereitet die Dokumentation prüffähig vor und begleitet das Projekt bis zur endgültigen Betriebserlaubnis. Anlagenzertifikat und Konformitätserklärung stellen ausschließlich unabhängige, akkreditierte Zertifizierungsstellen aus. MGI ist kein Zertifizierer.
+
+## Grenzen dieses Beitrags
+
+Die Beispiele, Formulare und Fristen stammen von der Bayernwerk Netz GmbH, Stand Schulung Juli 2026. Mehrere Aussagen sind Aussagen des Referenten aus dieser Schulung und als solche gekennzeichnet. Andere Netzbetreiber können andere Formulare, Begriffe und Fristen haben. Wie oft Probleme an welcher Schnittstelle auftreten, nennt dieser Beitrag bewusst nicht, weil dafür keine belastbare Zählung vorliegt. Ab dem 1. Januar 2027 prüfen wir die Angaben gegen die VDE-AR-N 4110:2027-01.
+
+## Fazit
+
+Zwischen diesen Beteiligten entstehen Probleme selten aus bösem Willen. Sie entstehen an den Schnittstellen, weil Daten nacheinander weitergereicht werden, Begriffe verschieden verstanden werden und Änderungen nicht alle erreichen. Wer diese Übergaben steuert, nimmt den Schnittstellen die Reibung.
+
+Wenn Sie klären wollen, an welcher Schnittstelle Ihr Projekt gerade hakt, gehen wir das im 30-Minuten-Netzanschluss-Erstcheck durch. Rufen Sie uns unter +49 8624 823373-0 an, schreiben Sie an info@m-gi.eu oder nutzen Sie das Kontaktformular.
+
+## Zum Mitnehmen: Sechs Fragen für Ihre Projektbesprechung
+
+- Pflicht: Wer im Projekt erbringt den Nachweis gegenüber dem Netzbetreiber?
+- E.8: Ist das Datenblatt vollständig und auf dem aktuellen Formular des Netzbetreibers?
+- Begriffe: Sind Mischanlage, Eigenbedarf und Bezugsleistung mit dem Netzbetreiber geklärt?
+- Änderungen: Erfahren Netzbetreiber und Zertifizierungsstelle jede Änderung an Einheiten und Leistung?
+- Fristen: Ist das E.9 bei der Erstellung des Anlagenzertifikats noch gültig?
+- Nachweise: Wer liefert die Unterlagen für die Konformitätserklärung?
+
+## Häufige Fragen zu Netzbetreibern, Zertifizierern und Fachplanern
+
+### Wer ist im Netzanschlussprozess für den Nachweis verantwortlich?
+
+Nach § 2 NELEV der Betreiber der Erzeugungsanlage. Er weist dem Netzbetreiber nach, dass die technischen Anforderungen eingehalten werden. Das Nachweisdokument stellt eine akkreditierte Zertifizierungsstelle aus.
+
+### Darf der Netzbetreiber die Betriebserlaubnis verweigern?
+
+Ja. Nach § 6 Abs. 1 NELEV muss der Netzbetreiber die endgültige Betriebserlaubnis verweigern, wenn der Betreiber seine Pflichten nach § 2 oder § 3 NELEV nicht einhält.
+
+### Warum kommen Formulare vom Netzbetreiber zurück?
+
+Bayernwerk nennt in seiner Schulung ein unvollständiges oder falsch ausgefülltes E.8 und Formulare, in denen Angaben des Netzbetreibers fehlen. Bayernwerk empfiehlt die aktuellen Formulare von der eigenen Website und die digitale Ausfüllhilfe für das E.8.
+
+### Was passiert, wenn sich die Einheiten nach dem Antrag ändern?
+
+Bei Bayernwerk darf sich die Summe PEmax nicht erhöhen. Ändern sich Anzahl oder Typ der Erzeugungseinheiten, ist Rücksprache mit dem Netzbetreiber erforderlich, auch wenn die Einspeiseleistung gleich bleibt.
+
+### Warum ist der Eigenbedarf eine Streitfrage?
+
+Weil der Begriff verschieden verwendet wird. Nach Aussage des Referenten von Bayernwerk ist laut TAB-Mittelspannung eine Last, die der übergeordnete Entkupplungsschutz nicht abschalten darf, eine eigene Bezugsanlage. Davon hängt ab, ob die Anlage als Mischanlage geplant werden muss.
+
+### Ersetzt MGI den Fachplaner oder die Zertifizierungsstelle?
+
+Nein. MGI koordiniert die Beteiligten und bereitet die Dokumentation prüffähig vor. Anlagenzertifikat und Konformitätserklärung stellen ausschließlich unabhängige, akkreditierte Zertifizierungsstellen aus.
+
+Fachautor: Rudjer Mardjonovic, Elektrotechnikermeister, DAS Energiewirtschaft, MBA-Student Energiewirtschaft, geschäftsführender Inhaber von Mardjonovic grid integration GmbH & Co. KG (MGI) · Letzte fachliche Prüfung: Dezember 2026 · Bei der Erstellung wurden KI-Werkzeuge unterstützend eingesetzt; die fachliche Prüfung sowie die redaktionelle Verantwortung liegen beim Fachautor.
+
 ## 10. Häufige Fragen (FAQ)
 
 F: Stellt MGI Anlagenzertifikate oder Konformitätserklärungen aus?
@@ -1080,4 +1192,4 @@ A: Mit einem telefonischen Erstgespräch von maximal 30 Minuten (+49 8624 823373
 
 ---
 
-Stand dieser Datei: 22.12.2026. Bei Widersprüchen zwischen dieser Datei und der Website gilt die Website.
+Stand dieser Datei: 23.12.2026. Bei Widersprüchen zwischen dieser Datei und der Website gilt die Website.

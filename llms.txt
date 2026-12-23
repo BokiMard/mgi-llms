@@ -56,6 +56,8 @@ Anlagentypen: Photovoltaik, Batteriespeicher, Blockheizkraftwerke, hybride Erzeu
 
 - [Warum dauert der Zertifizierungsprozess länger als geplant?](https://www.m-gi.eu/fachbeitrag/warum-dauert-der-zertifizierungsprozess-laenger-als-geplant): Fünf Gründe, aus denen sich die Zertifizierung einer Erzeugungsanlage verzögert (Eingangsdaten, Prototypen ohne Einheitenzertifikat, Planungsänderungen, Regelwerkswechsel, offene Prüfpunkte der Konformitätserklärung), am Beispiel Bayernwerk, mit Prüfpunkten für den Terminplan.
 
+- [Warum entstehen Probleme zwischen Netzbetreibern, Zertifizierern und Fachplanern?](https://www.m-gi.eu/fachbeitrag/warum-entstehen-probleme-zwischen-netzbetreibern-zertifizierern-und-fachplanern): Fünf Schnittstellen, an denen Netzbetreiber, Zertifizierungsstelle und Fachplanung aneinander vorbeiarbeiten (Datenkette E.8, E.9, Anlagenzertifikat, Begriffe wie Eigenbedarf und Mischanlage, Änderungen an Einheiten, Fristen und Gültigkeiten, Konformitätserklärung), mit der Rollenverteilung nach NELEV und Prüffragen, am Beispiel Bayernwerk.
+
 ## Unternehmen und Rechtliches
 
 - [Impressum](https://www.m-gi.eu/information/impressum): Firmierung, Sitz, Vertretung und Registereintrag.
