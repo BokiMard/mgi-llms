@@ -605,7 +605,7 @@ Die kurze Antwort: Das Anlagenzertifikat prüft die Planung, nicht die gebaute A
 
 ## Was das Anlagenzertifikat bescheinigt und was nicht
 
-Nach § 2 NELEV weisen Anlagenbetreiber dem Netzbetreiber die technischen Mindestanforderungen nach. Das Nachweisdokument stellt eine akkreditierte Zertifizierungsstelle aus. Es besteht mindestens aus zwei Teilen: dem Anlagenzertifikat und der Konformitätserklärung.
+Nach § 2 NELEV weisen Anlagenbetreiber dem Netzbetreiber die technischen Mindestanforderungen nach. Das Nachweisdokument stellt eine akkreditierte Zertifizierungsstelle aus. Bei zertifizierungspflichtigen Anlagen der Typen B und C besteht es mindestens aus zwei Teilen: dem Anlagenzertifikat und der Konformitätserklärung.
 
 Die Bayernwerk Netz GmbH beschreibt die beiden Teile in ihrer Schulung zu den Anforderungen an Erzeugungsanlagen so: Das Anlagenzertifikat ist ein Planungszertifikat über alle Einheiten, Anschlusskabel, Transformatoren und Schutzgeräte. Mit ihm wird die Anlage die Anforderungen am Netzanschlusspunkt voraussichtlich erfüllen. Es wird je Netzanschlusspunkt ausgestellt.
 
