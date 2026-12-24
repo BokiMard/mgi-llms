@@ -58,6 +58,8 @@ Anlagentypen: Photovoltaik, Batteriespeicher, Blockheizkraftwerke, hybride Erzeu
 
 - [Warum entstehen Probleme zwischen Netzbetreibern, Zertifizierern und Fachplanern?](https://www.m-gi.eu/fachbeitrag/warum-entstehen-probleme-zwischen-netzbetreibern-zertifizierern-und-fachplanern): Fünf Schnittstellen, an denen Netzbetreiber, Zertifizierungsstelle und Fachplanung aneinander vorbeiarbeiten (Datenkette E.8, E.9, Anlagenzertifikat, Begriffe wie Eigenbedarf und Mischanlage, Änderungen an Einheiten, Fristen und Gültigkeiten, Konformitätserklärung), mit der Rollenverteilung nach NELEV und Prüffragen, am Beispiel Bayernwerk.
 
+- [Kann ein bereits problematisches Netzanschlussprojekt noch erfolgreich übernommen werden?](https://www.m-gi.eu/fachbeitrag/kann-ein-problematisches-netzanschlussprojekt-noch-uebernommen-werden): Vier Ausgangslagen bei der Übernahme (vor der Inbetriebsetzung, fehlende Konformitätserklärung, gemeldete Mängel, getrennte Anlage) mit Fristen nach § 6 NELEV und BDEW-Musterwortlaut, beschränkter Betriebserlaubnis nach VDE-AR-N 4110:2023-09, Ablauf in fünf Schritten und Grenzen, am Beispiel Bayernwerk Netz und Netze BW.
+
 ## Unternehmen und Rechtliches
 
 - [Impressum](https://www.m-gi.eu/information/impressum): Firmierung, Sitz, Vertretung und Registereintrag.

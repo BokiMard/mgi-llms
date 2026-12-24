@@ -96,6 +96,7 @@ Anlagenbetreiber, Projektentwickler, Generalunternehmer, Elektroplaner, Anlagenb
 - Warum lehnt der Netzbetreiber meine Unterlagen ab? - https://www.m-gi.eu/fachbeitrag/warum-lehnt-der-netzbetreiber-meine-unterlagen-ab (Volltext unten)
 - Warum dauert der Zertifizierungsprozess länger als geplant? - https://www.m-gi.eu/fachbeitrag/warum-dauert-der-zertifizierungsprozess-laenger-als-geplant (Volltext unten)
 - Warum entstehen Probleme zwischen Netzbetreibern, Zertifizierern und Fachplanern? - https://www.m-gi.eu/fachbeitrag/warum-entstehen-probleme-zwischen-netzbetreibern-zertifizierern-und-fachplanern (Volltext unten)
+- Kann ein bereits problematisches Netzanschlussprojekt noch erfolgreich übernommen werden? - https://www.m-gi.eu/fachbeitrag/kann-ein-problematisches-netzanschlussprojekt-noch-uebernommen-werden (Volltext unten)
 
 ### Fachbeitrag: Was kostet die technische Gesamtkoordination eines Netzanschlusses? (Volltext)
 
@@ -1165,6 +1166,134 @@ Weil der Begriff verschieden verwendet wird. Nach Aussage des Referenten von Bay
 ### Ersetzt MGI den Fachplaner oder die Zertifizierungsstelle?
 
 Nein. MGI koordiniert die Beteiligten und bereitet die Dokumentation prüffähig vor. Anlagenzertifikat und Konformitätserklärung stellen ausschließlich unabhängige, akkreditierte Zertifizierungsstellen aus.
+
+Fachautor: Rudjer Mardjonovic, Elektrotechnikermeister, DAS Energiewirtschaft, MBA-Student Energiewirtschaft, geschäftsführender Inhaber von Mardjonovic grid integration GmbH & Co. KG (MGI) · Letzte fachliche Prüfung: Dezember 2026 · Bei der Erstellung wurden KI-Werkzeuge unterstützend eingesetzt; die fachliche Prüfung sowie die redaktionelle Verantwortung liegen beim Fachautor.
+
+### Fachbeitrag: Kann ein bereits problematisches Netzanschlussprojekt noch erfolgreich übernommen werden? (Volltext)
+
+URL: https://www.m-gi.eu/fachbeitrag/kann-ein-problematisches-netzanschlussprojekt-noch-uebernommen-werden
+
+Die kurze Antwort: Ja, die Koordination lässt sich in jeder Projektphase übernehmen, der Spielraum ist aber sehr verschieden. Ob die Übernahme gelingt, hängt von der geltenden Betriebserlaubnis, von der laufenden Frist und von den vorhandenen Nachweisen ab. Vor der Inbetriebsetzung geht es um Unterlagen und Termine, danach läuft eine Frist, an der die Einspeisung hängt. Ist die Anlage bereits vom Netz getrennt, führt der Weg zurück nur über den vollständigen Nachweis. Für Sie bedeutet das: Zuerst wird der Stand geklärt, dann die Frist gesichert und erst danach nachgearbeitet.
+
+## Was eine Übernahme ist und was nicht
+
+Bei einer Übernahme wechselt die Koordination des Projekts, die Pflichten wechseln aber nicht mit. Den Nachweis gegenüber dem Netzbetreiber schuldet nach § 2 NELEV weiterhin der Betreiber der Erzeugungsanlage. Anlagenzertifikat und Konformitätserklärung stellt weiterhin eine akkreditierte Zertifizierungsstelle aus, und über die Betriebserlaubnis entscheidet der Netzbetreiber.
+
+Auch Fristen beginnen durch einen neuen Koordinator nicht von vorn. Wer ein Projekt übernimmt, übernimmt es mit der Zeit, die noch bleibt. Deshalb steht am Anfang keine neue Planung, sondern eine ehrliche Bestandsaufnahme.
+
+Melden Sie den Wechsel auch dem Netzbetreiber. Die Technischen Anschlussbedingungen (TAB) von Bayernwerk Netz und Netze BW verlangen in Kapitel 9 eine Benachrichtigung auch bei Veränderungen rund um Verträge und Vereinbarungen, etwa bei personellen Veränderungen.
+
+## Vier Ausgangslagen und ihr Spielraum
+
+Wie viel Spielraum bleibt, hängt stark vom Zeitpunkt der Übernahme ab. Vier Ausgangslagen lassen sich unterscheiden.
+
+### 1. Die Anlage ist noch nicht in Betrieb
+
+Hier ist der Spielraum am größten. Typisch sind zurückgewiesene Unterlagen, ein fehlendes Anlagenzertifikat oder eine Planung, die nicht mehr zum Antrag passt. Der erste Blick gilt dem Netzbetreiber-Abfragebogen E.9, denn er muss bei der Erstellung des Anlagenzertifikats gültig sein. Bei Bayernwerk gilt er derzeit zwei Jahre, sodass ein Projekt, das lange gestanden hat, diese Gültigkeit verlieren kann.
+
+Danach zählt der Termin für das Anlagenzertifikat. Bayernwerk verlangt es mindestens vier Wochen vor der Inbetriebnahme der Übergabestation, ohne neue Station vier Wochen vor der Inbetriebsetzung der Erzeugungseinheiten. Warum Unterlagen zurückkommen, beschreibt unser Beitrag „Warum lehnt der Netzbetreiber meine Unterlagen ab?“.
+
+### 2. Die Anlage speist ein, aber die Konformitätserklärung fehlt
+
+Die Anlage läuft dann mit einer vorübergehenden Betriebserlaubnis. Nach der VDE-AR-N 4110 ist die Konformitätserklärung sechs Monate nach der Inbetriebsetzung der gesamten Erzeugungsanlage einzureichen, spätestens zwölf Monate nach der Inbetriebsetzung der ersten Erzeugungseinheit. Bayernwerk nennt in der TAB Mittelspannung 2.1 die zwölf Monate. Prüfen Sie, ob Ihr Anlagenzertifikat eine frühere Frist nennt. Für Sonderfälle wie ein Anlagenzertifikat unter Auflage nach § 2 Abs. 2b NELEV gelten eigene Fristen.
+
+Der erste Schritt ist hier die Frist, nicht das fehlende Dokument. Nach dem BDEW-Musterwortlaut kann der Netzbetreiber sie auf Anfrage einmalig um bis zu drei Monate verlängern. Netzbetreiber und Zertifizierungsstelle müssen spätestens 14 Tage vor Ablauf informiert sein. Bis dahin muss dem Netzbetreiber auch eine schriftliche Aufstellung der offenen Prüfpunkte vorliegen. Bayernwerk Netz und Netze BW verwenden dafür denselben Wortlaut. Wer ein Projekt erst in der letzten Woche übergibt, verliert diesen Spielraum.
+
+### 3. Der Netzbetreiber hat Mängel gemeldet und eine Frist gesetzt
+
+Erfüllt eine Anlage die Nachweispflichten nicht, muss der Netzbetreiber sie nach § 6 Abs. 2 NELEV vom Netz trennen oder die Einspeisung unterbinden. Vorher nennt er die Pflichtverletzung in Textform und setzt eine Frist. Sie beträgt zwei Monate, bei Mängeln an der Entkupplungsschutzeinrichtung nur einen Monat. Einmalig kann er sie um bis zu einen Monat verlängern.
+
+In dieser Lage bestimmt das Schreiben des Netzbetreibers die Reihenfolge der Arbeit, denn jeder genannte Mangel braucht einen Verantwortlichen, einen Nachweis und einen Termin. Welche Nachweise zur Konformitätserklärung gehören, zeigt unser Beitrag „Warum erhalte ich trotz eines Anlagenzertifikats keine Betriebserlaubnis?“.
+
+### 4. Die Anlage ist getrennt oder die Betriebserlaubnis erloschen
+
+Kommt die Konformitätserklärung nicht fristgerecht, erlischt die vorübergehende Betriebserlaubnis, und der Betreiber muss die Anlage abschalten. So steht es im BDEW-Musterwortlaut, den Bayernwerk Netz und Netze BW übernommen haben.
+
+Hat der Netzbetreiber die Anlage nach § 6 Abs. 2 NELEV getrennt, darf sie erst wieder in Betrieb gehen, wenn der Betreiber die Anforderungen vollständig nachgewiesen hat. Ein Teilnachweis reicht nicht. Die Kosten der Trennung und einer Wiederherstellung des Anschlusses trägt der Betreiber.
+
+Auch diese Lage muss nicht das Ende des Projekts sein. Sie wiegt aber am schwersten, weil die Anlage während der Nacharbeit keinen Strom einspeist.
+
+## Ein Sonderfall: die beschränkte Betriebserlaubnis
+
+Manche Anlagen hatten bereits eine endgültige Betriebserlaubnis und erfüllen die Anforderungen vorübergehend nicht mehr. Dafür kennt die VDE-AR-N 4110 in der Ausgabe 2023-09 die beschränkte Betriebserlaubnis.
+
+Der Betreiber muss absehbare Einschränkungen und ihre voraussichtliche Dauer unverzüglich mitteilen. Dauern sie voraussichtlich länger als drei Monate und gefährden sie den Netzbetrieb nicht unmittelbar, kann der Netzbetreiber eine beschränkte Betriebserlaubnis erteilen. Sie nennt die Umsetzungsschritte, die Fristen und die Zuständigkeiten. Sie gilt höchstens zwölf Monate, lässt sich aber verlängern, wenn die Einschränkungen nachvollziehbar nicht früher zu beheben sind und Fortschritte erzielt werden. Die Entscheidung liegt beim Netzbetreiber.
+
+Für Sie bedeutet das: Wer ein Problem früh meldet, kann unter Umständen weiter einspeisen, während die Nacharbeit läuft. Wer das Problem verschweigt, setzt diese Möglichkeit aufs Spiel.
+
+## Ein Fall aus der MGI-Praxis
+
+Bei einem Industriekunden mit komplexer Mischanlage war die Betriebserlaubnis bereits entzogen, bevor MGI das Projekt übernahm. MGI analysierte das Gesamtsystem, stimmte mit dem Netzbetreiber ein angepasstes Schutzkonzept ab und koordinierte die Überarbeitung der Unterlagen. Die zuständige Zertifizierungsstelle erstellte das Anlagenzertifikat neu, und am Ende stand die endgültige Betriebserlaubnis (Unternehmensangabe, Einzelfall).
+
+Der Fall zeigt, dass der Weg zurück über das Zusammenspiel von Schutzkonzept, Unterlagen und Zertifikat führte. Er zeigt nicht, dass jede Übernahme so ausgeht.
+
+## So läuft eine Übernahme ab
+
+MGI arbeitet dabei nach dem MGI Grid Integration Framework™. Die fünf Schritte haben bei einer Übernahme eine feste Reihenfolge:
+
+1. Bestand aufnehmen: Welche Betriebserlaubnis gilt, welche Dokumente liegen vor und in welcher Fassung?
+2. Risiken und Lücken identifizieren: Welche Frist läuft zuerst ab, und welche Nachweise fehlen dafür?
+3. Beteiligte koordinieren: Netzbetreiber, Zertifizierungsstelle, Schutzprüfer, Elektroplaner und Errichter erfahren, wer ab jetzt koordiniert.
+4. Dokumentation prüffähig machen: Unterlagen, Schutzkonzept und gebauter Zustand werden auf denselben Stand gebracht.
+5. Projekt bis zur endgültigen Betriebserlaubnis begleiten: Offene Prüfpunkte werden geführt, bis der Netzbetreiber entscheidet.
+
+Besonders Schritt 4 wird leicht unterschätzt. Weicht die gebaute Anlage vom Anlagenzertifikat ab, muss geklärt werden, ob das Zertifikat noch trägt. Bei Bayernwerk ist etwa nach einer Änderung des Schutzkonzepts oder einer höheren Einspeiseleistung in der Regel ein neues Anlagenzertifikat erforderlich.
+
+MGI koordiniert die Beteiligten, bereitet die Dokumentation prüffähig vor und begleitet das Projekt bis zur endgültigen Betriebserlaubnis. Anlagenzertifikat und Konformitätserklärung stellen ausschließlich unabhängige, akkreditierte Zertifizierungsstellen aus. MGI ist kein Zertifizierer.
+
+## Was eine Übernahme nicht lösen kann
+
+Einige Hindernisse bleiben, egal wer koordiniert. Ein neuer Koordinator kann eine abgelaufene Frist nicht zurückholen und die Entscheidung des Netzbetreibers nicht vorwegnehmen. Er kann auch fehlende Einheitenzertifikate des Herstellers nicht ersetzen und keine Netzkapazität schaffen.
+
+Schwierig wird es außerdem, wenn Unterlagen beim bisherigen Beteiligten liegen und nicht herausgegeben werden. Klären Sie deshalb früh, wem Pläne, Prüfprotokolle und Parameterlisten vertraglich zustehen. Diese Frage ist rechtlicher Natur und gehört im Streitfall zu einer Anwältin oder einem Anwalt.
+
+## Grenzen dieses Beitrags
+
+Die Angaben gelten für Anschlüsse in der Mittelspannung. Fristen und Abläufe stammen aus der NELEV und der VDE-AR-N 4110 in der Ausgabe 2023-09. Dazu kommen die Schulung und die TAB Mittelspannung 2.1 der Bayernwerk Netz GmbH sowie die TAB Mittelspannung der Netze BW GmbH vom Juli 2026. Andere Netzbetreiber können abweichende Vorgaben haben.
+
+Für kleinere Anlagen gelten unter den Voraussetzungen des § 2 Abs. 4 NELEV vereinfachte Nachweise. Wie viele Übernahmen gelingen, nennt dieser Beitrag bewusst nicht, weil dafür keine belastbare Zählung vorliegt. Ab dem 1. Januar 2027 prüfen wir die Angaben gegen die VDE-AR-N 4110:2027-01.
+
+## Fazit
+
+Ein problematisches Netzanschlussprojekt lässt sich noch übernehmen, wenn die Reihenfolge stimmt. Zuerst kommt der Stand, dann die Frist, dann die Nacharbeit. Je früher die Übergabe erfolgt, desto mehr Spielraum bleibt. Aus dem Durcheinander wird dann wieder ein Projekt mit klaren nächsten Schritten.
+
+Wenn Ihr Projekt festhängt, gehen wir den Stand im 30-Minuten-Netzanschluss-Erstcheck gemeinsam durch. Halten Sie dafür das letzte Schreiben des Netzbetreibers und das Datum der ersten Inbetriebsetzung bereit. Rufen Sie uns unter +49 8624 823373-0 an, schreiben Sie an info@m-gi.eu oder nutzen Sie das Kontaktformular.
+
+## Zum Mitnehmen: Sieben Angaben für eine Projektübernahme
+
+- Betriebserlaubnis: Welche gilt gerade, oder ist sie erloschen?
+- Inbetriebsetzung: Wann ging die erste Erzeugungseinheit in Betrieb?
+- Frist: Welches Datum nennt das letzte Schreiben des Netzbetreibers?
+- E.9: Ist der Abfragebogen noch gültig?
+- Anlagenzertifikat: Liegt es vor, und passt es zur gebauten Anlage?
+- Offene Prüfpunkte: Gibt es eine aktuelle Liste der Zertifizierungsstelle?
+- Beteiligte: Wer hat welche Unterlagen und wer ist noch beauftragt?
+
+## Häufige Fragen zur Übernahme eines Netzanschlussprojekts
+
+### Kann ein laufendes Netzanschlussprojekt den Koordinator wechseln?
+
+Ja. Die Koordination kann wechseln, die Pflichten bleiben aber bestehen. Den Nachweis schuldet nach § 2 NELEV weiterhin der Betreiber der Erzeugungsanlage. Der Netzbetreiber sollte über den Wechsel der Ansprechpartner informiert werden.
+
+### Verlängert sich die Frist für die Konformitätserklärung durch eine Übernahme?
+
+Nein. Eine Verlängerung um bis zu drei Monate ist nach dem BDEW-Musterwortlaut nur einmalig und auf Anfrage möglich. Netzbetreiber und Zertifizierungsstelle müssen mindestens 14 Tage vor Ablauf informiert sein, und die offenen Prüfpunkte müssen dem Netzbetreiber schriftlich vorliegen.
+
+### Was passiert, wenn die Frist schon abgelaufen ist?
+
+Dann erlischt die vorübergehende Betriebserlaubnis, und der Betreiber muss die Anlage abschalten. Zudem droht die Trennung durch den Netzbetreiber nach § 6 Abs. 2 NELEV. Eine getrennte Anlage darf erst nach vollständigem Nachweis wieder in Betrieb gehen.
+
+### Wer trägt die Kosten, wenn der Netzbetreiber die Anlage trennt?
+
+Nach § 6 Abs. 5 NELEV der Betreiber der Erzeugungsanlage. Das betrifft die Kosten der Trennung und einer Wiederherstellung des Anschlusses.
+
+### Braucht eine übernommene Anlage immer ein neues Anlagenzertifikat?
+
+Nein. Es kommt darauf an, ob die gebaute Anlage zum vorhandenen Anlagenzertifikat passt. Bei Bayernwerk ist etwa nach einer Änderung des Schutzkonzepts oder einer höheren Einspeiseleistung in der Regel ein neues Anlagenzertifikat erforderlich. Die Beurteilung liegt bei Netzbetreiber und Zertifizierungsstelle.
+
+### Kann MGI eine erfolgreiche Übernahme zusagen?
+
+Nein. MGI koordiniert die Beteiligten, bereitet die Dokumentation prüffähig vor und begleitet das Projekt. Über die Betriebserlaubnis entscheidet der Netzbetreiber, Zertifikate stellen ausschließlich unabhängige, akkreditierte Zertifizierungsstellen aus.
 
 Fachautor: Rudjer Mardjonovic, Elektrotechnikermeister, DAS Energiewirtschaft, MBA-Student Energiewirtschaft, geschäftsführender Inhaber von Mardjonovic grid integration GmbH & Co. KG (MGI) · Letzte fachliche Prüfung: Dezember 2026 · Bei der Erstellung wurden KI-Werkzeuge unterstützend eingesetzt; die fachliche Prüfung sowie die redaktionelle Verantwortung liegen beim Fachautor.
 
