@@ -405,7 +405,7 @@ Netzanschlusstermine können in Projektverträgen mit weiteren Fertigstellungs-,
 
 Jede Rückfrage des Netzbetreibers oder der Zertifizierungsstelle kostet doppelt: Bearbeitungszeit auf beiden Seiten und den Platz in der Warteschlange, den das Projekt beim erneuten Einreichen verliert. Drei Konkretisierungen aus der TAB-Schulung 2026 der Bayernwerk Netz GmbH zeigen, wie eng die Spielräume sind:
 
-- Das Anlagenzertifikat muss mindestens 4 Wochen vor der Inbetriebnahme der Übergabestation beim Netzbetreiber vorliegen (ohne neue Übergabestation: vor der Inbetriebsetzung der Erzeugungseinheiten), damit ausreichend Zeit für die Prüfung bleibt.
+- Das Anlagenzertifikat muss mindestens 4 Wochen vor der Inbetriebnahme der Übergabestation beim Netzbetreiber vorliegen (ohne neue Übergabestation: mindestens vier Wochen vor der Inbetriebsetzung der Erzeugungseinheiten), damit ausreichend Zeit für die Prüfung bleibt.
 
 - Für Schutzprüfprotokolle nennt der VDE-Zeitplan zwei Wochen vor Inbetriebnahme; die Bayernwerk Netz GmbH empfiehlt ausdrücklich mindestens vier Wochen, weil fehlerhafte Protokolle sonst die Inbetriebsetzung verzögern.
 
@@ -866,7 +866,7 @@ Auch zwischen den Dokumenten des Netzbetreibers kann es haken. Bayernwerk versen
 
 ## Grund 3: Ein Dokument ist nicht mehr gültig
 
-Einige Unterlagen gelten nur für eine bestimmte Zeit. Bei Bayernwerk muss der Netzbetreiber-Abfragebogen E.9 bei der Erstellung des Anlagenzertifikats gültig sein, derzeit zwei Jahre. Ist er abgelaufen, muss das Anlagenzertifikat im ungünstigsten Fall komplett neu erstellt werden. Außerdem gilt die TAB, die bei Ausstellung des E.9 in Kraft war.
+Einige Unterlagen gelten nur für eine bestimmte Zeit. Bei Bayernwerk muss der Netzbetreiber-Abfragebogen E.9 bei der Erstellung des Anlagenzertifikats gültig sein, derzeit zwei Jahre. Ist er abgelaufen, muss das Anlagenzertifikat im ungünstigsten Fall komplett neu erstellt werden. Außerdem steht die geltende TAB-Version auf dem E.9.
 
 Für die Errichtungsplanung sieht die VDE-AR-N 4110 einen Sichtvermerk des Netzbetreibers vor. Dieser Vermerk gilt sechs Monate. Wer vor der Rückgabe der geprüften Errichtungsplanung mit dem Bau beginnt, trägt das Risiko zusätzlicher Aufwendungen selbst.
 
@@ -946,7 +946,7 @@ Die kurze Antwort: Die Zertifizierung selbst ist selten der langsame Teil. Meist
 
 ## Was zum Zertifizierungsprozess gehört
 
-Bei zertifizierungspflichtigen Erzeugungsanlagen der Typen B und C besteht das Nachweisdokument nach § 2 Abs. 2a NELEV mindestens aus Anlagenzertifikat und Konformitätserklärung. Für kleinere Anlagen gelten unter bestimmten Voraussetzungen vereinfachte Nachweisverfahren nach § 2 Abs. 4 NELEV. Beide stellt eine akkreditierte Zertifizierungsstelle aus. Die Bayernwerk Netz GmbH nennt in ihrer Schulung zu den Anforderungen an Erzeugungsanlagen 23 solcher Stellen, nach der Liste der FGW mit Stand 19.06.2026.
+Bei zertifizierungspflichtigen Erzeugungsanlagen der Typen B und C besteht das Nachweisdokument nach § 2 Abs. 2a NELEV mindestens aus Anlagenzertifikat und Konformitätserklärung. Für kleinere Anlagen gelten unter bestimmten Voraussetzungen vereinfachte Nachweisverfahren nach § 2 Abs. 4 NELEV. Anlagenzertifikat und Konformitätserklärung stellt eine akkreditierte Zertifizierungsstelle aus. Die Bayernwerk Netz GmbH nennt in ihrer Schulung zu den Anforderungen an Erzeugungsanlagen 23 solcher Stellen, nach der Liste der FGW mit Stand 19.06.2026.
 
 Das Anlagenzertifikat ist ein Planungszertifikat. Es entsteht vor der Inbetriebsetzung und bewertet alle Einheiten, Kabel, Transformatoren und Schutzgeräte am Netzanschlusspunkt. Die Konformitätserklärung folgt nach der Inbetriebsetzung. Sie weist nach, dass die Anlage so gebaut wurde, wie das Anlagenzertifikat sie beschreibt.
 
