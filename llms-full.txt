@@ -67,7 +67,7 @@ Weitere Kennwerte einzelner Projekte stehen auf den jeweiligen Projektseiten.
 
 ## 7. Fachlicher Rahmen: Fristen, Rechtsfolgen und Stichtage (Stand 24.12.2026)
 
-Nachweisfristen nach VDE-AR-N 4110 (Abschnitt 11.5.4): Die Konformitätserklärung ist sechs Monate nach Inbetriebsetzung der gesamten Erzeugungsanlage beim Netzbetreiber einzureichen, spätestens zwölf Monate nach Inbetriebsetzung der ersten Erzeugungseinheit. Wird sie nicht fristgemäß eingereicht, erlischt die vorübergehende Betriebserlaubnis. Ist das 6-Monats-Fenster für die Gesamtanlage nicht zu halten, sind bauabschnittsweise Anlagenzertifikate und Konformitätserklärungen zulässig.
+Nachweisfristen nach VDE-AR-N 4110 (Abschnitt 11.5.4): Die Konformitätserklärung ist sechs Monate nach Inbetriebsetzung der gesamten Erzeugungsanlage beim Netzbetreiber einzureichen, spätestens zwölf Monate nach Inbetriebsetzung der ersten Erzeugungseinheit. Für Sonderfälle wie ein Anlagenzertifikat unter Auflage nach § 2 Abs. 2b NELEV gelten eigene Fristen. Wird die Konformitätserklärung nicht fristgemäß eingereicht, erlischt die vorübergehende Betriebserlaubnis. Ist das 6-Monats-Fenster für die Gesamtanlage nicht zu halten, sind bauabschnittsweise Anlagenzertifikate und Konformitätserklärungen zulässig.
 
 Rechtsfolgen nach § 6 NELEV: Fehlen die Nachweise, muss der Netzbetreiber die Erzeugungsanlage vom Netz trennen oder ihre Einspeisung unterbinden; eine Wiederzuschaltung durch den Anlagenbetreiber ist zu verhindern. Die Kosten der Netztrennung und der etwaigen Wiederherstellung des Anschlusses trägt der Betreiber der Erzeugungsanlage. Die Wiederinbetriebnahme ist erst nach vollständigem Nachweis der Anforderungen zulässig. Vor einer Trennung setzt der Netzbetreiber in Textform eine Frist zur Behebung: grundsätzlich zwei Monate, bei Pflichtverletzungen am Entkupplungsschutz einen Monat.
 
@@ -617,9 +617,9 @@ Das Wort „voraussichtlich“ trägt den ganzen Unterschied. Das Anlagenzertifi
 
 Der Ablauf folgt einer festen Kette. Bei Bayernwerk muss das Anlagenzertifikat zuerst mindestens vier Wochen vor der Inbetriebnahme der Übergabestation beim Netzbetreiber vorliegen, ohne neue Übergabestation mindestens vier Wochen vor der Inbetriebsetzung der Erzeugungseinheiten. Anschließend wird die Anlage in Betrieb gesetzt und speist mit einer vorübergehenden Betriebserlaubnis ein.
 
-Danach läuft die Frist für die Konformitätserklärung. Nach VDE-AR-N 4110 (Ausgabe 2023-09) ist sie sechs Monate nach Inbetriebsetzung der gesamten Erzeugungsanlage einzureichen, spätestens zwölf Monate nach Inbetriebsetzung der ersten Erzeugungseinheit. Erst wenn sie vollständig ist und eine mängelfreie Anlage ausweist, erteilt Bayernwerk die endgültige Betriebserlaubnis.
+Danach läuft die Frist für die Konformitätserklärung. Nach VDE-AR-N 4110 (Ausgabe 2023-09) ist sie sechs Monate nach Inbetriebsetzung der gesamten Erzeugungsanlage einzureichen, spätestens zwölf Monate nach Inbetriebsetzung der ersten Erzeugungseinheit. Für Sonderfälle wie ein Anlagenzertifikat unter Auflage nach § 2 Abs. 2b NELEV gelten eigene Fristen. Erst wenn die Konformitätserklärung vollständig ist und eine mängelfreie Anlage ausweist, erteilt Bayernwerk die endgültige Betriebserlaubnis.
 
-Zeigt die Konformitätserklärung Mängel, beginnt die Nachbesserung. Nach § 6 Abs. 2 NELEV benennt der Netzbetreiber den Verstoß schriftlich und setzt eine Frist von zwei Monaten, bei Mängeln an den Entkupplungsschutzeinrichtungen von einem Monat. Diese Frist kann einmalig um bis zu einen Monat verlängert werden. Sie ist damit deutlich kürzer als die erste Einreichungsfrist. Bayernwerk stellt den Ablauf als drei Vorlagen dar. Nach der dritten Vorlage folgt die endgültige Betriebserlaubnis oder die Eskalation.
+Zeigt die Konformitätserklärung Mängel, beginnt die Nachbesserung. Nach § 6 Abs. 2 NELEV benennt der Netzbetreiber den Verstoß in Textform und setzt eine Frist von zwei Monaten, bei Mängeln an den Entkupplungsschutzeinrichtungen von einem Monat. Diese Frist kann einmalig um bis zu einen Monat verlängert werden. Sie ist damit deutlich kürzer als die erste Einreichungsfrist. Bayernwerk stellt den Ablauf als drei Vorlagen dar. Nach der dritten Vorlage folgt die endgültige Betriebserlaubnis oder die Eskalation.
 
 Bleibt der Nachweis aus, muss der Netzbetreiber die Anlage vom Netz trennen oder die Einspeisung unterbinden. Die Kosten der Trennung und einer Wiederherstellung trägt nach § 6 Abs. 5 NELEV der Anlagenbetreiber. Was verpasste Fristen wirtschaftlich bedeuten, zeigt unser Beitrag „Welche Kosten entstehen durch Verzögerungen im Netzanschlussprozess?“.
 
@@ -711,7 +711,7 @@ Ja, mit der vorübergehenden Betriebserlaubnis. Nach VDE-AR-N 4110 erlischt sie 
 
 ### Was passiert, wenn die Konformitätserklärung Mängel zeigt?
 
-Der Netzbetreiber benennt den Verstoß nach § 6 Abs. 2 NELEV schriftlich und setzt eine Frist von zwei Monaten, bei Mängeln an den Entkupplungsschutzeinrichtungen von einem Monat. Die Frist kann einmalig um bis zu einen Monat verlängert werden. Bleibt der Nachweis aus, muss der Netzbetreiber die Anlage trennen oder die Einspeisung unterbinden.
+Der Netzbetreiber benennt den Verstoß nach § 6 Abs. 2 NELEV in Textform und setzt eine Frist von zwei Monaten, bei Mängeln an den Entkupplungsschutzeinrichtungen von einem Monat. Die Frist kann einmalig um bis zu einen Monat verlängert werden. Bleibt der Nachweis aus, muss der Netzbetreiber die Anlage trennen oder die Einspeisung unterbinden.
 
 ### Welche Nachweise fehlen am häufigsten?
 
@@ -858,7 +858,7 @@ Zwei Regeln aus derselben Schulung verhindern weitere Runden. Es geht ein vollst
 
 Ein Dokument kann für sich richtig sein und trotzdem zurückkommen. Das passiert, wenn es einem anderen Dokument widerspricht. Bayernwerk nennt dafür in seiner Schulung mehrere Stellen.
 
-Die Summe PEmax im E.8 darf sich gegenüber dem Antrag nicht erhöhen. Ändern sich Anzahl oder Typ der Erzeugungseinheiten, ist Rücksprache mit dem Netzbetreiber erforderlich. Der Referent schildert einen Fall aus der Praxis. Ein Wechselrichter wurde gegen ein Modell mit höherem PEmax getauscht und gedrosselt betrieben. Der Netzbetreiber lehnte den Tausch trotzdem ab, weil das neue Gerät mehr Kurzschlussleistung liefert.
+Die Summe PEmax im E.8 darf sich gegenüber dem Antrag nicht erhöhen. Ändern sich Anzahl oder Typ der Erzeugungseinheiten, ist Rücksprache mit dem Netzbetreiber erforderlich. Der Referent schildert einen Fall aus der Praxis. Ein Kunde tauschte die Wechselrichter gegen Geräte mit höherem PEmax und wollte sie drosseln. Der Netzbetreiber lehnte die Änderung trotzdem ab, weil die neuen Geräte mehr Kurzschlussleistung liefern.
 
 Dasselbe Muster zeigt sich bei der Leistung im Anlagenzertifikat. Ermittelt das Zertifikat eine kleinere Wirkleistung als beantragt, passen E.8, E.9 und Netzanschlussvertrag nicht mehr. Wie es dazu kommt, beschreibt unser Beitrag „Warum verzögert sich mein Netzanschluss?“.
 
@@ -866,7 +866,7 @@ Auch zwischen den Dokumenten des Netzbetreibers kann es haken. Bayernwerk versen
 
 ## Grund 3: Ein Dokument ist nicht mehr gültig
 
-Einige Unterlagen gelten nur für eine bestimmte Zeit. Bei Bayernwerk muss der Netzbetreiber-Abfragebogen E.9 bei der Erstellung des Anlagenzertifikats gültig sein, derzeit zwei Jahre. Ist er abgelaufen, muss das Anlagenzertifikat im ungünstigsten Fall komplett neu erstellt werden. Außerdem steht die geltende TAB-Version auf dem E.9.
+Einige Unterlagen gelten nur für eine bestimmte Zeit. Bei Bayernwerk muss der Netzbetreiber-Abfragebogen E.9 bei der Erstellung des Anlagenzertifikats gültig sein, derzeit zwei Jahre. Ist er abgelaufen, entscheidet nach Aussage des Referenten die Netzplanung über eine Verlängerung. Im ungünstigsten Fall muss das Anlagenzertifikat komplett neu erstellt werden, wenn sich die TAB inzwischen wesentlich geändert hat. Außerdem steht die geltende TAB-Version auf dem E.9.
 
 Für die Errichtungsplanung sieht die VDE-AR-N 4110 einen Sichtvermerk des Netzbetreibers vor. Dieser Vermerk gilt sechs Monate. Wer vor der Rückgabe der geprüften Errichtungsplanung mit dem Bau beginnt, trägt das Risiko zusätzlicher Aufwendungen selbst.
 
@@ -908,7 +908,7 @@ Wenn Sie klären wollen, welcher Stand Ihrer Unterlagen zurückkommen könnte, g
 - PEmax: Liegt die Summe im E.8 nicht über dem Wert im Antrag?
 - Abgleich: Passen E.9, Schutzeinstellblatt und Netzanschlussvertrag zueinander?
 - Gültigkeit: Ist das E.9 bei der Erstellung des Anlagenzertifikats noch gültig?
-- Nachweise: Liegen die Schutzprüfprotokolle vier Wochen vor der Inbetriebsetzung vor?
+- Nachweise: Liegen die Schutzprüfprotokolle, wie von Bayernwerk empfohlen, vier Wochen vor der Inbetriebsetzung vor?
 
 ## Häufige Fragen zur Ablehnung von Unterlagen durch den Netzbetreiber
 
@@ -922,7 +922,7 @@ Bei Bayernwerk darf sich die Summe PEmax im E.8 gegenüber dem Antrag nicht erh�
 
 ### Wie lange ist der Netzbetreiber-Abfragebogen E.9 gültig?
 
-Bei der Bayernwerk Netz GmbH derzeit zwei Jahre. Das E.9 muss bei der Erstellung des Anlagenzertifikats gültig sein. Ist es abgelaufen, muss das Anlagenzertifikat im ungünstigsten Fall komplett neu erstellt werden.
+Bei der Bayernwerk Netz GmbH derzeit zwei Jahre. Das E.9 muss bei der Erstellung des Anlagenzertifikats gültig sein. Ist es abgelaufen, fragen Sie beim Netzbetreiber nach einer Verlängerung. Im ungünstigsten Fall muss das Anlagenzertifikat komplett neu erstellt werden, wenn sich die TAB inzwischen wesentlich geändert hat.
 
 ### Prüft der Netzbetreiber das Anlagenzertifikat inhaltlich?
 
@@ -954,7 +954,7 @@ Diese zwei Stufen erklären, warum ein Terminplan an zwei Stellen reißen kann. 
 
 ## Grund 1: Die Eingangsdaten fehlen oder sind nicht mehr gültig
 
-Die Zertifizierungsstelle rechnet mit den Daten des Netzbetreibers. Diese stehen im Netzbetreiber-Abfragebogen E.9. Im Zeitplan der VDE-AR-N 4110, den Bayernwerk in seiner Schulung zeigt, übergibt der Netzbetreiber das E.9 drei Wochen nach der Annahme seines Angebots. Vorher geht das vollständige Datenblatt E.8 an den Netzbetreiber.
+Die Zertifizierungsstelle rechnet mit den Daten des Netzbetreibers. Diese stehen im Netzbetreiber-Abfragebogen E.9. Im Zeitplan der VDE-AR-N 4110 (Ausgabe 2023-09, Tabelle 1) übergibt der Netzbetreiber das E.9 drei Wochen, nachdem das Angebot angenommen oder die Grobplanung bestätigt ist und das aktualisierte Datenblatt E.8 vorliegt. Die drei Wochen sind ein Richtwert, keine Garantie.
 
 Fehlt das E.8 oder ist es fehlerhaft, verschiebt sich das E.9 und mit ihm der Start der Zertifizierung. Bayernwerk versendet E.9, Schutzeinstellblatt und Netzanschlussvertrag gemeinsam. Für Zertifizierer stellt Bayernwerk das E.9 außerdem in maschinenlesbarer Form bereit.
 
@@ -984,7 +984,7 @@ Am 1. Januar 2027 tritt außerdem die VDE-AR-N 4110:2027-01 in Kraft. Bayernwerk
 
 ## Grund 5: Die Konformitätserklärung bleibt nach der Inbetriebsetzung offen
 
-Bei Bayernwerk muss die Konformitätserklärung spätestens zwölf Monate nach der Inbetriebsetzung der ersten Erzeugungseinheit vorliegen. Entscheidend ist also die erste Einheit, nicht die Fertigstellung der gesamten Anlage. Prüfen Sie außerdem, ob für Ihr Projekt eine frühere Frist genannt ist, etwa im Anlagenzertifikat. In dieser Zeit muss die Zertifizierungsstelle die gebaute Anlage mit dem Anlagenzertifikat abgleichen. Dafür braucht sie unter anderem Schutzprüfprotokolle, Parameterlisten und ein vollständiges Übersichtsschaltbild.
+Nach der VDE-AR-N 4110 ist die Konformitätserklärung sechs Monate nach der Inbetriebsetzung der gesamten Erzeugungsanlage einzureichen, spätestens zwölf Monate nach der Inbetriebsetzung der ersten Erzeugungseinheit. Bayernwerk nennt in der TAB Mittelspannung 2.1 die zwölf Monate ab der ersten Einheit. Prüfen Sie außerdem, ob Ihr Anlagenzertifikat eine frühere Frist nennt. Für Sonderfälle wie ein Anlagenzertifikat unter Auflage nach § 2 Abs. 2b NELEV gelten eigene Fristen. In dieser Zeit muss die Zertifizierungsstelle die gebaute Anlage mit dem Anlagenzertifikat abgleichen. Dafür braucht sie unter anderem Schutzprüfprotokolle, Parameterlisten und ein vollständiges Übersichtsschaltbild.
 
 Reicht die Zeit nicht, kann die Frist nach dem BDEW-Musterwortlaut auf Anfrage einmalig um bis zu drei Monate verlängert werden. Das geschieht nicht automatisch. Der Anschlussnehmer informiert Netzbetreiber und Zertifizierungsstelle mindestens 14 Tage vor Ablauf der Frist und legt dem Netzbetreiber eine schriftliche Aufstellung der offenen Prüfpunkte vor. Widerspricht der Netzbetreiber nicht innerhalb von 14 Tagen, gilt die Verlängerung als gewährt. Reicht auch diese Zeit nicht, führt das Ablaufschema von Bayernwerk zur Zweimonatsfrist nach NELEV. Wer nach der Verlängerung untätig bleibt, dem droht die Eskalation bis zur Abschaltung nach sieben Werktagen.
 
@@ -992,7 +992,7 @@ Wird die Konformitätserklärung bemängelt, beginnen Nachbesserungen mit eigene
 
 ## Wie Sie Zeit im Zertifizierungsprozess gewinnen
 
-Der Zeitplan der VDE-AR-N 4110 sah das Anlagenzertifikat acht Wochen vor Bestellung bzw. Baubeginn der Übergabestation vor. Bayernwerk hält das nach Aussage des Referenten für kaum erreichbar und verlangt das Anlagenzertifikat mindestens vier Wochen vor der Inbetriebnahme der Übergabestation. Wird keine neue Übergabestation gebaut, gelten die vier Wochen vor der Inbetriebsetzung der Erzeugungseinheiten. Diese vier Wochen braucht der Netzbetreiber für seine Prüfung. Rückwärts gerechnet ergeben sich fünf Prüfpunkte:
+Der Zeitplan der VDE-AR-N 4110 (Ausgabe 2023-09, Tabelle 1) sieht das Anlagenzertifikat als Richtwert acht Wochen vor Bestellung bzw. Baubeginn der Übergabestation vor. Bayernwerk hält das nach Aussage des Referenten für kaum erreichbar und verlangt das Anlagenzertifikat mindestens vier Wochen vor der Inbetriebnahme der Übergabestation. Wird keine neue Übergabestation gebaut, gelten die vier Wochen vor der Inbetriebsetzung der Erzeugungseinheiten. Dieser Vorlauf soll dem Netzbetreiber genug Zeit für die Prüfung geben. Eine zugesagte Prüfdauer ist er nicht. Rückwärts gerechnet ergeben sich fünf Prüfpunkte:
 
 1. E.9: Ist das E.8 vollständig eingereicht und das E.9 bei der Erstellung des Anlagenzertifikats noch gültig?
 2. Einheitenzertifikate: Liegt für jede Erzeugungseinheit ein Einheitenzertifikat vor, oder handelt es sich um einen Prototyp?
@@ -1004,7 +1004,7 @@ Hier setzt MGI an. MGI koordiniert die Beteiligten, bereitet die Dokumentation p
 
 ## Grenzen dieses Beitrags
 
-Die Fristen, Formulare und Abläufe in diesem Beitrag stammen von der Bayernwerk Netz GmbH, Stand Schulung Juli 2026 und TAB Mittelspannung 2.1 vom 15.12.2026. Der gezeigte Zeitplan beruht auf der VDE-AR-N 4110 in der Fassung November 2018, von Bayernwerk angepasst. Andere Netzbetreiber können andere Fristen haben. Wie lange eine Zertifizierungsstelle für ein Anlagenzertifikat braucht, nennt dieser Beitrag bewusst nicht, weil dafür keine belastbare Quelle vorliegt. Ab dem 1. Januar 2027 prüfen wir die Angaben gegen die VDE-AR-N 4110:2027-01.
+Die Fristen, Formulare und Abläufe in diesem Beitrag stammen von der Bayernwerk Netz GmbH, Stand Schulung Juli 2026 und TAB Mittelspannung 2.1 vom 15.12.2026. Der Zeitplan stammt aus der VDE-AR-N 4110 in der Ausgabe 2023-09, Tabelle 1. Die Zeiten darin sind Richtwerte, die Bayernwerk teilweise angepasst hat. Andere Netzbetreiber können andere Fristen haben. Wie lange eine Zertifizierungsstelle für ein Anlagenzertifikat braucht, nennt dieser Beitrag bewusst nicht, weil dafür keine belastbare Quelle vorliegt. Ab dem 1. Januar 2027 prüfen wir die Angaben gegen die VDE-AR-N 4110:2027-01.
 
 ## Fazit
 
@@ -1025,11 +1025,11 @@ Wenn Sie klären wollen, wo Ihr Zertifizierungsprozess Zeit verlieren könnte, g
 
 ### Wann muss das Anlagenzertifikat beim Netzbetreiber vorliegen?
 
-Bei der Bayernwerk Netz GmbH mindestens vier Wochen vor der Inbetriebnahme der Übergabestation. Ohne neue Übergabestation gelten die vier Wochen vor der Inbetriebsetzung der Erzeugungseinheiten. Der Zeitplan der VDE-AR-N 4110 in der Fassung November 2018 sah acht Wochen vor Bestellung bzw. Baubeginn der Übergabestation vor.
+Bei der Bayernwerk Netz GmbH mindestens vier Wochen vor der Inbetriebnahme der Übergabestation. Ohne neue Übergabestation gelten die vier Wochen vor der Inbetriebsetzung der Erzeugungseinheiten. Der Zeitplan der VDE-AR-N 4110 in der Ausgabe 2023-09 nennt als Richtwert acht Wochen vor Bestellung bzw. Baubeginn der Übergabestation.
 
 ### Warum kann die Zertifizierungsstelle nicht sofort beginnen?
 
-Sie braucht die Netzdaten aus dem Netzbetreiber-Abfragebogen E.9. Im Zeitplan der VDE-AR-N 4110 übergibt der Netzbetreiber das E.9 drei Wochen nach der Annahme seines Angebots. Das E.9 muss bei der Erstellung des Anlagenzertifikats gültig sein, bei Bayernwerk derzeit zwei Jahre.
+Sie braucht die Netzdaten aus dem Netzbetreiber-Abfragebogen E.9. Im Zeitplan der VDE-AR-N 4110 übergibt der Netzbetreiber das E.9 als Richtwert drei Wochen nach der Annahme des Angebots und der Übergabe des aktualisierten E.8. Das E.9 muss bei der Erstellung des Anlagenzertifikats gültig sein, bei Bayernwerk derzeit zwei Jahre.
 
 ### Was ändert sich, wenn eine Erzeugungseinheit ein Prototyp ist?
 
@@ -1037,7 +1037,7 @@ Bei Bayernwerk legt der Anschlussnehmer dann zunächst die Elektroplanung vor. D
 
 ### Wie lange habe ich für die Konformitätserklärung Zeit?
 
-Bei Bayernwerk höchstens zwölf Monate nach der Inbetriebsetzung der ersten Erzeugungseinheit. Beachten Sie eine frühere Frist, wenn sie für Ihr Projekt genannt ist. Auf Anfrage kann der Netzbetreiber die Frist einmalig um bis zu drei Monate verlängern. Dafür müssen Netzbetreiber und Zertifizierungsstelle mindestens 14 Tage vor Ablauf informiert und die offenen Prüfpunkte schriftlich genannt sein.
+Nach der VDE-AR-N 4110 sechs Monate nach der Inbetriebsetzung der gesamten Erzeugungsanlage, höchstens zwölf Monate nach der Inbetriebsetzung der ersten Erzeugungseinheit. Bayernwerk nennt in der TAB Mittelspannung 2.1 die zwölf Monate. Beachten Sie eine frühere Frist, wenn Ihr Anlagenzertifikat sie nennt. Auf Anfrage kann der Netzbetreiber die Frist einmalig um bis zu drei Monate verlängern. Dafür müssen Netzbetreiber und Zertifizierungsstelle mindestens 14 Tage vor Ablauf informiert und die offenen Prüfpunkte schriftlich genannt sein.
 
 ### Wie lange dauert die Erstellung eines Anlagenzertifikats?
 
@@ -1067,13 +1067,13 @@ Den Nachweis gegenüber dem Netzbetreiber schuldet nach § 2 NELEV der Betreiber
 
 Die Unterlagen entstehen nacheinander. Zuerst geht das Datenblatt E.8 an den Netzbetreiber. Danach stellt der Netzbetreiber den Abfragebogen E.9 aus. Mit diesen Daten erstellt die Zertifizierungsstelle das Anlagenzertifikat. Anschließend prüft der Netzbetreiber das Zertifikat.
 
-Diese Kette hat eine Schwäche. Ein falscher Wert im E.8 taucht im E.9 wieder auf und landet im Anlagenzertifikat. Der Referent der Bayernwerk Netz GmbH sagte in der Schulung zur Zertifizierung, dass das E.8 meistens fehlerhaft ausgefüllt werde, besonders bei Bestandsanlagen, Leistungsüberwachung oder gedrosselten Einheiten. Bayernwerk bietet deshalb eine digitale Ausfüllhilfe für das E.8 an.
+Diese Kette hat eine Schwäche. Ein falscher Wert im E.8 taucht im E.9 wieder auf und landet im Anlagenzertifikat. Der Referent der Bayernwerk Netz GmbH berichtete in der Schulung zur Zertifizierung aus seiner Erfahrung, dass das E.8 meistens fehlerhaft ausgefüllt werde, besonders bei Bestandsanlagen, Leistungsüberwachung oder gedrosselten Einheiten. Bayernwerk bietet deshalb eine digitale Ausfüllhilfe für das E.8 an.
 
 Auch die Formulare selbst können Rückfragen auslösen. Bayernwerk bittet, immer die aktuellen Formulare des Netzbetreibers zu verwenden. Die Formulare aus der VDE-AR-N 4110 gingen grundsätzlich auch, so der Referent. Oft fehlten darin aber Angaben, die der Netzbetreiber braucht.
 
 ## Grund 2: Dieselben Begriffe bedeuten nicht für alle dasselbe
 
-Ein Beispiel ist der Eigenbedarf. Nach Aussage des Referenten ist laut TAB-Mittelspannung der Bayernwerk Netz GmbH eine Last, die der übergeordnete Entkupplungsschutz nicht abschalten darf, kein Eigenbedarf, sondern eine eigene Bezugsanlage. Aus Sicht des EEG oder der Kundschaft werde das oft anders verstanden. Typisch ist die Kühlung eines Speichers.
+Ein Beispiel ist der Eigenbedarf. Nach Aussage des Referenten ist laut TAB-Mittelspannung der Bayernwerk Netz GmbH eine Last, die der übergeordnete Entkupplungsschutz nicht abschalten darf, kein Eigenbedarf, sondern eine eigene Bezugsanlage. Aus Sicht des EEG oder der Kundschaft werde das oft anders verstanden. Ein Beispiel ist die Kühlung eines Speichers, wenn sie nicht abgeschaltet werden darf.
 
 Diese Frage entscheidet über das Konzept. Ist die Anlage eine Mischanlage, gelten ein eigenes Schutz- und Regelungskonzept und eine eigene Messung. Bayernwerk zeigt in der Schulung auch einen Fall, den das E.8 nicht abbilden kann: PV-Anlage, Speicher und Ladestation an einem Netzanschluss. Dann gehört der Hinweis „Mischanlage“ ins Bemerkungsfeld.
 
@@ -1091,7 +1091,7 @@ Auch der umgekehrte Weg trifft alle Beteiligten. Ermittelt das Anlagenzertifikat
 
 Jede Stelle arbeitet mit eigenen Fristen. Das E.9 muss bei der Erstellung des Anlagenzertifikats gültig sein, bei Bayernwerk derzeit zwei Jahre. Nach Aussage des Referenten kommt es trotzdem vor, dass ein Anlagenzertifikat mit abgelaufenem E.9 vorgelegt wird. Im ungünstigsten Fall muss das Anlagenzertifikat dann neu erstellt werden, wenn sich die nachfolgende TAB wesentlich geändert hat.
 
-Auch die Zeitpläne unterscheiden sich. Der Zeitplan der VDE-AR-N 4110 in der Fassung November 2018 sah das Anlagenzertifikat acht Wochen vor Bestellung bzw. Baubeginn der Übergabestation vor. Bayernwerk verlangt es mindestens vier Wochen vor der Inbetriebnahme der Übergabestation, ohne neue Station vier Wochen vor der Inbetriebsetzung der Erzeugungseinheiten. Worauf die Zertifizierung dabei wartet, erklärt unser Beitrag „Warum dauert der Zertifizierungsprozess länger als geplant?“.
+Auch die Zeitpläne unterscheiden sich. Der Zeitplan der VDE-AR-N 4110 in der Ausgabe 2023-09 sieht das Anlagenzertifikat als Richtwert acht Wochen vor Bestellung bzw. Baubeginn der Übergabestation vor. Bayernwerk verlangt es mindestens vier Wochen vor der Inbetriebnahme der Übergabestation, ohne neue Station vier Wochen vor der Inbetriebsetzung der Erzeugungseinheiten. Worauf die Zertifizierung dabei wartet, erklärt unser Beitrag „Warum dauert der Zertifizierungsprozess länger als geplant?“.
 
 ## Grund 5: Jede Stelle sieht nur ihren Teil
 
@@ -1100,6 +1100,14 @@ Probleme entstehen auf allen Seiten, nicht nur auf der Projektseite. Bayernwerk 
 Am Ende der Kette steht die Konformitätserklärung. Bayernwerk erteilt die endgültige Betriebserlaubnis erst, wenn die Konformitätserklärung vollständig ist und eine mängelfreie Anlage ausweist. Viele Konformitätserklärungen musste Bayernwerk nach Aussage des Referenten bereits bemängeln. Warum ein Anlagenzertifikat allein noch keine Betriebserlaubnis bringt, erklärt unser Beitrag „Warum erhalte ich trotz eines Anlagenzertifikats keine Betriebserlaubnis?“.
 
 Bayernwerk schließt die Schulung mit einem Appell an alle Planungsbüros. Sie sollen die VDE-AR-N 4110, den BDEW-Musterwortlaut, die FNN-Hinweise und die FAQs des VDE lesen. Sie sollen die Formulare des Netzbetreibers vollständig ausfüllen und alle Nachweise liefern, besonders für die Konformitätserklärung.
+
+## Ein Fall aus der MGI-Praxis
+
+Bei einem PV-Projekt in mehreren Bauabschnitten fiel dem Netzbetreiber eine Abweichung auf. Die Zahl der Wechselrichter im aktuellen Anlagenzertifikat stimmte nicht mit den Unterlagen zur Konformität der früheren Bauabschnitte überein. Der Grund lag in der Darstellung. Das Zertifikat fasste gleichartige Wechselrichter über die Bauabschnitte hinweg zusammen.
+
+MGI ordnete Anlagenbestand und Nachweise den einzelnen Bauabschnitten zu und erläuterte die Abweichung gegenüber Netzbetreiber und Zertifizierungsstelle. Der Netzbetreiber bestätigte, dass Stückzahlen und Leistungen grundsätzlich übereinstimmen. Die Bauabschnitte werden im Zertifikat noch eindeutig dargestellt, eine endgültige Freigabe des gesamten Vorgangs steht aus (Unternehmensangabe, Einzelfall, Stand Dezember 2026).
+
+Der Fall zeigt, wie eine Rückfrage entsteht, obwohl die Mengen grundsätzlich zusammenpassen.
 
 ## Wie Sie Reibung an den Schnittstellen vermeiden
 
