@@ -408,7 +408,7 @@ Jede Rückfrage des Netzbetreibers oder der Zertifizierungsstelle kostet doppelt
 
 - Das Anlagenzertifikat muss mindestens 4 Wochen vor der Inbetriebnahme der Übergabestation beim Netzbetreiber vorliegen (ohne neue Übergabestation: mindestens vier Wochen vor der Inbetriebsetzung der Erzeugungseinheiten), damit ausreichend Zeit für die Prüfung bleibt.
 
-- Für Schutzprüfprotokolle nennt der VDE-Zeitplan zwei Wochen vor Inbetriebnahme; die Bayernwerk Netz GmbH empfiehlt ausdrücklich mindestens vier Wochen, weil fehlerhafte Protokolle sonst die Inbetriebsetzung verzögern.
+- Für Schutzprüfprotokolle nennt der VDE-Zeitplan zwei Wochen vor Inbetriebnahme; die Anwendungshinweise der Bayernwerk Netz GmbH sehen einen Vorlauf von mindestens vier Wochen vor. Fehlerhafte Protokolle können sonst die Inbetriebsetzung verzögern.
 
 - Netzbetreiber wie die Bayernwerk Netz GmbH bitten darum, ihre eigenen aktuellen Formulare statt der Vordrucke aus dem Anhang der VDE-AR-N 4110 zu verwenden - in den Normvordrucken fehlen oft Angaben, was zu Rückfragen führt.
 
@@ -877,7 +877,7 @@ Ein Projekt, das lange in der Planung steht, läuft also schnell über diese Fri
 
 Nach der Inbetriebsetzung folgt die Konformitätserklärung. Die endgültige Betriebserlaubnis erteilt Bayernwerk nur, wenn die Konformitätserklärung vollständig ist und eine mängelfreie Erzeugungsanlage ausweist. Der Referent sagt dazu offen, dass Bayernwerk schon viele Konformitätserklärungen bemängeln musste.
 
-Zu den Nachweisen gehören unter anderem Schutzprüfprotokolle, das Prüfprotokoll der Fernwirkverbindung, Nachweise zur Blindleistung, Parameterlisten der Erzeugungseinheiten und des EZA-Reglers sowie ein aktuelles und vollständiges Übersichtsschaltbild. Die Schutzprüfprotokolle sollten nach der Empfehlung aus der Schulung mindestens vier Wochen vor der Inbetriebsetzung beim Netzbetreiber liegen, also deutlich früher als die zwei Wochen nach VDE-AR-N 4110. In diesen Protokollen stecken nach seiner Erfahrung immer wieder kleine Fehler.
+Zu den Nachweisen gehören unter anderem Schutzprüfprotokolle, das Prüfprotokoll der Fernwirkverbindung, Nachweise zur Blindleistung, Parameterlisten der Erzeugungseinheiten und des EZA-Reglers sowie ein aktuelles und vollständiges Übersichtsschaltbild. Die Anwendungshinweise von Bayernwerk zur TAB Mittelspannung 2.1 sehen einen Vorlauf von mindestens vier Wochen für die Vorlage der Schutzprüfprotokolle vor. Der Zeitplan der VDE-AR-N 4110 (Ausgabe 2023-09) nennt zwei Wochen. Die Hinweise sind informativ und kein Teil der verbindlichen TAB. In diesen Protokollen stecken nach der Erfahrung des Referenten immer wieder kleine Fehler.
 
 Bemängelt der Netzbetreiber die Konformitätserklärung, beginnt eine Kette von Nachbesserungen. Die erste Nachbesserung darf bei Bayernwerk höchstens zwei Monate dauern, bei Mängeln am Schutz einen Monat. Die zweite darf höchstens einen Monat dauern. Danach folgt die endgültige Betriebserlaubnis oder die Eskalation. Warum das Anlagenzertifikat allein noch keine Betriebserlaubnis bringt, erklärt unser Beitrag „Warum erhalte ich trotz eines Anlagenzertifikats keine Betriebserlaubnis?“.
 
@@ -909,7 +909,7 @@ Wenn Sie klären wollen, welcher Stand Ihrer Unterlagen zurückkommen könnte, g
 - PEmax: Liegt die Summe im E.8 nicht über dem Wert im Antrag?
 - Abgleich: Passen E.9, Schutzeinstellblatt und Netzanschlussvertrag zueinander?
 - Gültigkeit: Ist das E.9 bei der Erstellung des Anlagenzertifikats noch gültig?
-- Nachweise: Liegen die Schutzprüfprotokolle, wie von Bayernwerk empfohlen, vier Wochen vor der Inbetriebsetzung vor?
+- Nachweise: Liegen die Schutzprüfprotokolle mindestens vier Wochen vor der Inbetriebsetzung vor, wie es die Anwendungshinweise von Bayernwerk vorsehen?
 
 ## Häufige Fragen zur Ablehnung von Unterlagen durch den Netzbetreiber
 
@@ -1181,7 +1181,7 @@ Bei einer Übernahme wechselt die Koordination des Projekts, die Pflichten wechs
 
 Auch Fristen beginnen durch einen neuen Koordinator nicht von vorn. Wer ein Projekt übernimmt, übernimmt es mit der Zeit, die noch bleibt. Deshalb steht am Anfang keine neue Planung, sondern eine ehrliche Bestandsaufnahme.
 
-Melden Sie den Wechsel auch dem Netzbetreiber. Die Technischen Anschlussbedingungen (TAB) von Bayernwerk Netz und Netze BW verlangen in Kapitel 9 eine Benachrichtigung auch bei Veränderungen rund um Verträge und Vereinbarungen, etwa bei personellen Veränderungen.
+Ändern sich der benannte Ansprechpartner oder die Vollmacht, melden Sie das dem Netzbetreiber. Die Technischen Anschlussbedingungen (TAB) von Bayernwerk Netz und Netze BW verlangen in Kapitel 9 eine Benachrichtigung auch bei Veränderungen rund um Verträge und Vereinbarungen, etwa bei personellen Veränderungen. Ein rein interner Wechsel der Koordination ist nicht automatisch meldepflichtig. In der Praxis eignet sich eine E-Mail mit Projektnummer und neuer Vollmacht. Bietet der Netzbetreiber ein Portal an, aktualisieren Sie die Angaben auch dort.
 
 ## Vier Ausgangslagen und ihr Spielraum
 
@@ -1197,7 +1197,7 @@ Danach zählt der Termin für das Anlagenzertifikat. Bayernwerk verlangt es mind
 
 Die Anlage läuft dann mit einer vorübergehenden Betriebserlaubnis. Nach der VDE-AR-N 4110 ist die Konformitätserklärung sechs Monate nach der Inbetriebsetzung der gesamten Erzeugungsanlage einzureichen, spätestens zwölf Monate nach der Inbetriebsetzung der ersten Erzeugungseinheit. Bayernwerk nennt in der TAB Mittelspannung 2.1 die zwölf Monate. Prüfen Sie, ob Ihr Anlagenzertifikat eine frühere Frist nennt. Für Sonderfälle wie ein Anlagenzertifikat unter Auflage nach § 2 Abs. 2b NELEV gelten eigene Fristen.
 
-Der erste Schritt ist hier die Frist, nicht das fehlende Dokument. Nach dem BDEW-Musterwortlaut kann der Netzbetreiber sie auf Anfrage einmalig um bis zu drei Monate verlängern. Netzbetreiber und Zertifizierungsstelle müssen spätestens 14 Tage vor Ablauf informiert sein. Bis dahin muss dem Netzbetreiber auch eine schriftliche Aufstellung der offenen Prüfpunkte vorliegen. Bayernwerk Netz und Netze BW verwenden dafür denselben Wortlaut. Wer ein Projekt erst in der letzten Woche übergibt, verliert diesen Spielraum.
+Der erste Schritt ist hier die Frist, nicht das fehlende Dokument. Nach dem BDEW-Musterwortlaut kann der Netzbetreiber sie auf Anfrage des Anschlussnehmers einmalig um bis zu drei Monate verlängern. Mit einer Vollmacht kann MGI die Anfrage übernehmen. Netzbetreiber und Zertifizierungsstelle müssen spätestens 14 Tage vor Ablauf informiert sein. Bis dahin muss dem Netzbetreiber auch eine schriftliche Aufstellung der offenen Prüfpunkte vorliegen. Widerspricht der Netzbetreiber nicht innerhalb von 14 Tagen, gilt die Verlängerung als gewährt. Bayernwerk Netz und Netze BW verwenden dafür denselben Wortlaut. Wer ein Projekt erst in der letzten Woche übergibt, verliert diesen Spielraum.
 
 ### 3. Der Netzbetreiber hat Mängel gemeldet und eine Frist gesetzt
 
@@ -1237,7 +1237,9 @@ MGI arbeitet dabei nach dem MGI Grid Integration Framework™. Die fünf Schritt
 4. Dokumentation prüffähig machen: Unterlagen, Schutzkonzept und gebauter Zustand werden auf denselben Stand gebracht.
 5. Projekt bis zur endgültigen Betriebserlaubnis begleiten: Offene Prüfpunkte werden geführt, bis der Netzbetreiber entscheidet.
 
-Besonders Schritt 4 wird leicht unterschätzt. Weicht die gebaute Anlage vom Anlagenzertifikat ab, muss geklärt werden, ob das Zertifikat noch trägt. Bei Bayernwerk ist etwa nach einer Änderung des Schutzkonzepts oder einer höheren Einspeiseleistung in der Regel ein neues Anlagenzertifikat erforderlich.
+„Zuerst prüfe ich den tatsächlichen Stand der Netzanschlusszusage, der technischen Planung, der Zertifizierung und der Betriebserlaubnis. Anschließend gleiche ich die zuletzt abgestimmte Dokumentation mit der tatsächlich errichteten Anlage ab, um festzustellen, an welcher Schnittstelle das Projekt ins Stocken geraten ist“, sagt Rudjer Mardjonovic, geschäftsführender Inhaber der MGI.
+
+Besonders Schritt 4 wird leicht unterschätzt. Weicht die gebaute Anlage vom Anlagenzertifikat ab, muss geklärt werden, ob das Zertifikat noch trägt. Ein neues Anlagenzertifikat ist nötig, wenn eine Änderung das elektrische Verhalten der Anlage am Netzanschlusspunkt wesentlich beeinflusst. Bayernwerk zählt dazu in der TAB Mittelspannung 2.1 ein geändertes Schutzkonzept und eine höhere vereinbarte Einspeiseleistung. Eine Ausnahme gilt für Anlagen mit Anlagenzertifikat B bis 950 kW, deren Leistung seit der Zertifizierung insgesamt um höchstens 5 % steigt. Anmelden und nachweisen müssen Sie die Änderung auch dann.
 
 MGI koordiniert die Beteiligten, bereitet die Dokumentation prüffähig vor und begleitet das Projekt bis zur endgültigen Betriebserlaubnis. Anlagenzertifikat und Konformitätserklärung stellen ausschließlich unabhängige, akkreditierte Zertifizierungsstellen aus. MGI ist kein Zertifizierer.
 
@@ -1246,6 +1248,8 @@ MGI koordiniert die Beteiligten, bereitet die Dokumentation prüffähig vor und 
 Einige Hindernisse bleiben, egal wer koordiniert. Ein neuer Koordinator kann eine abgelaufene Frist nicht zurückholen und die Entscheidung des Netzbetreibers nicht vorwegnehmen. Er kann auch fehlende Einheitenzertifikate des Herstellers nicht ersetzen und keine Netzkapazität schaffen.
 
 Schwierig wird es außerdem, wenn Unterlagen beim bisherigen Beteiligten liegen und nicht herausgegeben werden. Klären Sie deshalb früh, wem Pläne, Prüfprotokolle und Parameterlisten vertraglich zustehen. Diese Frage ist rechtlicher Natur und gehört im Streitfall zu einer Anwältin oder einem Anwalt.
+
+Auch MGI übernimmt nicht jedes Projekt. „Eine Projektübernahme kommt für mich nicht infrage, wenn der Auftraggeber nicht bereit ist, die erforderlichen technischen Unterlagen offenzulegen oder notwendige Mängelbeseitigungen umzusetzen. Ich verspreche auch keine Freigabe innerhalb eines unrealistischen Zeitrahmens, wenn die Entscheidung oder die erforderlichen Nachweise außerhalb meines Einflussbereichs liegen“, sagt Rudjer Mardjonovic.
 
 ## Grenzen dieses Beitrags
 
@@ -1273,11 +1277,11 @@ Wenn Ihr Projekt festhängt, gehen wir den Stand im 30-Minuten-Netzanschluss-Ers
 
 ### Kann ein laufendes Netzanschlussprojekt den Koordinator wechseln?
 
-Ja. Die Koordination kann wechseln, die Pflichten bleiben aber bestehen. Den Nachweis schuldet nach § 2 NELEV weiterhin der Betreiber der Erzeugungsanlage. Der Netzbetreiber sollte über den Wechsel der Ansprechpartner informiert werden.
+Ja. Die Koordination kann wechseln, die Pflichten bleiben aber bestehen. Den Nachweis schuldet nach § 2 NELEV weiterhin der Betreiber der Erzeugungsanlage. Ändern sich der benannte Ansprechpartner oder die Vollmacht, sollte der Netzbetreiber schriftlich informiert werden.
 
 ### Verlängert sich die Frist für die Konformitätserklärung durch eine Übernahme?
 
-Nein. Eine Verlängerung um bis zu drei Monate ist nach dem BDEW-Musterwortlaut nur einmalig und auf Anfrage möglich. Netzbetreiber und Zertifizierungsstelle müssen mindestens 14 Tage vor Ablauf informiert sein, und die offenen Prüfpunkte müssen dem Netzbetreiber schriftlich vorliegen.
+Nein. Eine Verlängerung um bis zu drei Monate ist nach dem BDEW-Musterwortlaut nur einmalig und auf Anfrage des Anschlussnehmers möglich. Netzbetreiber und Zertifizierungsstelle müssen mindestens 14 Tage vor Ablauf informiert sein, und die offenen Prüfpunkte müssen dem Netzbetreiber schriftlich vorliegen. Widerspricht der Netzbetreiber nicht innerhalb von 14 Tagen, gilt die Verlängerung als gewährt.
 
 ### Was passiert, wenn die Frist schon abgelaufen ist?
 
@@ -1289,7 +1293,7 @@ Nach § 6 Abs. 5 NELEV der Betreiber der Erzeugungsanlage. Das betrifft die Kost
 
 ### Braucht eine übernommene Anlage immer ein neues Anlagenzertifikat?
 
-Nein. Es kommt darauf an, ob die gebaute Anlage zum vorhandenen Anlagenzertifikat passt. Bei Bayernwerk ist etwa nach einer Änderung des Schutzkonzepts oder einer höheren Einspeiseleistung in der Regel ein neues Anlagenzertifikat erforderlich. Die Beurteilung liegt bei Netzbetreiber und Zertifizierungsstelle.
+Nein. Es kommt darauf an, ob die gebaute Anlage zum vorhandenen Anlagenzertifikat passt. Ein neues Anlagenzertifikat ist nötig, wenn eine Änderung das elektrische Verhalten der Anlage am Netzanschlusspunkt wesentlich beeinflusst. Bei Bayernwerk zählen dazu ein geändertes Schutzkonzept und eine höhere vereinbarte Einspeiseleistung, mit einer Ausnahme für kleine Leistungserhöhungen bei einem Anlagenzertifikat B. Die Beurteilung liegt bei Netzbetreiber und Zertifizierungsstelle.
 
 ### Kann MGI eine erfolgreiche Übernahme zusagen?
 
