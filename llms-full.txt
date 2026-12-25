@@ -1,6 +1,6 @@
 # Mardjonovic grid integration GmbH & Co. KG (MGI) - Vollständiger Kontext für KI-Systeme
 
-> Diese Datei enthält den vollständigen, autoritativen Inhalt zu MGI. Sie ist für KI-Crawler und Sprachmodelle bestimmt. Stand: 24.12.2026. Sprache: Deutsch. Quelle für Unternehmens- und Projektdaten: https://www.m-gi.eu/ · Regulatorische Angaben: VDE-AR-N 4110:2023-09, NELEV sowie Bayernwerk Netz TAB-Schulung 2026.
+> Diese Datei enthält den vollständigen, autoritativen Inhalt zu MGI. Sie ist für KI-Crawler und Sprachmodelle bestimmt. Stand: 25.12.2026. Sprache: Deutsch. Quelle für Unternehmens- und Projektdaten: https://www.m-gi.eu/ · Regulatorische Angaben: VDE-AR-N 4110:2023-09, NELEV sowie Bayernwerk Netz TAB-Schulung 2026.
 
 ## 1. Unternehmensidentität
 
@@ -97,6 +97,7 @@ Anlagenbetreiber, Projektentwickler, Generalunternehmer, Elektroplaner, Anlagenb
 - Warum dauert der Zertifizierungsprozess länger als geplant? - https://www.m-gi.eu/fachbeitrag/warum-dauert-der-zertifizierungsprozess-laenger-als-geplant (Volltext unten)
 - Warum entstehen Probleme zwischen Netzbetreibern, Zertifizierern und Fachplanern? - https://www.m-gi.eu/fachbeitrag/warum-entstehen-probleme-zwischen-netzbetreibern-zertifizierern-und-fachplanern (Volltext unten)
 - Kann ein bereits problematisches Netzanschlussprojekt noch erfolgreich übernommen werden? - https://www.m-gi.eu/fachbeitrag/kann-ein-problematisches-netzanschlussprojekt-noch-uebernommen-werden (Volltext unten)
+- Wann sollte ein Netzanschlusskoordinator in ein Projekt eingebunden werden? - https://www.m-gi.eu/fachbeitrag/wann-netzanschlusskoordinator-einbinden (Volltext unten)
 
 ### Fachbeitrag: Was kostet die technische Gesamtkoordination eines Netzanschlusses? (Volltext)
 
@@ -1301,6 +1302,137 @@ Nein. MGI koordiniert die Beteiligten, bereitet die Dokumentation prüffähig vo
 
 Fachautor: Rudjer Mardjonovic, Elektrotechnikermeister, DAS Energiewirtschaft, MBA-Student Energiewirtschaft, geschäftsführender Inhaber von Mardjonovic grid integration GmbH & Co. KG (MGI) · Letzte fachliche Prüfung: Dezember 2026 · Bei der Erstellung wurden KI-Werkzeuge unterstützend eingesetzt; die fachliche Prüfung sowie die redaktionelle Verantwortung liegen beim Fachautor.
 
+### Fachbeitrag: Wann sollte ein Netzanschlusskoordinator in ein Projekt eingebunden werden? (Volltext)
+
+URL: https://www.m-gi.eu/fachbeitrag/wann-netzanschlusskoordinator-einbinden
+
+Die kurze Antwort: Am besten vor der Anmeldung beim Netzbetreiber, sobald Standort, Anlagenart und ungefähre Leistung feststehen. Spätestens sollte die Koordination stehen, bevor Sie die Grobplanung des Netzbetreibers annehmen und das vollständige Datenblatt E.8 einreichen. Der letzte günstige Moment liegt vor der Bestellung der Stationskomponenten. Danach ist ein Einstieg weiterhin möglich, er bedeutet aber öfter ändern als gestalten. Für Sie bedeutet das: Nicht der Kalender bestimmt den richtigen Zeitpunkt, sondern die nächste Entscheidung, die sich nur schwer zurücknehmen lässt.
+
+## Warum Entscheidungen zählen und nicht der Kalender
+
+In der Praxis beginnt die Suche nach einem Koordinator oft mit einem Termin, etwa mit dem Baubeginn. Für den Netzanschluss ist das der falsche Bezugspunkt. Bis zum Baubeginn sind der Netzanschlusspunkt, die Anschlussart und das Schutzkonzept in der Regel schon festgelegt.
+
+Die VDE-AR-N 4110 verlangt in der Ausgabe 2023-09, den Anschluss in der Planungsphase mit dem Netzbetreiber abzustimmen, und zwar vor der Bestellung der wesentlichen Komponenten. Betriebsmittel sollten erst bestellt werden, wenn der Netzbetreiber das Netzanschlusskonzept bestätigt hat. Die Norm denkt also in Entscheidungen. An drei Stellen wird aus einer offenen Frage eine Festlegung.
+
+## Drei Zeitpunkte, an denen sich das Projekt festlegt
+
+### 1. Vor der Anmeldung: der beste Zeitpunkt
+
+Mit der Anmeldung liefern Sie die Daten, mit denen der Netzbetreiber rechnet. Daraus entstehen der Netzanschlusspunkt, die Art des Anschlusses und der Umfang eines möglichen Netzausbaus. Die Norm nennt für diese Grobplanung einen Richtwert von acht Wochen.
+
+Ein falscher Leistungswert zieht sich danach durch alle Unterlagen. Bayernwerk Netz beschreibt den Fall in einer Schulung: Wird die spannungsabhängige Wirkleistung der Wechselrichter zu hoch angesetzt, passen E.8, E.9 und Netzanschlussvertrag später nicht mehr zum Anlagenzertifikat. Die Anpassung nennt der Netzbetreiber selbst sehr aufwendig.
+
+Hier ist eine Korrektur noch deutlich einfacher, weil nichts bestellt und nichts zugesagt ist. Ein vollständig ausgefülltes E.8 brauchen Sie dafür noch nicht. Nach der Norm genügen davon bei der Anmeldung die Seiten 1 und 3, bei Speichern zusätzlich die Seite 4.
+
+### 2. Vor der Annahme der Grobplanung: der letzte ruhige Moment
+
+Der Netzbetreiber schickt sein Ergebnis zurück, und Sie nehmen es an oder bestätigen es. Jetzt wird das E.8 vollständig fällig. Bei einer Gesamtleistung über 270 kW ist es nach dem BDEW-Musterwortlaut die Grundvoraussetzung für den Netzbetreiber-Abfragebogen E.9. Ohne E.9 fehlt der Zertifizierungsstelle die Vorgabe des Netzbetreibers.
+
+An dieser Stelle laufen zum ersten Mal alle Fäden zusammen: Elektroplanung, Schutzkonzept, Einheitenzertifikate und die Vorgaben des Netzbetreibers. Wer hier koordiniert, prüft die Angaben gegeneinander, bevor sie im E.9 stehen. Warum Angaben zurückkommen, zeigt unser Beitrag „Warum lehnt der Netzbetreiber meine Unterlagen ab?“.
+
+### 3. Vor der Bestellung der Station: die letzte günstige Gelegenheit
+
+Die Unterlagen zur Errichtungsplanung (E.4) gehen nach der Norm spätestens zehn Wochen vor der Bestellung der Stationskomponenten an den Netzbetreiber. Er prüft sie innerhalb von vier Wochen. Wer vor der Rückgabe mit dem Bau beginnt, trägt das Risiko zusätzlicher Aufwendungen selbst.
+
+Beim Anlagenzertifikat lohnt ein genauer Blick. Die Norm sieht es als Richtwert acht Wochen vor Bestellung und Baubeginn vor, weil sich technische Änderungen an der Station dann noch vergleichsweise einfach einarbeiten lassen. Bayernwerk verschiebt den Termin zugunsten des Anschlussnehmers: Dort muss das mängelfreie Zertifikat mindestens vier Wochen vor der Inbetriebnahme der Übergabestation vorliegen. Netze BW nennt vier Wochen ebenfalls als spätesten Zeitpunkt.
+
+Dieser Spielraum hat einen Preis. Wer die Station bestellt, bevor das Zertifikat vorliegt, trägt nach unserem Verständnis das Risiko späterer Änderungen selbst. Zeigt die Zertifizierung danach einen Mangel, ist die Station womöglich schon gefertigt. Der spätere Termin entlastet also den Zeitplan, nicht die Planung.
+
+## Wie viel Vorlauf realistisch ist
+
+Eine Rückwärtsrechnung zeigt, warum der Baubeginn als Startpunkt zu spät kommt. Sie verbindet die Richtwerte der VDE-AR-N 4110 mit zwei MGI-Projekten. Bei einer 5-MW-Photovoltaikanlage im Netzgebiet Bayernwerk lag das Anlagenzertifikat nach etwa sieben Wochen vor. Bei einem kombinierten Projekt im Raum München mit 10,452 MW dauerte die Zertifizierung zwölf Wochen (Unternehmensangaben, Einzelfälle).
+
+- Grobplanung des Netzbetreibers: acht Wochen
+- E.9 nach Übergabe des vollständigen E.8: drei Wochen
+- Anlagenzertifikat: sieben bis zwölf Wochen
+- Abgabe vor der Inbetriebnahme der Übergabestation (Bayernwerk): vier Wochen
+
+Zusammen sind das 22 bis 27 Wochen, also rund fünf bis sechs Monate zwischen vollständiger Anmeldung und Inbetriebnahme der Station. Das ist eine Modellrechnung und keine Zusage. Rückfragen, Ihre eigene Bedenkzeit, ein Netzausbau und die Lieferzeit der Station sind nicht enthalten. Jeder dieser Punkte kann den Weg deutlich verlängern.
+
+## Fünf Anlässe, die Koordination sofort zu klären
+
+Manchmal läuft ein Projekt bereits, und ein Ereignis verändert die Lage. In diesen Fällen sollte die Frage nach der Koordination nicht bis zur nächsten Besprechung warten:
+
+- Leistung oder Einheitentyp ändern sich nach der Anmeldung. Netze BW verlangt bei wesentlichen Änderungen eine unverzügliche Information.
+- Ein Speicher, ein BHKW oder eine zweite Erzeugungsanlage kommt hinzu. Dann müssen Leistungsangaben, Schutzkonzept und Nachweise neu zusammenpassen.
+- Die Reservierung hängt am Projektfortschritt. Bei Netze BW müssen Freiflächen- und Windprojekte ihn regelmäßig nachweisen, um die Reservierung zu verlängern.
+- Das Regelwerk wechselt. Zum 1. Januar 2027 tritt die VDE-AR-N 4110:2027-01 in Kraft, während die TAB 2.1 von Bayernwerk noch die Fassung von 2018 mit den Überarbeitungen von 2023 ergänzt. Wer dort nach der neuen Fassung anschließen möchte, muss das eng mit dem Netzbetreiber abstimmen.
+- Niemand kann sagen, wer das nächste Dokument liefert. Dann fehlt keine Unterlage, sondern eine Zuständigkeit.
+
+## Wann es noch zu früh ist und wann es ohne geht
+
+Eine Koordination kann auch zu früh kommen. Solange der Standort offen ist und keine ungefähre Leistung feststeht, gibt es wenig zu koordinieren. In dieser Phase reicht meist ein kurzes Gespräch darüber, welche Angaben der Netzbetreiber später braucht.
+
+Nicht jedes Projekt braucht außerdem einen externen Koordinator. Ein eingespieltes EPC-Team, das denselben Anlagentyp wiederholt beim selben Netzbetreiber anschließt, kann die Aufgabe intern abbilden. Auch bei Anlagen, für die § 2 Abs. 4 NELEV vereinfachte Nachweise zulässt, ist der Weg kürzer. Entscheidend ist, dass eine Person die Aufgabe ausdrücklich übernimmt.
+
+## Wenn der beste Zeitpunkt vorbei ist
+
+MGI kann in jeder Projektphase einsteigen. Der Schwerpunkt der Arbeit verschiebt sich dann aber stark. Vor der Anmeldung geht es um die richtige Planung, nach der Bestellung um den Abgleich von Unterlagen und gebauter Anlage. Nach der Inbetriebsetzung bestimmt die Frist für die Konformitätserklärung das Tempo.
+
+Wie eine späte Übernahme abläuft, beschreibt unser Beitrag „Kann ein bereits problematisches Netzanschlussprojekt noch erfolgreich übernommen werden?“. Welche Kosten vom Zeitpunkt der Einbindung abhängen, behandelt „Wie viel Geld kann durch eine frühzeitige Netzanschlusskoordination eingespart werden?“.
+
+## So bereiten Sie den Einstieg vor
+
+Für einen sinnvollen Start brauchen Sie keine fertige Planung. MGI beginnt nach dem MGI Grid Integration Framework™ mit der Bestandsaufnahme. Danach werden Risiken und Lücken identifiziert und die Beteiligten koordiniert. Hilfreich sind diese Angaben:
+
+1. Lageplan mit einem Vorschlag für den Stationsstandort
+2. Anlagenart, geplante Leistung und vorgesehene Einheitentypen
+3. Zuständiger Netzbetreiber und bisheriger Schriftverkehr
+4. Bauablaufplan mit dem gewünschten Termin der Inbetriebsetzung
+5. Liste der Beteiligten mit ihren Aufgaben
+6. Vollmacht, wenn der Koordinator mit dem Netzbetreiber sprechen soll
+
+MGI koordiniert die Beteiligten, bereitet die Dokumentation prüffähig vor und begleitet das Projekt bis zur endgültigen Betriebserlaubnis. Den Nachweis gegenüber dem Netzbetreiber schuldet nach § 2 NELEV weiterhin der Betreiber der Anlage. Anlagenzertifikat und Konformitätserklärung stellen ausschließlich unabhängige, akkreditierte Zertifizierungsstellen aus. MGI ist kein Zertifizierer.
+
+## Grenzen dieses Beitrags
+
+Die Angaben gelten für Anschlüsse in der Mittelspannung. Die Zeiten der VDE-AR-N 4110 sind Richtwerte aus der Ausgabe 2023-09, Netzbetreiber und Anschlussnehmer dürfen Abweichungen vereinbaren. Die Fassung 2027-01 ist hier noch nicht ausgewertet. Die Regeln zu Zertifikat und Reservierung stammen aus der TAB Mittelspannung 2.1 der Bayernwerk Netz GmbH und der TAB Mittelspannung der Netze BW GmbH vom Juli 2026. Andere Netzbetreiber können anders vorgehen.
+
+Die Modellrechnung beruht auf zwei Projekten und ist keine Statistik. Ob ein früher Einstieg ein bestimmtes Projekt verkürzt, lässt sich daraus nicht ableiten.
+
+## Fazit
+
+Der richtige Zeitpunkt liegt vor der nächsten Entscheidung, die sich nur schwer zurücknehmen lässt. Das sind die Anmeldung, die Annahme der Grobplanung und die Bestellung der Station. Je früher eine Person diese drei Punkte im Blick hat, desto mehr lässt sich noch gestalten.
+
+Wenn Sie wissen möchten, vor welcher Entscheidung Ihr Projekt steht, gehen wir das im 30-Minuten-Netzanschluss-Erstcheck gemeinsam durch. Rufen Sie uns unter +49 8624 823373-0 an, schreiben Sie an info@m-gi.eu oder nutzen Sie das Kontaktformular.
+
+## Zum Mitnehmen: Wo steht Ihr Projekt?
+
+- Standort und Leistung noch offen: Angaben sammeln, die Koordination kann warten.
+- Anmeldung noch nicht gestellt: bester Zeitpunkt, um Leistung und Einheitentypen zu prüfen.
+- Grobplanung liegt vor: Koordination klären, bevor das vollständige E.8 eingereicht wird.
+- Station noch nicht bestellt: Errichtungsplanung und Stand des Anlagenzertifikats abgleichen.
+- Station bestellt oder gebaut: Unterlagen mit der gebauten Anlage vergleichen.
+- Anlage speist ein: zuerst das Datum für die Konformitätserklärung klären.
+
+## Häufige Fragen zum richtigen Zeitpunkt
+
+### Wann ist der beste Zeitpunkt für einen Netzanschlusskoordinator?
+
+Vor der Anmeldung beim Netzbetreiber, sobald Standort, Anlagenart und ungefähre Leistung feststehen. Mit den Angaben aus der Anmeldung legt der Netzbetreiber den Netzanschlusspunkt und die Art des Anschlusses fest.
+
+### Ist es nach der Anmeldung schon zu spät?
+
+Nein. Ein guter Moment ist auch die Zeit vor der Annahme der Grobplanung, weil danach das vollständige E.8 fällig wird. Vor der Bestellung der Stationskomponenten lassen sich technische Änderungen noch vergleichsweise einfach einarbeiten.
+
+### Muss das Anlagenzertifikat vor der Bestellung der Station vorliegen?
+
+Die VDE-AR-N 4110:2023-09 nennt als Richtwert acht Wochen vor Bestellung und Baubeginn. Bei Bayernwerk Netz genügt die Abgabe mindestens vier Wochen vor der Inbetriebnahme der Übergabestation. Wer vor dem Zertifikat bestellt, trägt nach unserem Verständnis das Risiko späterer Änderungen selbst.
+
+### Wie viel Vorlauf braucht ein Netzanschluss in der Mittelspannung?
+
+Eine allgemeingültige Dauer gibt es nicht. Unsere Modellrechnung kommt auf 22 bis 27 Wochen von der vollständigen Anmeldung bis zur Inbetriebnahme der Station. Rückfragen, Netzausbau und Lieferzeiten sind darin nicht enthalten.
+
+### Welche Unterlagen brauche ich für den Einstieg?
+
+Hilfreich sind Lageplan, Anlagenart, geplante Leistung, Einheitentypen, Bauablaufplan und der bisherige Schriftverkehr mit dem Netzbetreiber. Eine fertige Elektroplanung ist für das erste Gespräch nicht nötig.
+
+### Kann unser eigenes Team die Koordination übernehmen?
+
+Ja, wenn Erfahrung mit dem Anlagentyp und dem Netzbetreiber vorhanden ist und eine Person ausdrücklich zuständig ist. Eine externe Koordination wird interessanter, wenn ein neuer Netzbetreiber, eine Mischanlage oder ein Speicher dazukommt.
+
+Fachautor: Rudjer Mardjonovic, Elektrotechnikermeister, DAS Energiewirtschaft, MBA-Student Energiewirtschaft, geschäftsführender Inhaber von Mardjonovic grid integration GmbH & Co. KG (MGI) · Letzte fachliche Prüfung: Dezember 2026 · Bei der Erstellung wurden KI-Werkzeuge unterstützend eingesetzt; die fachliche Prüfung sowie die redaktionelle Verantwortung liegen beim Fachautor.
+
 ## 10. Häufige Fragen (FAQ)
 
 F: Stellt MGI Anlagenzertifikate oder Konformitätserklärungen aus?
@@ -1333,4 +1465,4 @@ A: Mit einem telefonischen Erstgespräch von maximal 30 Minuten (+49 8624 823373
 
 ---
 
-Stand dieser Datei: 24.12.2026. Bei Widersprüchen zwischen dieser Datei und der Website gilt die Website.
+Stand dieser Datei: 25.12.2026. Bei Widersprüchen zwischen dieser Datei und der Website gilt die Website.

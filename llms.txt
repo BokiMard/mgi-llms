@@ -60,6 +60,8 @@ Anlagentypen: Photovoltaik, Batteriespeicher, Blockheizkraftwerke, hybride Erzeu
 
 - [Kann ein bereits problematisches Netzanschlussprojekt noch erfolgreich übernommen werden?](https://www.m-gi.eu/fachbeitrag/kann-ein-problematisches-netzanschlussprojekt-noch-uebernommen-werden): Vier Ausgangslagen bei der Übernahme (vor der Inbetriebsetzung, fehlende Konformitätserklärung, gemeldete Mängel, getrennte Anlage) mit Fristen nach § 6 NELEV und BDEW-Musterwortlaut, beschränkter Betriebserlaubnis nach VDE-AR-N 4110:2023-09, Ablauf in fünf Schritten und Grenzen, am Beispiel Bayernwerk Netz und Netze BW.
 
+- [Wann sollte ein Netzanschlusskoordinator in ein Projekt eingebunden werden?](https://www.m-gi.eu/fachbeitrag/wann-netzanschlusskoordinator-einbinden): Drei Entscheidungspunkte (vor der Anmeldung, vor der Annahme der Grobplanung, vor der Bestellung der Station) nach VDE-AR-N 4110:2023-09 und den TAB von Bayernwerk Netz und Netze BW, Modellrechnung mit 22 bis 27 Wochen Vorlauf, fünf Anlässe im laufenden Projekt und Grenzen.
+
 ## Unternehmen und Rechtliches
 
 - [Impressum](https://www.m-gi.eu/information/impressum): Firmierung, Sitz, Vertretung und Registereintrag.
