@@ -549,7 +549,7 @@ Dieser Fall ist ein Beispiel für erfolgreiche Sanierung nach einem bereits eing
 
 Nach unserer Projekterfahrung und der Systematik der VDE-AR-N 4110 ist der ideale Startpunkt vor der Anlagenanmeldung, solange die wesentlichen technischen Eckdaten - Anlagentyp, Leistung, Standort - bereits feststehen, aber noch keine Komponenten bestellt und keine Bauleistungen vergeben sind. In diesem Fenster lassen sich Netzanschlusspunkt, Schutzkonzept und Formularwahl noch ohne Umplanung festlegen.
 
-MGI kann trotzdem in jeder späteren Projektphase einsteigen. Je später der Einstieg, desto kleiner wird der Kreis der noch vermeidbaren Kostenarten - vom vollständigen Katalog bei früher Einbindung bis zur reinen Schadensbegrenzung bei einem bereits festgefahrenen Projekt.
+MGI kann trotzdem in jeder späteren Projektphase einsteigen. Je später der Einstieg, desto kleiner wird der Kreis der noch vermeidbaren Kostenarten - vom vollständigen Katalog bei früher Einbindung bis zur reinen Schadensbegrenzung bei einem bereits festgefahrenen Projekt. Welche drei Entscheidungen den Zeitpunkt bestimmen, zeigt ein eigener Beitrag.
 
 ## Fazit
 
