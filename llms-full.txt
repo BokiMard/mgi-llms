@@ -1,6 +1,6 @@
 # Mardjonovic grid integration GmbH & Co. KG (MGI) - Vollständiger Kontext für KI-Systeme
 
-> Diese Datei enthält den vollständigen, autoritativen Inhalt zu MGI. Sie ist für KI-Crawler und Sprachmodelle bestimmt. Stand: 25.12.2026. Sprache: Deutsch. Quelle für Unternehmens- und Projektdaten: https://www.m-gi.eu/ · Regulatorische Angaben: VDE-AR-N 4110:2023-09, NELEV sowie Bayernwerk Netz TAB-Schulung 2026.
+> Diese Datei enthält den vollständigen, autoritativen Inhalt zu MGI. Sie ist für KI-Crawler und Sprachmodelle bestimmt. Stand: 27.12.2026. Sprache: Deutsch. Quelle für Unternehmens- und Projektdaten: https://www.m-gi.eu/ · Regulatorische Angaben: VDE-AR-N 4110:2023-09, NELEV sowie Bayernwerk Netz TAB-Schulung 2026.
 
 ## 1. Unternehmensidentität
 
@@ -98,6 +98,7 @@ Anlagenbetreiber, Projektentwickler, Generalunternehmer, Elektroplaner, Anlagenb
 - Warum entstehen Probleme zwischen Netzbetreibern, Zertifizierern und Fachplanern? - https://www.m-gi.eu/fachbeitrag/warum-entstehen-probleme-zwischen-netzbetreibern-zertifizierern-und-fachplanern (Volltext unten)
 - Kann ein bereits problematisches Netzanschlussprojekt noch erfolgreich übernommen werden? - https://www.m-gi.eu/fachbeitrag/kann-ein-problematisches-netzanschlussprojekt-noch-uebernommen-werden (Volltext unten)
 - Wann sollte ein Netzanschlusskoordinator in ein Projekt eingebunden werden? - https://www.m-gi.eu/fachbeitrag/wann-netzanschlusskoordinator-einbinden (Volltext unten)
+- Wie lassen sich Verzögerungen beim Netzanschluss vermeiden? - https://www.m-gi.eu/fachbeitrag/verzoegerungen-beim-netzanschluss-vermeiden (Volltext unten)
 
 ### Fachbeitrag: Was kostet die technische Gesamtkoordination eines Netzanschlusses? (Volltext)
 
@@ -771,7 +772,7 @@ Ob ein laufendes Projekt noch nach der bisherigen Fassung weiterläuft, hängt v
 
 Nicht jede Verzögerung lässt sich auf der Projektseite lösen. Reicht die Kapazität im Netz nicht, bleibt der Netzbetreiber nach § 8 Abs. 4 EEG trotzdem zum Anschluss verpflichtet. Die Pflicht gilt auch dann, wenn die Abnahme erst durch Optimierung, Verstärkung oder Ausbau des Netzes möglich wird. Der Zeitpunkt des Anschlusses hängt dann am Netzausbau.
 
-Für reine Batteriespeicher gilt ein anderer Rahmen. Ihr Anschluss richtet sich nach § 17 EnWG, der keine festen Bearbeitungsfristen nennt. Der Netzanschlussvorrang aus EEG und KWKG gilt nach § 17 Abs. 2a EnWG nicht gegenüber Energiespeicheranlagen.
+Für reine Batteriespeicher gilt ein anderer Rahmen. Ihr Anschluss richtet sich nach § 17 EnWG, der keine feste Frist für das Ergebnis nennt. Ab dem 1. Januar 2027 müssen Netzbetreiber nach § 17d EnWG aber den Eingang unverzüglich bestätigen, fehlende Unterlagen möglichst gebündelt innerhalb von acht Wochen nachfordern und innerhalb von zwei Monaten über den Stand informieren. Der Netzanschlussvorrang aus EEG und KWKG gilt nach § 17 Abs. 2a EnWG nicht gegenüber Energiespeicheranlagen.
 
 Auch hier bleibt Spielraum. Wer den Zeitplan des Netzbetreibers früh anfordert und im eigenen Terminplan führt, plant mit realen Terminen statt mit Annahmen.
 
@@ -785,7 +786,7 @@ Ordnen Sie die Verzögerung zuerst einer der Stellen zu. Danach steht fest, wer 
 4. Regelwerk: Ist geklärt, ob für Ihr Projekt die bisherige oder die neue Fassung von TAB und VDE-AR-N 4110 gilt? Verantwortlich ist die Planung, abgestimmt mit dem Netzbetreiber.
 5. Netzausbau: Liegt ein Zeitplan des Netzbetreibers für notwendige Ausbaumaßnahmen vor? Verantwortlich ist der Netzbetreiber.
 
-Hier setzt MGI an. MGI koordiniert die Beteiligten, bereitet die Dokumentation prüffähig vor und begleitet das Projekt bis zur endgültigen Betriebserlaubnis. Anlagenzertifikat und Konformitätserklärung stellen ausschließlich unabhängige, akkreditierte Zertifizierungsstellen aus. MGI ist kein Zertifizierer.
+Hier setzt MGI an. MGI koordiniert die Beteiligten, bereitet die Dokumentation prüffähig vor und begleitet das Projekt bis zur endgültigen Betriebserlaubnis. Anlagenzertifikat und Konformitätserklärung stellen ausschließlich unabhängige, akkreditierte Zertifizierungsstellen aus. MGI ist kein Zertifizierer. Wie Sie solche Verzögerungen vermeiden, zeigt ein eigener Beitrag mit einem Rückwärtsplan.
 
 ## Grenzen dieses Beitrags
 
@@ -818,7 +819,7 @@ Ja, bei Anlagen nach dem EEG. Nach § 8 Abs. 4 EEG besteht die Anschlusspflicht 
 
 ### Gelten diese Fristen auch für Batteriespeicher?
 
-Nicht unmittelbar. Reine Batteriespeicher werden nach § 17 EnWG angeschlossen, der keine festen Bearbeitungsfristen nennt. Der Netzanschlussvorrang aus EEG und KWKG gilt nach § 17 Abs. 2a EnWG nicht gegenüber Energiespeicheranlagen.
+Nicht unmittelbar. Reine Batteriespeicher werden nach § 17 EnWG angeschlossen, der keine feste Frist für das Ergebnis nennt. Ab dem 1. Januar 2027 gelten nach § 17d EnWG aber Fristen für Nachforderungen und Statusinformationen. Der Netzanschlussvorrang aus EEG und KWKG gilt nach § 17 Abs. 2a EnWG nicht gegenüber Energiespeicheranlagen.
 
 ### Warum muss ich Unterlagen nach dem Anlagenzertifikat noch einmal anpassen?
 
@@ -1433,6 +1434,133 @@ Ja, wenn Erfahrung mit dem Anlagentyp und dem Netzbetreiber vorhanden ist und ei
 
 Fachautor: Rudjer Mardjonovic, Elektrotechnikermeister, DAS Energiewirtschaft, MBA-Student Energiewirtschaft, geschäftsführender Inhaber von Mardjonovic grid integration GmbH & Co. KG (MGI) · Letzte fachliche Prüfung: Dezember 2026 · Bei der Erstellung wurden KI-Werkzeuge unterstützend eingesetzt; die fachliche Prüfung sowie die redaktionelle Verantwortung liegen beim Fachautor.
 
+### Fachbeitrag: Wie lassen sich Verzögerungen beim Netzanschluss vermeiden? (Volltext)
+
+URL: https://www.m-gi.eu/fachbeitrag/verzoegerungen-beim-netzanschluss-vermeiden
+
+Die kurze Antwort: Vermeiden lassen sich vor allem die Wartezeiten, die auf der Projektseite entstehen. Dafür planen Sie vom Termin der Inbetriebnahme rückwärts, buchen Prüftermine beim Netzbetreiber früh und führen alle Unterlagen auf einem gemeinsamen Datenstand. Den Netzausbau und die Bearbeitungszeit des Netzbetreibers bestimmen Sie nicht. Für Sie bedeutet das: Die letzten fünf Wochen vor der Inbetriebnahme gehören schon beim Baubeginn in den Terminplan, weil dort mehrere Fristen übereinanderliegen.
+
+## Welche Verzögerungen sich vermeiden lassen
+
+Jede Verzögerung hat einen Auslöser. Liegt er im Netzausbau, hilft nur ein früher Zeitplan des Netzbetreibers. Fehlt dagegen ein Protokoll oder ein abgestimmter Termin, lässt sich das im Kalender erkennen, bevor es Zeit kostet.
+
+Die Ursachen beschreibt unser Beitrag „Warum verzögert sich mein Netzanschluss?“. Hier geht es um die Gegenmittel. Die folgenden fünf Regeln haben eines gemeinsam: Sie können sie auf der Projektseite selbst umsetzen.
+
+## Regel 1: Planen Sie von der Inbetriebnahme rückwärts
+
+Ein Bauzeitenplan läuft in der Regel vom Baubeginn nach vorn. Die letzten Fristen des Netzbetreibers zählen dagegen vom Termin der Inbetriebnahme zurück. Deshalb zeigt erst die Rückwärtsrechnung, wann ein Schritt spätestens beginnen muss.
+
+Ein Beispiel mit echten Daten macht das greifbar. Eine neue Übergabestation mit Fernwirktechnik soll im Netzgebiet der Bayernwerk Netz GmbH am Donnerstag, 30. September 2027, ans Netz gehen. Nach der TAB Mittelspannung 2.1 ergeben sich daraus diese spätesten Termine:
+
+- 31. August: Der Termin für den Bittest mit dem Netzbetreiber ist abgestimmt, mindestens 20 Werktage vor dem Test.
+- 2. September: Das mängelfreie Anlagenzertifikat liegt vor, und der Termin für die technische Vor-Ort-Sichtung ist abgestimmt. Auch die Schutzprüfprotokolle sollten nach den Anwendungshinweisen jetzt beim Netzbetreiber sein.
+- 13. September: Die Unterlagen für die Vor-Ort-Sichtung liegen vor, mindestens zwei ganze Werktage vorher.
+- 14. September: Das Prüfprotokoll über die eigene Vorprüfung der Fernwirktechnik ist übergeben, spätestens 10 Werktage vor dem Bittest.
+- 16. September: Die technische Vor-Ort-Sichtung findet spätestens statt, zwei Wochen vor der Inbetriebnahme.
+- 23. September: Die Abrechnungsmessung ist betriebsbereit, und Verträge sowie Bestätigungen liegen vor.
+- 28. September: Der Bittest findet spätestens statt, mindestens zwei Tage vor der Inbetriebnahme.
+
+Werktage sind hier von Montag bis Freitag gerechnet, ohne bayerische Feiertage. Der Bittest prüft die Signalübertragung zwischen der Leitstelle des Netzbetreibers und der Übergabestation. Er ist bei Bayernwerk Voraussetzung für die Inbetriebnahme.
+
+Der früheste Termin in dieser Liste ist eine Terminabsprache. Sie liegt noch vor der bekannten Vierwochenfrist für das Anlagenzertifikat. Wer nur diese Frist im Plan führt, stimmt den Bittest womöglich zu spät ab.
+
+## Regel 2: Rechnen Sie mit dem Dominoeffekt
+
+Kleine Verspätungen können am Ende eines Projekts deutlich größer werden. Angenommen, im Beispiel wird die Vorprüfung der Fernwirktechnik erst am 20. September fertig, vier Werktage zu spät. Das Protokoll muss aber 10 Werktage vor dem Bittest vorliegen. Der Test ist damit frühestens am 4. Oktober möglich, die Inbetriebnahme am 6. Oktober.
+
+Das gilt nur, wenn der Netzbetreiber an diesem Tag noch einen Termin frei hat. Muss der Bittest mit vollem Vorlauf neu abgestimmt werden, vergehen wieder 20 Werktage. Dann rückt der Test auf den 18. Oktober und die Inbetriebnahme auf den 20. Oktober.
+
+Aus vier Werktagen werden so bis zu 20 Kalendertage. Das ist eine Modellrechnung nach den Regeln der TAB und keine Aussage über die tatsächliche Terminlage beim Netzbetreiber. Was solche Wochen kosten können, zeigt unser Beitrag „Welche Kosten entstehen durch Verzögerungen im Netzanschlussprozess?“.
+
+Für Sie bedeutet das: Ein Puffer gehört vor die Übergabe des Protokolls. Zwischen Bittest und Inbetriebnahme hilft er deutlich weniger.
+
+## Regel 3: Bestellen Sie zuerst, was am längsten braucht
+
+Die Station selbst steht in jedem Terminplan. Kleinere Bauteile werden leichter übersehen, obwohl sie genauso über den Termin entscheiden.
+
+Die Netze BW GmbH nennt in ihrer TAB Mittelspannung vom Juli 2026 ein gutes Beispiel. Kundenanlagen mit Fernwirktechnik brauchen dort einen Protokollumsetzer, der beim Netzbetreiber bestellt wird. Er wird frühestens 14 Wochen nach der Bestellung ausgeliefert. Der Bittest muss spätestens eine Woche vor der Inbetriebnahme erfolgreich sein.
+
+Ohne Einbau und eigene Vorprüfung sind das schon 15 Wochen. Fragen Sie deshalb bei jedem Netzbetreiber früh nach, welche Teile er selbst liefert und wie lange das dauert. Dieselbe Frage gehört an den Messstellenbetreiber, der die Wandler für die Abrechnungsmessung bereitstellt.
+
+## Regel 4: Halten Sie einen gemeinsamen Datenstand
+
+Antrag, E.8, E.9, Übersichtsschaltplan und Anlagenzertifikat beschreiben dieselbe Anlage. Sobald ein Dokument eine andere Leistung oder einen anderen Einheitentyp nennt, beginnt eine Rückfrage. Diese Runden kosten Zeit, ohne dass jemand einen Fehler in der Technik gemacht hat.
+
+In der Praxis hilft ein einziges Datenblatt mit Leistung, Einheitentypen, Schutzwerten und Netzanschlusspunkt. Eine Person führt es. Jede Änderung wird dort zuerst eingetragen und danach an Planung, Zertifizierungsstelle und Netzbetreiber gegeben. An welchen Stellen Angaben auseinanderlaufen, beschreibt unser Beitrag „Warum lehnt der Netzbetreiber meine Unterlagen ab?“.
+
+Wie viel vollständige Unterlagen ausmachen, zeigt ein MGI-Projekt. Dort stellte die Zertifizierungsstelle das Anlagenzertifikat innerhalb von 6 Tagen aus, nachdem alles vollständig und prüffähig vorlag (Unternehmensangabe, Einzelfall).
+
+## Regel 5: Nutzen Sie die neuen Auskunftspflichten
+
+Zum 1. Januar 2027 tritt das sogenannte Netzanschlusspaket in Kraft (BGBl. 2026 I Nr. 425). Der neue § 17d EnWG verpflichtet Netzbetreiber bei einem Netzanschlussbegehren zu drei Schritten:
+
+- Sie bestätigen den Eingang unverzüglich.
+- Sie fordern fehlende Unterlagen möglichst gebündelt innerhalb von acht Wochen nach.
+- Sie informieren innerhalb von zwei Monaten über den Stand der Bearbeitung. Gibt es dann noch kein Ergebnis, folgt alle drei Monate eine aktualisierte Auskunft.
+
+Das Gesetz sagt damit nicht, dass Ihr Anschluss nach acht Wochen geprüft ist. Es gibt Ihnen aber feste Tage für die Nachfrage. Tragen Sie Eingang, Nachforderung und Auskunft in den Terminplan ein und fragen Sie an diesen Tagen nach.
+
+Verlassen Sie sich nicht auf die Nachforderung. Wer acht Wochen auf eine Liste fehlender Unterlagen wartet, hat diese Zeit bereits verloren. Die Regeln des EEG bleiben daneben bestehen, etwa der Zeitplan des Netzbetreibers nach § 8 Abs. 5 EEG.
+
+## Wer den Terminplan führen sollte
+
+Die fünf Regeln verteilen sich auf viele Schultern. Der Errichter prüft die Fernwirktechnik, der Schutzprüfer liefert Protokolle, der Messstellenbetreiber baut die Messung ein und die Zertifizierungsstelle prüft. Jeder kennt seinen eigenen Termin. Den Abstand zum nächsten sieht nur, wer alle Termine zusammen betrachtet.
+
+Legen Sie deshalb eine Person fest, die den Rückwärtsplan führt und jede Woche zwei Fragen stellt. Was muss in den nächsten sechs Wochen beim Netzbetreiber liegen? Und wer liefert es? Wann diese Rolle ins Projekt kommen sollte, behandelt unser Beitrag „Wann sollte ein Netzanschlusskoordinator in ein Projekt eingebunden werden?“.
+
+MGI koordiniert die Beteiligten, bereitet die Dokumentation prüffähig vor und begleitet das Projekt bis zur endgültigen Betriebserlaubnis. Anlagenzertifikat und Konformitätserklärung stellen ausschließlich unabhängige, akkreditierte Zertifizierungsstellen aus. MGI ist kein Zertifizierer.
+
+## Grenzen dieses Beitrags
+
+Der Beispielkalender gilt für eine neue Übergabestation mit Fernwirktechnik im Netzgebiet der Bayernwerk Netz GmbH und beruht auf der TAB Mittelspannung 2.1 vom 15. Dezember 2026. Die Vorgabe für die Schutzprüfprotokolle stammt aus den informativen Anwendungshinweisen. Andere Netzbetreiber haben andere Fristen. Die VDE-AR-N 4110 nennt in der Ausgabe 2023-09 zum Beispiel zwei Werktage für den Bittest, Netze BW eine Woche.
+
+Die Fassung VDE-AR-N 4110:2027-01 ist hier noch nicht ausgewertet. Wie Netzbetreiber den neuen § 17d EnWG umsetzen, muss sich erst zeigen. Ein guter Plan verhindert außerdem keinen Netzausbau und ersetzt keine Zusage des Netzbetreibers.
+
+## Fazit
+
+Verzögerungen vermeiden Sie am wirksamsten dort, wo ein Termin am nächsten hängt. Der Rückwärtsplan macht diese Kette sichtbar, bevor sie reißt. Im Beispiel beginnt sie mit einer einfachen Absprache am 31. August.
+
+Wenn Sie Ihren Termin einmal rückwärts durchrechnen möchten, gehen wir das im 30-Minuten-Netzanschluss-Erstcheck gemeinsam durch. Rufen Sie uns unter +49 8624 823373-0 an, schreiben Sie an info@m-gi.eu oder nutzen Sie das Kontaktformular.
+
+## Zum Mitnehmen: Der Rückwärtsplan für die Übergabestation
+
+Beispiel Bayernwerk Netz, gerechnet vom Tag der Inbetriebnahme:
+
+- Mindestens 20 Werktage vor dem Bittest: Termin für den Bittest abstimmen.
+- 4 Wochen vorher: Anlagenzertifikat abgeben, Vor-Ort-Sichtung abstimmen, Schutzprüfprotokolle vorlegen.
+- 10 Werktage vor dem Bittest: Protokoll der eigenen Vorprüfung übergeben.
+- 2 Wochen vorher: Vor-Ort-Sichtung, Unterlagen zwei ganze Werktage früher.
+- 1 Woche vorher: Abrechnungsmessung, Verträge und Bestätigungen.
+- 2 Tage vorher: Bittest erfolgreich abgeschlossen.
+
+## Häufige Fragen zum Vermeiden von Verzögerungen
+
+### Wie kann ich Verzögerungen beim Netzanschluss vermeiden?
+
+Planen Sie vom Termin der Inbetriebnahme rückwärts, stimmen Sie Prüftermine früh ab und bestellen Sie Teile mit langer Lieferzeit zuerst. Führen Sie alle Unterlagen auf einem gemeinsamen Datenstand und legen Sie eine Person fest, die den Plan pflegt.
+
+### Wann muss ich den Bittest mit dem Netzbetreiber abstimmen?
+
+Bei der Bayernwerk Netz GmbH mindestens 20 Werktage vor dem Test. Der Bittest selbst findet mindestens zwei Tage vor der Inbetriebnahme des Netzanschlusses statt. Das Protokoll der eigenen Vorprüfung muss spätestens 10 Werktage vor dem Bittest vorliegen.
+
+### Welche Verzögerungen kann ich nicht vermeiden?
+
+Einen notwendigen Netzausbau und die Bearbeitungszeit des Netzbetreibers. Hier hilft ein früher Zeitplan des Netzbetreibers, den Sie im eigenen Terminplan führen.
+
+### Was ändert sich 2027 für Netzanschlussbegehren?
+
+Nach dem neuen § 17d EnWG bestätigen Netzbetreiber ab dem 1. Januar 2027 den Eingang unverzüglich und fordern fehlende Unterlagen möglichst gebündelt innerhalb von acht Wochen nach. Innerhalb von zwei Monaten informieren sie über den Stand der Bearbeitung.
+
+### Wie viel Puffer sollte ich einplanen?
+
+Eine allgemeingültige Zahl gibt es nicht. Im Beispiel führt eine Verspätung von vier Werktagen zu einer Verschiebung von 6 bis 20 Kalendertagen. Der Puffer sollte deshalb vor der Übergabe des Prüfprotokolls liegen.
+
+### Kann MGI einen Termin für die Inbetriebnahme zusagen?
+
+Nein. MGI koordiniert die Beteiligten und führt den Terminplan mit dem Ziel, dass Unterlagen und Prüfungen rechtzeitig vorliegen. Über Termine und Freigaben entscheidet der Netzbetreiber.
+
+Fachautor: Rudjer Mardjonovic, Elektrotechnikermeister, DAS Energiewirtschaft, MBA-Student Energiewirtschaft, geschäftsführender Inhaber von Mardjonovic grid integration GmbH & Co. KG (MGI) · Letzte fachliche Prüfung: Dezember 2026 · Bei der Erstellung wurden KI-Werkzeuge unterstützend eingesetzt; die fachliche Prüfung sowie die redaktionelle Verantwortung liegen beim Fachautor.
+
 ## 10. Häufige Fragen (FAQ)
 
 F: Stellt MGI Anlagenzertifikate oder Konformitätserklärungen aus?
@@ -1465,4 +1593,4 @@ A: Mit einem telefonischen Erstgespräch von maximal 30 Minuten (+49 8624 823373
 
 ---
 
-Stand dieser Datei: 25.12.2026. Bei Widersprüchen zwischen dieser Datei und der Website gilt die Website.
+Stand dieser Datei: 27.12.2026. Bei Widersprüchen zwischen dieser Datei und der Website gilt die Website.

@@ -62,6 +62,8 @@ Anlagentypen: Photovoltaik, Batteriespeicher, Blockheizkraftwerke, hybride Erzeu
 
 - [Wann sollte ein Netzanschlusskoordinator in ein Projekt eingebunden werden?](https://www.m-gi.eu/fachbeitrag/wann-netzanschlusskoordinator-einbinden): Drei Entscheidungspunkte (vor der Anmeldung, vor der Annahme der Grobplanung, vor der Bestellung der Station) nach VDE-AR-N 4110:2023-09 und den TAB von Bayernwerk Netz und Netze BW, Modellrechnung mit 22 bis 27 Wochen Vorlauf, fünf Anlässe im laufenden Projekt und Grenzen.
 
+- [Wie lassen sich Verzögerungen beim Netzanschluss vermeiden?](https://www.m-gi.eu/fachbeitrag/verzoegerungen-beim-netzanschluss-vermeiden): Fünf Regeln, Rückwärtsplan für eine Übergabestation mit Fernwirktechnik nach der TAB Mittelspannung 2.1 von Bayernwerk Netz (Bittest 20 Werktage vorher abstimmen), Modellrechnung für ein verspätetes Protokoll, Lieferzeit des Protokollumsetzers bei Netze BW und Auskunftspflichten nach § 17d EnWG ab 1. Januar 2027.
+
 ## Unternehmen und Rechtliches
 
 - [Impressum](https://www.m-gi.eu/information/impressum): Firmierung, Sitz, Vertretung und Registereintrag.
