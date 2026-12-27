@@ -65,7 +65,7 @@ Primärer Einstieg: telefonisches Erstgespräch mit einer Dauer von maximal 30 M
 
 Weitere Kennwerte einzelner Projekte stehen auf den jeweiligen Projektseiten.
 
-## 7. Fachlicher Rahmen: Fristen, Rechtsfolgen und Stichtage (Stand 24.12.2026)
+## 7. Fachlicher Rahmen: Fristen, Rechtsfolgen und Stichtage (Stand 27.12.2026)
 
 Nachweisfristen nach VDE-AR-N 4110 (Abschnitt 11.5.4): Die Konformitätserklärung ist sechs Monate nach Inbetriebsetzung der gesamten Erzeugungsanlage beim Netzbetreiber einzureichen, spätestens zwölf Monate nach Inbetriebsetzung der ersten Erzeugungseinheit. Für Sonderfälle wie ein Anlagenzertifikat unter Auflage nach § 2 Abs. 2b NELEV gelten eigene Fristen. Wird die Konformitätserklärung nicht fristgemäß eingereicht, erlischt die vorübergehende Betriebserlaubnis. Ist das 6-Monats-Fenster für die Gesamtanlage nicht zu halten, sind bauabschnittsweise Anlagenzertifikate und Konformitätserklärungen zulässig.
 
@@ -76,6 +76,8 @@ Fristverlängerung (BDEW-Musterwortlaut, bei der Bayernwerk Netz GmbH in Kraft s
 Prozessfristen der Bayernwerk Netz GmbH (TAB-Schulung 2026): Das Anlagenzertifikat muss mindestens vier Wochen vor der Inbetriebnahme der Übergabestation vorliegen (ohne neue Übergabestation: mindestens vier Wochen vor der Inbetriebsetzung der Erzeugungseinheiten). Für die erste Nachbesserung einer Konformitätserklärung gelten nach NELEV maximal zwei Monate, bei Mängeln am Schutz ein Monat; für eine zweite Nachbesserung maximal ein weiterer Monat. Der Netzbetreiber-Abfragebogen E.9 ist derzeit zwei Jahre gültig; mit Einführung der neuen TAR voraussichtlich kürzer.
 
 Stichtage der Regelwerke: Seit dem 15.12.2026 gilt die TAB-Mittelspannung 2.1 (zuvor 2.0 seit dem 15.06.2026); die bisher abgestimmte TAB darf nur anwenden, wer die Errichtungsplanung (E.4) bis zum 14.12.2026 vollständig eingereicht hat. Die VDE-AR-N 4110:2027-01 tritt am 1. Januar 2027 in Kraft. Ob für ein laufendes Projekt noch die bisherige Fassung gilt, hängt von den Übergangsbestimmungen der finalen Anwendungsregel und den Vorgaben des zuständigen Netzbetreibers ab. Die Fernwirk-Richtlinie NT-10-24 ist durch die Netzrichtlinie N11-14.833-DE-BAGE ersetzt; seit dem 15.12.2026 gilt das Fernwirkprotokoll IEC 60870-5-104 statt IEC 60870-5-101.
+
+Netzanschlusspaket (BGBl. 2026 I Nr. 425, in Kraft ab dem 1. Januar 2027): Neue Freiflächenanlagen dürfen grundsätzlich höchstens 70 Prozent ihrer installierten Leistung einspeisen, in kapazitätslimitierten Netzgebieten 50 Prozent (§ 8 Abs. 1 EEG). Ausgenommen sind Anlagen mit Zuschlag aus einem Gebotstermin vor dem 1. Juli 2027 oder mit Inbetriebnahme vor diesem Tag (§ 8 Abs. 1a EEG). Verteilnetzbetreiber fordern fehlende Unterlagen zum Netzanschlussbegehren möglichst gebündelt innerhalb von acht Wochen nach, Netzbetreiber informieren innerhalb von zwei Monaten über den Stand (§ 17d EnWG). Nicht mehr benötigte Reservierungen sind unverzüglich zu melden (§ 17f EnWG). Die NELEV ändert dieses Gesetz nicht.
 
 Aus der MGI-Projektpraxis (Unternehmensangabe): In den von MGI begleiteten Projekten kam es bislang zu keiner einzigen Abschaltung wegen versäumter Nachweisfristen.
 
@@ -444,6 +446,8 @@ Diese Kostenart entsteht nicht fortlaufend, sondern sprunghaft an festen Stichta
 
 - Auch Nachweisdokumente altern: Der Netzbetreiber-Abfragebogen E.9 ist derzeit zwei Jahre gültig; mit Einführung der neuen TAR wird die Gültigkeit aufgrund der Übergangsfristen voraussichtlich kürzer ausfallen. Läuft ein E.9 vor dem Anlagenzertifikat ab, ist im ungünstigsten Fall ein neues Anlagenzertifikat erforderlich.
 
+Ein weiterer Stichtag steht im Gesetz und gilt bundesweit. Mit dem Netzanschlusspaket (BGBl. 2026 I Nr. 425) wird die Einspeiseleistung neuer Freiflächenanlagen begrenzt. Der Anspruch auf Netzanschluss umfasst dann grundsätzlich höchstens 70 Prozent der installierten Leistung (§ 8 Abs. 1 EEG). In Netzgebieten, die der Netzbetreiber als kapazitätslimitiert ausgewiesen hat, sind es 50 Prozent. Ausgenommen sind Anlagen mit Zuschlag aus einem Gebotstermin vor dem 1. Juli 2027 oder mit Inbetriebnahme vor diesem Tag (§ 8 Abs. 1a EEG). Für Windenergie an Land gelten eigene Grenzen.
+
 Für Sie bedeutet das: Eine Verzögerung kann beim Überschreiten eines relevanten Stichtags zusätzliche sprunghafte Anpassungs- oder Nachrüstungskosten verursachen. Zum Fristenmanagement gehört deshalb immer der Abgleich des Projektterminplans mit den Übergangsfristen der Regelwerke.
 
 ## Kostenart 7: Interne Opportunitätskosten
@@ -498,7 +502,7 @@ Ja. Seit dem 15.06.2026 gilt bei der Bayernwerk Netz GmbH der BDEW-Musterwortlau
 
 ### Können Verzögerungen dazu führen, dass für mein Projekt neue technische Regeln gelten?
 
-Ja. Im Netzgebiet der Bayernwerk Netz GmbH gilt seit dem 15.12.2026 die TAB-Mittelspannung 2.1; eine frühere TAB gilt nur noch bei vollständiger E.4-Einreichung bis zum 14.12.2026. Die VDE-AR-N 4110:2027-01 tritt am 1. Januar 2027 in Kraft. Ob für ein laufendes Projekt noch die bisherige Fassung gilt, hängt von den Übergangsbestimmungen der finalen Anwendungsregel und den Vorgaben des zuständigen Netzbetreibers ab. Seit dem 15.12.2026 gilt zudem die neue Fernwirk-Richtlinie gemäß IEC 60870-5-104. Wer einen Stichtag reißt, plant nach neuen Anforderungen.
+Ja. Im Netzgebiet der Bayernwerk Netz GmbH gilt seit dem 15.12.2026 die TAB-Mittelspannung 2.1; eine frühere TAB gilt nur noch bei vollständiger E.4-Einreichung bis zum 14.12.2026. Die VDE-AR-N 4110:2027-01 tritt am 1. Januar 2027 in Kraft. Ob für ein laufendes Projekt noch die bisherige Fassung gilt, hängt von den Übergangsbestimmungen der finalen Anwendungsregel und den Vorgaben des zuständigen Netzbetreibers ab. Seit dem 15.12.2026 gilt zudem die neue Fernwirk-Richtlinie gemäß IEC 60870-5-104. Für neue Freiflächenanlagen kommt ein gesetzlicher Stichtag hinzu. Ohne Zuschlag aus einem Gebotstermin vor dem 1. Juli 2027 und ohne Inbetriebnahme vor diesem Tag ist die Einspeiseleistung grundsätzlich auf 70 Prozent der installierten Leistung begrenzt. In kapazitätslimitierten Netzgebieten sind es 50 Prozent (§ 8 Abs. 1 und 1a EEG). Wer einen Stichtag reißt, plant nach neuen Anforderungen.
 
 ### Ersetzt ein Netzanschlusskoordinator den Zertifizierer?
 
@@ -522,7 +526,7 @@ Unser Beitrag "Welche Kosten entstehen durch Verzögerungen im Netzanschlussproz
 
 - Rückfragen und Nachbesserungsschleifen (Kostenart 4): Diese Kostenart entsteht überhaupt nur, wenn die Erstunterlagen unvollständig oder inkonsistent sind. Wird die Anlagenanmeldung von Anfang an technisch koordiniert - korrekte Formulare, vollständige Angaben, mit dem Netzbetreiber abgestimmte Werte -, entsteht der Anlass für die Rückfrage gar nicht erst.
 
-- Regelwechsel-Kosten (Kostenart 6): Die TAB-Mittelspannung 2.1 der Bayernwerk Netz GmbH und die Netzrichtlinie N11-14.833-DE-BAGE zur Fernwirktechnik gelten seit dem 15.12.2026, die VDE-AR-N 4110:2027-01 ab dem 1. Januar 2027 - jeder dieser Stichtage hat feste Übergangsregeln. Nur ein Projekt, das seinen Terminplan von Beginn an gegen diese Stichtage prüft, kann sie einhalten. Wer erst spät einsteigt, kann verpasste Stichtage nicht mehr rückgängig machen, sondern muss nach den dann geltenden, oft strengeren Anforderungen nachrüsten.
+- Regelwechsel-Kosten (Kostenart 6): Die TAB-Mittelspannung 2.1 der Bayernwerk Netz GmbH und die Netzrichtlinie N11-14.833-DE-BAGE zur Fernwirktechnik gelten seit dem 15.12.2026, die VDE-AR-N 4110:2027-01 ab dem 1. Januar 2027 - jeder dieser Stichtage hat feste Übergangsregeln. Hinzu kommt der 1. Juli 2027: Neue Freiflächenanlagen dürfen dann grundsätzlich nur noch 70 Prozent ihrer installierten Leistung einspeisen, in kapazitätslimitierten Netzgebieten 50 Prozent (§ 8 Abs. 1 EEG). Ausgenommen sind Anlagen mit Zuschlag aus einem Gebotstermin vor dem 1. Juli 2027 oder mit Inbetriebnahme vor diesem Tag. Nur ein Projekt, das seinen Terminplan von Beginn an gegen diese Stichtage prüft, kann sie einhalten. Wer erst spät einsteigt, kann verpasste Stichtage nicht mehr rückgängig machen, sondern muss nach den dann geltenden, oft strengeren Anforderungen nachrüsten.
 
 - Vertragliche Folgekosten (Kostenart 3): Ein realistischer Terminplan gegenüber Investoren und Stromabnehmern lässt sich nur aufstellen, wenn die Netzanschluss-Fristenkette von Anfang an bekannt ist.
 
@@ -740,7 +744,7 @@ Die kurze Antwort: Auf der Projektseite gibt es vier Stellen, an denen sich ein 
 
 Für Anlagen nach dem EEG regelt § 8 EEG den Ablauf. Nach dem Anschlussbegehren übermittelt der Netzbetreiber unverzüglich einen genauen Zeitplan. Darin stehen die Arbeitsschritte und die Informationen, die er vom Anschlussbegehrenden braucht (§ 8 Abs. 5 EEG).
 
-Erst danach beginnt die eigentliche Frist. Spätestens acht Wochen nach Eingang der erforderlichen Informationen teilt der Netzbetreiber das Ergebnis seiner Netzverträglichkeitsprüfung mit (§ 8 Abs. 6 EEG). Dazu gehören ein Zeitplan für den Anschluss, der Verknüpfungspunkt und ein detaillierter Kostenvoranschlag.
+Erst danach beginnt die eigentliche Frist. Spätestens acht Wochen nach Eingang der erforderlichen Informationen teilt der Netzbetreiber das Ergebnis seiner Netzverträglichkeitsprüfung mit (§ 8 Abs. 6 EEG). Dazu gehören ein Zeitplan für den Anschluss, der Verknüpfungspunkt und ein detaillierter Kostenvoranschlag. Ab dem 1. Januar 2027 kommt die Angabe hinzu, ob der Punkt in einem kapazitätslimitierten Netzgebiet liegt.
 
 Der entscheidende Punkt steckt im Wort „erforderlich“. Fehlt eine Angabe, beginnen die acht Wochen nicht. Jede Rückfrage verschiebt also den Start der Prüfung. In der Praxis erwarten Netzbetreiber zudem ihre eigenen Vordrucke. Die Bayernwerk Netz GmbH bittet ausdrücklich darum, ihre aktuellen Formulare statt der Vordrucke aus dem Anhang der VDE-AR-N 4110 zu verwenden und das E.8 digital auszufüllen.
 
@@ -770,7 +774,7 @@ Ob ein laufendes Projekt noch nach der bisherigen Fassung weiterläuft, hängt v
 
 ## Was auf der Netzseite liegt
 
-Nicht jede Verzögerung lässt sich auf der Projektseite lösen. Reicht die Kapazität im Netz nicht, bleibt der Netzbetreiber nach § 8 Abs. 4 EEG trotzdem zum Anschluss verpflichtet. Die Pflicht gilt auch dann, wenn die Abnahme erst durch Optimierung, Verstärkung oder Ausbau des Netzes möglich wird. Der Zeitpunkt des Anschlusses hängt dann am Netzausbau.
+Nicht jede Verzögerung lässt sich auf der Projektseite lösen. Reicht die Kapazität im Netz nicht, bleibt der Netzbetreiber nach § 8 Abs. 4 EEG trotzdem zum Anschluss verpflichtet. Die Pflicht gilt auch dann, wenn die Abnahme erst durch Optimierung, Verstärkung oder Ausbau des Netzes möglich wird. Der Zeitpunkt des Anschlusses hängt dann am Netzausbau. Für neue Freiflächenanlagen umfasst der Anspruch ab 2027 allerdings grundsätzlich nur noch 70 Prozent der installierten Leistung, in kapazitätslimitierten Netzgebieten 50 Prozent (§ 8 Abs. 1 EEG). Ausgenommen sind Anlagen mit Zuschlag aus einem Gebotstermin vor dem 1. Juli 2027 oder mit Inbetriebnahme vor diesem Tag.
 
 Für reine Batteriespeicher gilt ein anderer Rahmen. Ihr Anschluss richtet sich nach § 17 EnWG, der keine feste Frist für das Ergebnis nennt. Ab dem 1. Januar 2027 müssen Netzbetreiber nach § 17d EnWG aber den Eingang unverzüglich bestätigen, fehlende Unterlagen möglichst gebündelt innerhalb von acht Wochen nachfordern und innerhalb von zwei Monaten über den Stand informieren. Der Netzanschlussvorrang aus EEG und KWKG gilt nach § 17 Abs. 2a EnWG nicht gegenüber Energiespeicheranlagen.
 
@@ -815,7 +819,7 @@ Bei Anlagen nach dem EEG teilt der Netzbetreiber das Ergebnis spätestens acht W
 
 ### Muss der Netzbetreiber anschließen, wenn das Netz ausgebaut werden muss?
 
-Ja, bei Anlagen nach dem EEG. Nach § 8 Abs. 4 EEG besteht die Anschlusspflicht auch, wenn die Abnahme erst durch Optimierung, Verstärkung oder Ausbau des Netzes möglich wird. Der Zeitpunkt des Anschlusses hängt dann am Netzausbau.
+Ja, bei Anlagen nach dem EEG. Nach § 8 Abs. 4 EEG besteht die Anschlusspflicht auch, wenn die Abnahme erst durch Optimierung, Verstärkung oder Ausbau des Netzes möglich wird. Der Zeitpunkt des Anschlusses hängt dann am Netzausbau. Für neue Freiflächenanlagen umfasst der Anspruch ab 2027 allerdings grundsätzlich nur noch 70 Prozent der installierten Leistung, in kapazitätslimitierten Netzgebieten 50 Prozent (§ 8 Abs. 1 EEG). Ausgenommen sind Anlagen mit Zuschlag aus einem Gebotstermin vor dem 1. Juli 2027 oder mit Inbetriebnahme vor diesem Tag.
 
 ### Gelten diese Fristen auch für Batteriespeicher?
 
@@ -856,6 +860,10 @@ Die VDE-AR-N 4110 enthält Mustervordrucke von E.1 bis E.17. Der Antrag geht nac
 Der Grund ist einfach. In den Mustervordrucken fehlen oft Angaben, die der Netzbetreiber braucht, und das führt nach Aussage des Referenten immer wieder zu Rückfragen. Beim Datenblatt E.8 kommt hinzu, dass es nach seiner Erfahrung meistens fehlerhaft ausgefüllt wird. Bayernwerk bietet deshalb eine digitale Fassung an und bittet darum, das E.8 elektronisch auszufüllen.
 
 Zwei Regeln aus derselben Schulung verhindern weitere Runden. Es geht ein vollständiges E.8 für die Gesamtanlage an den Netzbetreiber, kein Teilstand. Bei Mischanlagen aus Photovoltaik, Speicher und Ladepunkten bildet das Formular den Fall nicht immer ab. Dann gehört der Hinweis „Mischanlage“ in das Bemerkungsfeld.
+
+Für das Netzanschlussbegehren selbst gelten ab dem 1. Januar 2027 neue Regeln. Nach § 17d EnWG müssen Verteilnetzbetreiber auf ihrer Internetseite angeben, welche Informationen sie für welche Anlagenart brauchen. Fehlende Unterlagen fordern sie möglichst gebündelt innerhalb von acht Wochen nach. Diese Frist betrifft nur das Netzanschlussbegehren, nicht die Nachweise zur Konformitätserklärung. Die Regeln des EEG bleiben daneben bestehen. Für Sie bedeutet das: Prüfen Sie diese Angaben vor dem Einreichen, statt auf eine Nachforderung zu warten.
+
+Spätestens ab dem 1. Januar 2028 müssen Netzbetreiber außerdem ein digitales Netzanschlussportal anbieten (§ 17e EnWG). Sie dürfen dann verlangen, dass Unterlagen nur dort eingehen.
 
 ## Grund 2: Angaben passen nicht zueinander
 
@@ -1329,6 +1337,8 @@ Hier ist eine Korrektur noch deutlich einfacher, weil nichts bestellt und nichts
 
 Der Netzbetreiber schickt sein Ergebnis zurück, und Sie nehmen es an oder bestätigen es. Jetzt wird das E.8 vollständig fällig. Bei einer Gesamtleistung über 270 kW ist es nach dem BDEW-Musterwortlaut die Grundvoraussetzung für den Netzbetreiber-Abfragebogen E.9. Ohne E.9 fehlt der Zertifizierungsstelle die Vorgabe des Netzbetreibers.
 
+Bei EEG-Anlagen teilt der Netzbetreiber ab dem 1. Januar 2027 außerdem mit, ob der Netzverknüpfungspunkt in einem kapazitätslimitierten Netzgebiet liegt (§ 8 Abs. 6 EEG). Dort sinkt die zulässige Einspeiseleistung neuer Freiflächenanlagen grundsätzlich von 70 auf 50 Prozent der installierten Leistung. Ausnahmen regelt § 8 Abs. 1a EEG. Lesen Sie diesen Hinweis, bevor Sie das Ergebnis annehmen.
+
 An dieser Stelle laufen zum ersten Mal alle Fäden zusammen: Elektroplanung, Schutzkonzept, Einheitenzertifikate und die Vorgaben des Netzbetreibers. Wer hier koordiniert, prüft die Angaben gegeneinander, bevor sie im E.9 stehen. Warum Angaben zurückkommen, zeigt unser Beitrag „Warum lehnt der Netzbetreiber meine Unterlagen ab?“.
 
 ### 3. Vor der Bestellung der Station: die letzte günstige Gelegenheit
@@ -1356,8 +1366,8 @@ Manchmal läuft ein Projekt bereits, und ein Ereignis verändert die Lage. In di
 
 - Leistung oder Einheitentyp ändern sich nach der Anmeldung. Netze BW verlangt bei wesentlichen Änderungen eine unverzügliche Information.
 - Ein Speicher, ein BHKW oder eine zweite Erzeugungsanlage kommt hinzu. Dann müssen Leistungsangaben, Schutzkonzept und Nachweise neu zusammenpassen.
-- Die Reservierung hängt am Projektfortschritt. Bei Netze BW müssen Freiflächen- und Windprojekte ihn regelmäßig nachweisen, um die Reservierung zu verlängern.
-- Das Regelwerk wechselt. Zum 1. Januar 2027 tritt die VDE-AR-N 4110:2027-01 in Kraft, während die TAB 2.1 von Bayernwerk noch die Fassung von 2018 mit den Überarbeitungen von 2023 ergänzt. Wer dort nach der neuen Fassung anschließen möchte, muss das eng mit dem Netzbetreiber abstimmen.
+- Die Reservierung hängt am Projektfortschritt. Bei Netze BW müssen Freiflächen- und Windprojekte ihn regelmäßig nachweisen, um die Reservierung zu verlängern. Nach § 17f EnWG erarbeiten die Verteilnetzbetreiber gemeinsame Regeln für Reservierungen ab 135 kW in der Mittelspannung. Sie müssen bis zum 23. Dezember 2027 bei der Bundesnetzagentur vorliegen. Eine Reservierung, die Sie nicht mehr brauchen, müssen Sie schon ab dem 1. Januar 2027 unverzüglich melden.
+- Das Regelwerk wechselt. Zum 1. Januar 2027 tritt die VDE-AR-N 4110:2027-01 in Kraft, während die TAB 2.1 von Bayernwerk noch die Fassung von 2018 mit den Überarbeitungen von 2023 ergänzt. Wer dort nach der neuen Fassung anschließen möchte, muss das eng mit dem Netzbetreiber abstimmen. Für neue Freiflächenanlagen zählt zusätzlich der 1. Juli 2027. Ohne Zuschlag aus einem früheren Gebotstermin und ohne Inbetriebnahme vor diesem Tag gilt die Begrenzung auf 70 Prozent der installierten Leistung (§ 8 Abs. 1 und 1a EEG).
 - Niemand kann sagen, wer das nächste Dokument liefert. Dann fehlt keine Unterlage, sondern eine Zuständigkeit.
 
 ## Wann es noch zu früh ist und wann es ohne geht
