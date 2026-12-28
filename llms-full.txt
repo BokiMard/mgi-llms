@@ -1350,6 +1350,8 @@ Beim Anlagenzertifikat lohnt ein genauer Blick. Die Norm sieht es als Richtwert 
 
 Dieser Spielraum hat einen Preis. Wer die Station bestellt, bevor das Zertifikat vorliegt, trägt nach unserem Verständnis das Risiko späterer Änderungen selbst. Zeigt die Zertifizierung danach einen Mangel, ist die Station womöglich schon gefertigt. Der spätere Termin entlastet also den Zeitplan, nicht die Planung.
 
+In der Praxis kommt die Anfrage nach einem Koordinator oft erst kurz vor dem Baubeginn. „Meist ist die Station dann schon bestellt oder fertig geplant, samt Wandlern und Schutzkonzept. Ich würde sie erst bestellen, wenn SLD [Übersichtsschaltplan], Schutz- und Messkonzept zum E.9 und zur TAB des Netzbetreibers passen“, sagt Rudjer Mardjonovic, geschäftsführender Inhaber der MGI.
+
 ## Wie viel Vorlauf realistisch ist
 
 Eine Rückwärtsrechnung zeigt, warum der Baubeginn als Startpunkt zu spät kommt. Sie verbindet die Richtwerte der VDE-AR-N 4110 mit zwei MGI-Projekten. Bei einer 5-MW-Photovoltaikanlage im Netzgebiet Bayernwerk lag das Anlagenzertifikat nach etwa sieben Wochen vor. Bei einem kombinierten Projekt im Raum München mit 10,452 MW dauerte die Zertifizierung zwölf Wochen (Unternehmensangaben, Einzelfälle).
@@ -1359,7 +1361,7 @@ Eine Rückwärtsrechnung zeigt, warum der Baubeginn als Startpunkt zu spät komm
 - Anlagenzertifikat: sieben bis zwölf Wochen
 - Abgabe vor der Inbetriebnahme der Übergabestation (Bayernwerk): vier Wochen
 
-Zusammen sind das 22 bis 27 Wochen, also rund fünf bis sechs Monate zwischen vollständiger Anmeldung und Inbetriebnahme der Station. Das ist eine Modellrechnung und keine Zusage. Rückfragen, Ihre eigene Bedenkzeit, ein Netzausbau und die Lieferzeit der Station sind nicht enthalten. Jeder dieser Punkte kann den Weg deutlich verlängern.
+Zusammen sind das 22 bis 27 Wochen, also rund fünf bis sechs Monate zwischen vollständiger Anmeldung und Inbetriebnahme der Station. Das ist eine Modellrechnung mit den Werten dieser zwei Projekte und keine Zusage. Lesen Sie die Summe als Mindestwert: Rückfragen, Ihre eigene Bedenkzeit, ein Netzausbau und die Lieferzeit der Station sind nicht enthalten. Jeder dieser Punkte kann den Weg deutlich verlängern.
 
 ## Fünf Anlässe, die Koordination sofort zu klären
 
@@ -1433,7 +1435,7 @@ Die VDE-AR-N 4110:2023-09 nennt als Richtwert acht Wochen vor Bestellung und Bau
 
 ### Wie viel Vorlauf braucht ein Netzanschluss in der Mittelspannung?
 
-Eine allgemeingültige Dauer gibt es nicht. Unsere Modellrechnung kommt auf 22 bis 27 Wochen von der vollständigen Anmeldung bis zur Inbetriebnahme der Station. Rückfragen, Netzausbau und Lieferzeiten sind darin nicht enthalten.
+Eine allgemeingültige Dauer gibt es nicht. Unsere Modellrechnung kommt auf mindestens 22 bis 27 Wochen von der vollständigen Anmeldung bis zur Inbetriebnahme der Station. Rückfragen, Netzausbau und Lieferzeiten sind darin nicht enthalten.
 
 ### Welche Unterlagen brauche ich für den Einstieg?
 
@@ -1475,7 +1477,7 @@ Werktage sind hier von Montag bis Freitag gerechnet, ohne bayerische Feiertage. 
 
 Der früheste Termin in dieser Liste ist eine Terminabsprache. Sie liegt noch vor der bekannten Vierwochenfrist für das Anlagenzertifikat. Wer nur diese Frist im Plan führt, stimmt den Bittest womöglich zu spät ab.
 
-„Am häufigsten reißt die Frist für die Unterlagen, vor allem für die Schutzprüfprotokolle. Sie sollen vier Wochen vor der Inbetriebnahme beim Netzbetreiber sein, kommen aber oft erst in den letzten Tagen“, sagt Rudjer Mardjonovic, geschäftsführender Inhaber der MGI.
+„Am häufigsten reißt die Frist für die Unterlagen, vor allem für die Schutzprüfprotokolle. Sie sollen vier Wochen vor der Inbetriebnahme beim Netzbetreiber sein, kommen aber oft erst in den letzten Tagen“, sagt Rudjer Mardjonovic, geschäftsführender Inhaber der MGI. Stimmen Sie die Schutzprüfung und die Liste aller Unterlagen mit dem Errichter ab, sobald das Datum der Inbetriebnahme feststeht.
 
 ## Regel 2: Rechnen Sie mit dem Dominoeffekt
 
@@ -1598,9 +1600,11 @@ Das Anlagenzertifikat bezieht sich auf die geplante Anlage. Die VDE-AR-N 4110 ne
 
 Damit steht auch fest, was vorher da sein muss: eine Planung. Die Zertifizierungsstelle bewertet, was Sie ihr vorlegen. Fehlende Unterlagen fordert sie an, sie schreibt sie aber nicht für Sie.
 
+„Viele erwarten, dass die Zertifizierungsstelle bei der Planung hilft, also das SLD [den Übersichtsschaltplan] oder das Schutzkonzept korrigiert und fehlende Unterlagen selbst erstellt. Das darf sie nicht, sie prüft nur, was ihr vorgelegt wird. Wer das zu spät merkt, verliert Zeit, weil die Lösung dann erst noch erarbeitet werden muss“, sagt Rudjer Mardjonovic, geschäftsführender Inhaber der MGI.
+
 ## Warum die Zertifizierungsstelle Sie nicht beraten darf
 
-Die Grenze steht in der Norm DIN EN ISO/IEC 17065, auf die § 2 NELEV verweist. Abschnitt 4.2.6 untersagt der Zertifizierungsstelle, das zertifizierte Produkt selbst zu entwickeln oder ihrer Kundschaft Beratung anzubieten. Erlaubt bleibt der Austausch von Informationen. Sie darf also Befunde erläutern und Anforderungen klarstellen.
+Die Grenze steht in der Norm DIN EN ISO/IEC 17065, auf die § 2 NELEV verweist. Abschnitt 4.2.6 untersagt der Zertifizierungsstelle, das zertifizierte Produkt selbst zu entwickeln oder ihrer Kundschaft Beratung anzubieten. Erlaubt bleibt der Austausch von Informationen. Sie darf also Befunde erläutern und Anforderungen klarstellen. In der Praxis teilt sie auch Rechenergebnisse aus der Prüfung mit, zum Beispiel bis zu welcher Leistung die Anlage eine Anforderung erfüllt. Die Umsetzung klären Fachplanung und Koordinator, wo nötig mit dem Netzbetreiber.
 
 TÜV SÜD formuliert das auf der eigenen Website so: „Als akkreditierte Zertifizierungsstelle dürfen wir Sie nicht beraten oder uns an der Planung Ihrer Anlage beteiligen.“ (abgerufen am 28. Dezember 2026)
 
