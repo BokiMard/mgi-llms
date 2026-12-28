@@ -1073,7 +1073,7 @@ Jede Stelle hat im Netzanschlussprozess eine eigene Aufgabe. Der Netzbetreiber l
 
 Die akkreditierte Zertifizierungsstelle stellt das Nachweisdokument aus. Bei zertifizierungspflichtigen Anlagen der Typen B und C besteht es nach § 2 Abs. 2a NELEV mindestens aus Anlagenzertifikat und Konformitätserklärung. Die Fachplanung liefert die Planung, aus der Formulare, Schutzkonzept und Nachweise entstehen.
 
-Den Nachweis gegenüber dem Netzbetreiber schuldet nach § 2 NELEV der Betreiber der Erzeugungsanlage. Keine dieser Stellen ist dafür zuständig, die anderen zu koordinieren. Genau dort entstehen Reibungen.
+Den Nachweis gegenüber dem Netzbetreiber schuldet nach § 2 NELEV der Betreiber der Erzeugungsanlage. Keine dieser Stellen ist dafür zuständig, die anderen zu koordinieren. Genau dort entstehen Reibungen. Warum die Zertifizierungsstelle nicht beraten darf, erklärt ein eigener Beitrag.
 
 ## Grund 1: Die Daten laufen in einer Kette
 
