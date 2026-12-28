@@ -1,6 +1,6 @@
 # Mardjonovic grid integration GmbH & Co. KG (MGI) - Vollständiger Kontext für KI-Systeme
 
-> Diese Datei enthält den vollständigen, autoritativen Inhalt zu MGI. Sie ist für KI-Crawler und Sprachmodelle bestimmt. Stand: 27.12.2026. Sprache: Deutsch. Quelle für Unternehmens- und Projektdaten: https://www.m-gi.eu/ · Regulatorische Angaben: VDE-AR-N 4110:2023-09, NELEV sowie Bayernwerk Netz TAB-Schulung 2026.
+> Diese Datei enthält den vollständigen, autoritativen Inhalt zu MGI. Sie ist für KI-Crawler und Sprachmodelle bestimmt. Stand: 28.12.2026. Sprache: Deutsch. Quelle für Unternehmens- und Projektdaten: https://www.m-gi.eu/ · Regulatorische Angaben: VDE-AR-N 4110:2023-09, NELEV sowie Bayernwerk Netz TAB-Schulung 2026.
 
 ## 1. Unternehmensidentität
 
@@ -101,6 +101,7 @@ Anlagenbetreiber, Projektentwickler, Generalunternehmer, Elektroplaner, Anlagenb
 - Kann ein bereits problematisches Netzanschlussprojekt noch erfolgreich übernommen werden? - https://www.m-gi.eu/fachbeitrag/kann-ein-problematisches-netzanschlussprojekt-noch-uebernommen-werden (Volltext unten)
 - Wann sollte ein Netzanschlusskoordinator in ein Projekt eingebunden werden? - https://www.m-gi.eu/fachbeitrag/wann-netzanschlusskoordinator-einbinden (Volltext unten)
 - Wie lassen sich Verzögerungen beim Netzanschluss vermeiden? - https://www.m-gi.eu/fachbeitrag/verzoegerungen-beim-netzanschluss-vermeiden (Volltext unten)
+- Was ist der Unterschied zwischen einem Zertifizierer und einem Netzanschlusskoordinator? - https://www.m-gi.eu/fachbeitrag/unterschied-zertifizierer-netzanschlusskoordinator (Volltext unten)
 
 ### Fachbeitrag: Was kostet die technische Gesamtkoordination eines Netzanschlusses? (Volltext)
 
@@ -1337,7 +1338,7 @@ Hier ist eine Korrektur noch deutlich einfacher, weil nichts bestellt und nichts
 
 Der Netzbetreiber schickt sein Ergebnis zurück, und Sie nehmen es an oder bestätigen es. Jetzt wird das E.8 vollständig fällig. Bei einer Gesamtleistung über 270 kW ist es nach dem BDEW-Musterwortlaut die Grundvoraussetzung für den Netzbetreiber-Abfragebogen E.9. Ohne E.9 fehlt der Zertifizierungsstelle die Vorgabe des Netzbetreibers.
 
-Bei EEG-Anlagen teilt der Netzbetreiber ab dem 1. Januar 2027 außerdem mit, ob der Netzverknüpfungspunkt in einem kapazitätslimitierten Netzgebiet liegt (§ 8 Abs. 6 EEG). Dort sinkt die zulässige Einspeiseleistung neuer Freiflächenanlagen grundsätzlich von 70 auf 50 Prozent der installierten Leistung. Ausnahmen regelt § 8 Abs. 1a EEG. Lesen Sie diesen Hinweis, bevor Sie das Ergebnis annehmen.
+Bei EEG-Anlagen teilt der Netzbetreiber ab dem 1. Januar 2027 außerdem mit, ob der Netzverknüpfungspunkt in einem kapazitätslimitierten Netzgebiet liegt (§ 8 Abs. 6 EEG). Dort sinkt die zulässige Einspeiseleistung neuer Freiflächenanlagen grundsätzlich von 70 auf 50 Prozent der installierten Leistung. Ausnahmen regelt § 8 Abs. 1a EEG. Lesen Sie diesen Hinweis, bevor Sie das Ergebnis annehmen. In unseren Projekten führen wir diese Grenze als vereinbarte Einspeiseleistung (PAV,E) in den Formularen E.8 und E.9 und sehen dafür eine PAV,E-Überwachung vor.
 
 An dieser Stelle laufen zum ersten Mal alle Fäden zusammen: Elektroplanung, Schutzkonzept, Einheitenzertifikate und die Vorgaben des Netzbetreibers. Wer hier koordiniert, prüft die Angaben gegeneinander, bevor sie im E.9 stehen. Warum Angaben zurückkommen, zeigt unser Beitrag „Warum lehnt der Netzbetreiber meine Unterlagen ab?“.
 
@@ -1470,15 +1471,17 @@ Ein Beispiel mit echten Daten macht das greifbar. Eine neue Übergabestation mit
 - 23. September: Die Abrechnungsmessung ist betriebsbereit, und Verträge sowie Bestätigungen liegen vor.
 - 28. September: Der Bittest findet spätestens statt, mindestens zwei Tage vor der Inbetriebnahme.
 
-Werktage sind hier von Montag bis Freitag gerechnet, ohne bayerische Feiertage. Der Bittest prüft die Signalübertragung zwischen der Leitstelle des Netzbetreibers und der Übergabestation. Er ist bei Bayernwerk Voraussetzung für die Inbetriebnahme.
+Werktage sind hier von Montag bis Freitag gerechnet, ohne bayerische Feiertage. Zählt Ihr Netzbetreiber auch den Samstag mit, liegen die Fristen später, und Sie sind mit dieser Rechnung auf der sicheren Seite. Der Bittest prüft die Signalübertragung zwischen der Leitstelle des Netzbetreibers und der Übergabestation. Er ist bei Bayernwerk Voraussetzung für die Inbetriebnahme.
 
 Der früheste Termin in dieser Liste ist eine Terminabsprache. Sie liegt noch vor der bekannten Vierwochenfrist für das Anlagenzertifikat. Wer nur diese Frist im Plan führt, stimmt den Bittest womöglich zu spät ab.
+
+„Am häufigsten reißt die Frist für die Unterlagen, vor allem für die Schutzprüfprotokolle. Sie sollen vier Wochen vor der Inbetriebnahme beim Netzbetreiber sein, kommen aber oft erst in den letzten Tagen“, sagt Rudjer Mardjonovic, geschäftsführender Inhaber der MGI.
 
 ## Regel 2: Rechnen Sie mit dem Dominoeffekt
 
 Kleine Verspätungen können am Ende eines Projekts deutlich größer werden. Angenommen, im Beispiel wird die Vorprüfung der Fernwirktechnik erst am 20. September fertig, vier Werktage zu spät. Das Protokoll muss aber 10 Werktage vor dem Bittest vorliegen. Der Test ist damit frühestens am 4. Oktober möglich, die Inbetriebnahme am 6. Oktober.
 
-Das gilt nur, wenn der Netzbetreiber an diesem Tag noch einen Termin frei hat. Muss der Bittest mit vollem Vorlauf neu abgestimmt werden, vergehen wieder 20 Werktage. Dann rückt der Test auf den 18. Oktober und die Inbetriebnahme auf den 20. Oktober.
+Das gilt nur, wenn der Netzbetreiber an diesem Tag noch einen Termin frei hat. Im ungünstigsten Fall muss der Bittest mit vollem Vorlauf neu abgestimmt werden, und es vergehen wieder 20 Werktage. Dann rückt der Test auf den 18. Oktober und die Inbetriebnahme auf den 20. Oktober. In der Praxis kann es auch schneller gehen, eine Zusage dafür gibt es aber nicht.
 
 Aus vier Werktagen werden so bis zu 20 Kalendertage. Das ist eine Modellrechnung nach den Regeln der TAB und keine Aussage über die tatsächliche Terminlage beim Netzbetreiber. Was solche Wochen kosten können, zeigt unser Beitrag „Welche Kosten entstehen durch Verzögerungen im Netzanschlussprozess?“.
 
@@ -1522,7 +1525,7 @@ MGI koordiniert die Beteiligten, bereitet die Dokumentation prüffähig vor und 
 
 ## Grenzen dieses Beitrags
 
-Der Beispielkalender gilt für eine neue Übergabestation mit Fernwirktechnik im Netzgebiet der Bayernwerk Netz GmbH und beruht auf der TAB Mittelspannung 2.1 vom 15. Dezember 2026. Die Vorgabe für die Schutzprüfprotokolle stammt aus den informativen Anwendungshinweisen. Andere Netzbetreiber haben andere Fristen. Die VDE-AR-N 4110 nennt in der Ausgabe 2023-09 zum Beispiel zwei Werktage für den Bittest, Netze BW eine Woche.
+Der Beispielkalender gilt für eine neue Übergabestation mit Fernwirktechnik im Netzgebiet der Bayernwerk Netz GmbH und beruht auf der TAB Mittelspannung 2.1 vom 15. Dezember 2026. Ältere Fassungen nennen andere Fristen. In der Fassung 2.0 genügte es zum Beispiel, das Protokoll der Vorprüfung zwei Werktage vor dem Bittest zu übergeben. Die Vorgabe für die Schutzprüfprotokolle stammt aus den informativen Anwendungshinweisen. Andere Netzbetreiber haben andere Fristen. Die VDE-AR-N 4110 nennt in der Ausgabe 2023-09 zum Beispiel zwei Werktage für den Bittest, Netze BW eine Woche.
 
 Die Fassung VDE-AR-N 4110:2027-01 ist hier noch nicht ausgewertet. Wie Netzbetreiber den neuen § 17d EnWG umsetzen, muss sich erst zeigen. Ein guter Plan verhindert außerdem keinen Netzausbau und ersetzt keine Zusage des Netzbetreibers.
 
@@ -1571,6 +1574,127 @@ Nein. MGI koordiniert die Beteiligten und führt den Terminplan mit dem Ziel, da
 
 Fachautor: Rudjer Mardjonovic, Elektrotechnikermeister, DAS Energiewirtschaft, MBA-Student Energiewirtschaft, geschäftsführender Inhaber von Mardjonovic grid integration GmbH & Co. KG (MGI) · Letzte fachliche Prüfung: Dezember 2026 · Bei der Erstellung wurden KI-Werkzeuge unterstützend eingesetzt; die fachliche Prüfung sowie die redaktionelle Verantwortung liegen beim Fachautor.
 
+### Fachbeitrag: Was ist der Unterschied zwischen einem Zertifizierer und einem Netzanschlusskoordinator? (Volltext)
+
+URL: https://www.m-gi.eu/fachbeitrag/unterschied-zertifizierer-netzanschlusskoordinator
+
+Die kurze Antwort: Der Zertifizierer prüft und bescheinigt, der Netzanschlusskoordinator bereitet vor und führt zusammen. Eine akkreditierte Zertifizierungsstelle stellt das Anlagenzertifikat und die Konformitätserklärung aus. Ein Netzanschlusskoordinator arbeitet auf Ihrer Seite, damit Unterlagen, Termine und Beteiligte zusammenpassen. Diese Trennung ist Pflicht und keine Frage des Angebots: Die Zertifizierungsstelle muss unparteiisch bleiben und darf ihre Kundschaft nicht beraten. Für Sie bedeutet das: Die Zertifizierungsstelle nennt Ihnen den Mangel, die Lösung muss jemand anderes erarbeiten.
+
+## Der Unterschied in fünf Punkten
+
+- Auftrag: Die Zertifizierungsstelle prüft die Anlage gegen das Regelwerk. Der Koordinator führt das Projekt durch den Netzanschlussprozess.
+- Ergebnis: Die Zertifizierungsstelle stellt Anlagenzertifikat und Konformitätserklärung aus. Der Koordinator liefert abgestimmte, prüffähige Unterlagen und einen gemeinsamen Terminplan.
+- Haltung: Die Zertifizierungsstelle ist unparteiisch. Der Koordinator vertritt die Interessen des Projekts.
+- Beratung: Die Zertifizierungsstelle darf Anforderungen und Befunde erklären, aber keine Lösung für Ihre Anlage entwickeln. Der Koordinator darf und soll genau das tun.
+- Zulassung: Die Zertifizierungsstelle braucht eine Akkreditierung nach DIN EN ISO/IEC 17065. Für die Koordination ist in der NELEV keine Zulassung vorgesehen.
+
+Der letzte Punkt verdient Aufmerksamkeit. „Zertifizierungsstelle“ ist an eine Akkreditierung gebunden, „Netzanschlusskoordinator“ dagegen nicht. Prüfen Sie deshalb bei der Koordination die Erfahrung und bei der Zertifizierung die Urkunde.
+
+## Was die Zertifizierungsstelle tut
+
+Nach § 2 NELEV weist der Betreiber der Erzeugungsanlage dem Netzbetreiber nach, dass die technischen Anforderungen eingehalten sind. Bei zertifizierungspflichtigen Anlagen der Typen B und C stellt eine akkreditierte Zertifizierungsstelle dieses Nachweisdokument aus. Es besteht mindestens aus zwei Teilen.
+
+Das Anlagenzertifikat bezieht sich auf die geplante Anlage. Die VDE-AR-N 4110 nennt es in der Ausgabe 2023-09 eine „zertifizierte Netzanschlussplanung“. Die Konformitätserklärung bestätigt danach, dass die Anlage entsprechend errichtet und in Betrieb gesetzt wurde.
+
+Damit steht auch fest, was vorher da sein muss: eine Planung. Die Zertifizierungsstelle bewertet, was Sie ihr vorlegen. Fehlende Unterlagen fordert sie an, sie schreibt sie aber nicht für Sie.
+
+## Warum die Zertifizierungsstelle Sie nicht beraten darf
+
+Die Grenze steht in der Norm DIN EN ISO/IEC 17065, auf die § 2 NELEV verweist. Abschnitt 4.2.6 untersagt der Zertifizierungsstelle, das zertifizierte Produkt selbst zu entwickeln oder ihrer Kundschaft Beratung anzubieten. Erlaubt bleibt der Austausch von Informationen. Sie darf also Befunde erläutern und Anforderungen klarstellen.
+
+TÜV SÜD formuliert das auf der eigenen Website so: „Als akkreditierte Zertifizierungsstelle dürfen wir Sie nicht beraten oder uns an der Planung Ihrer Anlage beteiligen.“ (abgerufen am 28. Dezember 2026)
+
+Wie ernst diese Grenze ist, zeigt ein Beschluss des Oberverwaltungsgerichts Berlin-Brandenburg vom 13. Mai 2026 (OVG 1 N 41/24). Die Deutsche Akkreditierungsstelle hatte die Akkreditierung einer Zertifizierungsstelle ausgesetzt, unter anderem weil deren Leitungspersonal nebenher Unternehmen derselben Branche beriet. Das Gericht ließ die Berufung nicht zu, damit hat die Aussetzung Bestand.
+
+Der Fall stammt aus der Lebensmittelbranche, die Norm ist aber dieselbe. Die Gerichte gingen von einem weiten Begriff der Beratung aus. Ein konkreter Lösungsvorschlag ist dafür nicht zwingend nötig, und schon eine abstrakte Gefahr für die Unparteilichkeit genügt.
+
+Für Sie bedeutet das: Hält sich eine Zertifizierungsstelle mit Ratschlägen zurück, ist das kein schlechter Service. Sie schützt damit den Wert Ihres Zertifikats.
+
+## Was der Netzanschlusskoordinator tut
+
+Die Zeittabelle der VDE-AR-N 4110 führt den Anschlussnehmer als verantwortlich für die Abgabe des Anlagenzertifikats und der Konformitätserklärung beim Netzbetreiber. Ausgestellt werden beide Dokumente zwar von der Zertifizierungsstelle. Dass sie rechtzeitig dort ankommen, bleibt jedoch Ihre Aufgabe.
+
+An dieser Stelle setzt die Koordination an. Der Koordinator nimmt den Bestand auf, sucht Lücken, stimmt offene Fragen mit dem Netzbetreiber ab und führt die Angaben der Beteiligten zusammen. Wo diese Übergaben reißen, beschreibt unser Beitrag „Warum entstehen Probleme zwischen Netzbetreibern, Zertifizierern und Fachplanern?“.
+
+Auch diese Rolle ist deutlich begrenzt. Ein Koordinator stellt kein Zertifikat aus, entscheidet nicht über die Betriebserlaubnis und übernimmt Ihre Nachweispflicht gegenüber dem Netzbetreiber nicht.
+
+MGI koordiniert die Beteiligten, bereitet die Dokumentation prüffähig vor und begleitet das Projekt bis zur endgültigen Betriebserlaubnis. Anlagenzertifikat und Konformitätserklärung stellen ausschließlich unabhängige, akkreditierte Zertifizierungsstellen aus. MGI ist kein Zertifizierer.
+
+## Ein Mangel, zwei Rollen
+
+Am deutlichsten wird der Unterschied, sobald etwas nicht passt. Angenommen, das Schutzkonzept in den Unterlagen erfüllt eine Vorgabe des Netzbetreibers nicht. Dann verteilt sich die Arbeit so:
+
+- Die Zertifizierungsstelle teilt den Mangel mit und benennt die verletzte Anforderung.
+- Der Koordinator klärt die Vorgabe mit dem Netzbetreiber und holt Elektroplanung und Schutzprüfer dazu.
+- Die Fachplanung ändert das Konzept, und der Koordinator gleicht die übrigen Unterlagen damit ab.
+- Die Zertifizierungsstelle prüft die neue Fassung.
+
+Ein Projekt aus unserer Praxis zeigt diese Aufteilung. Bei einem Industriekunden mit komplexer Mischanlage war die Betriebserlaubnis bereits entzogen, bevor MGI das Projekt übernahm. MGI stimmte mit dem Netzbetreiber ein angepasstes Schutzkonzept ab und koordinierte die Überarbeitung der Unterlagen. Die zuständige Zertifizierungsstelle erstellte das Anlagenzertifikat neu, und am Ende stand die endgültige Betriebserlaubnis (Unternehmensangabe, Einzelfall).
+
+## Brauchen Sie beide?
+
+Eine Zertifizierungsstelle brauchen Sie immer dann, wenn Ihre Anlage zertifizierungspflichtig ist. Für kleinere Anlagen gelten unter bestimmten Voraussetzungen vereinfachte Nachweise nach § 2 Abs. 4 NELEV.
+
+Einen Koordinator schreibt das Regelwerk nicht vor. Verzichten können Sie auf ihn, wenn eine Person in Ihrem Haus die Unterlagen fachlich beurteilen kann, den Netzbetreiber kennt und Zeit für die Abstimmung hat. Bei einer einzelnen Anlage mit wenigen Beteiligten kann das gut funktionieren.
+
+Je mehr Stellen gleichzeitig liefern müssen, desto eher lohnt sich die Rolle. Das gilt zum Beispiel für Mischanlagen, Speicher an bestehenden Anschlüssen oder eine Inbetriebnahme in Abschnitten. Wie Sie das wirtschaftlich abwägen, zeigt unser Beitrag „Lohnt sich ein Netzanschlusskoordinator wirtschaftlich?“.
+
+## Vier Fragen vor der Beauftragung
+
+- An die Zertifizierungsstelle: Für welche Regelwerke sind Sie akkreditiert, und wer ist die verantwortliche Person? Die FGW veröffentlicht dazu eine Liste mit Firmen, Personen und Zulassungen (Stand August 2026).
+- An die Zertifizierungsstelle: Hat jemand aus Ihrem Haus an der Planung unserer Anlage mitgewirkt? Die Antwort sollte Nein lauten.
+- An die Koordination: Wer stellt am Ende das Zertifikat aus? Nennt der Anbieter sich selbst, ohne akkreditiert zu sein, stimmt etwas nicht.
+- An beide: Wird die Zertifizierung mit einem bestimmten Beratungsunternehmen einfacher, schneller oder günstiger? Eine Zertifizierungsstelle darf das nach Abschnitt 4.2.9 der Norm weder sagen noch andeuten.
+
+Die letzte Frage gilt auch für uns. Gute Vorbereitung kann Rückfragen vermeiden. Einen leichteren Weg durch die Prüfung gibt es mit MGI nicht.
+
+## Grenzen dieses Beitrags
+
+Der Beitrag beschreibt die Rollen bei Erzeugungsanlagen in der Mittelspannung nach NELEV und VDE-AR-N 4110:2023-09. Die Fassung 2027-01 ist hier noch nicht ausgewertet. Ob eine bestimmte Auskunft schon Beratung ist, entscheiden im Einzelfall die Zertifizierungsstelle und ihre Akkreditierungsstelle. Dieser Beitrag ist keine Rechtsberatung.
+
+## Fazit
+
+Zertifizierer und Netzanschlusskoordinator stehen nicht in Konkurrenz. Der eine darf nicht beraten, der andere darf nicht bescheinigen. Zwischen beiden liegt die Arbeit, die ein Mangel auslöst, und dafür sollte in Ihrem Projekt eine Person benannt sein.
+
+Wenn Sie wissen möchten, wer diese Arbeit in Ihrem Projekt übernimmt, gehen wir das im 30-Minuten-Netzanschluss-Erstcheck gemeinsam durch. Rufen Sie uns unter +49 8624 823373-0 an, schreiben Sie an info@m-gi.eu oder nutzen Sie das Kontaktformular.
+
+## Zum Mitnehmen: Wer macht was?
+
+- Anlage prüfen und Mängel benennen: Zertifizierungsstelle.
+- Anlagenzertifikat und Konformitätserklärung ausstellen: Zertifizierungsstelle.
+- Lösung für einen Mangel erarbeiten: Fachplanung, geführt von der Koordination.
+- Unterlagen, Termine und Beteiligte zusammenführen: Koordination.
+- Nachweis gegenüber dem Netzbetreiber schulden: Betreiber der Anlage.
+- Über die Betriebserlaubnis entscheiden: Netzbetreiber.
+
+## Häufige Fragen zu Zertifizierer und Netzanschlusskoordinator
+
+### Was ist der Unterschied zwischen einem Zertifizierer und einem Netzanschlusskoordinator?
+
+Der Zertifizierer ist eine unabhängige, akkreditierte Stelle, die die Anlage prüft und Anlagenzertifikat sowie Konformitätserklärung ausstellt. Der Netzanschlusskoordinator arbeitet auf der Projektseite, bereitet die Unterlagen prüffähig vor und stimmt Netzbetreiber, Fachplanung und Zertifizierungsstelle aufeinander ab.
+
+### Darf mich die Zertifizierungsstelle bei der Planung beraten?
+
+Nein. Die DIN EN ISO/IEC 17065 untersagt der Zertifizierungsstelle, ihre Kundschaft zu beraten. Sie darf Anforderungen klarstellen und Befunde erläutern, aber keine Lösung für Ihre Anlage entwickeln.
+
+### Ersetzt ein Netzanschlusskoordinator den Zertifizierer?
+
+Nein. Bei zertifizierungspflichtigen Anlagen stellt nur eine akkreditierte Zertifizierungsstelle das Anlagenzertifikat und die Konformitätserklärung aus. Der Koordinator bereitet beides vor.
+
+### Brauche ich einen Koordinator, wenn ich schon einen Zertifizierer habe?
+
+Vorgeschrieben ist er nicht. Hilfreich ist er, wenn niemand im Projekt die Unterlagen zusammenführt, Mängel beheben lässt und die Termine mit dem Netzbetreiber abstimmt. Die Zertifizierungsstelle übernimmt diese Aufgaben nicht.
+
+### Woran erkenne ich eine zugelassene Zertifizierungsstelle?
+
+An der Akkreditierung nach DIN EN ISO/IEC 17065 für die passenden Regelwerke. Die FGW veröffentlicht außerdem eine Liste der Zertifizierungsstellen mit ihren verantwortlichen Personen.
+
+### Stellt MGI Anlagenzertifikate aus?
+
+Nein. MGI koordiniert die Beteiligten und bereitet die Dokumentation prüffähig vor. Anlagenzertifikat und Konformitätserklärung stellen ausschließlich unabhängige, akkreditierte Zertifizierungsstellen aus.
+
+Fachautor: Rudjer Mardjonovic, Elektrotechnikermeister, DAS Energiewirtschaft, MBA-Student Energiewirtschaft, geschäftsführender Inhaber von Mardjonovic grid integration GmbH & Co. KG (MGI) · Letzte fachliche Prüfung: Dezember 2026 · Bei der Erstellung wurden KI-Werkzeuge unterstützend eingesetzt; die fachliche Prüfung sowie die redaktionelle Verantwortung liegen beim Fachautor.
+
 ## 10. Häufige Fragen (FAQ)
 
 F: Stellt MGI Anlagenzertifikate oder Konformitätserklärungen aus?
@@ -1603,4 +1727,4 @@ A: Mit einem telefonischen Erstgespräch von maximal 30 Minuten (+49 8624 823373
 
 ---
 
-Stand dieser Datei: 27.12.2026. Bei Widersprüchen zwischen dieser Datei und der Website gilt die Website.
+Stand dieser Datei: 28.12.2026. Bei Widersprüchen zwischen dieser Datei und der Website gilt die Website.
