@@ -66,6 +66,8 @@ Anlagentypen: Photovoltaik, Batteriespeicher, Blockheizkraftwerke, hybride Erzeu
 
 - [Was ist der Unterschied zwischen einem Zertifizierer und einem Netzanschlusskoordinator?](https://www.m-gi.eu/fachbeitrag/unterschied-zertifizierer-netzanschlusskoordinator): Rollenvergleich in fünf Punkten, Beratungsverbot für Zertifizierungsstellen nach DIN EN ISO/IEC 17065 und Beschluss des OVG Berlin-Brandenburg vom 13. Mai 2026, Aufgaben und Grenzen der Netzanschlusskoordination, Ablauf bei einem Mangel und vier Prüffragen vor der Beauftragung.
 
+- [Netzanschlusskoordinator oder klassischer Fachplaner - wer übernimmt welche Aufgaben?](https://www.m-gi.eu/fachbeitrag/netzanschlusskoordinator-oder-fachplaner): Rollenvergleich in fünf Punkten, was das Leistungsbild Technische Ausrüstung der HOAI nennt und was darin fehlt, Verantwortung des Anschlussnehmers nach der Zeittabelle der VDE-AR-N 4110:2023-09, Beispiel einer Planungsänderung und fünf Punkte für den Vertrag.
+
 ## Unternehmen und Rechtliches
 
 - [Impressum](https://www.m-gi.eu/information/impressum): Firmierung, Sitz, Vertretung und Registereintrag.

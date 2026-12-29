@@ -1,6 +1,6 @@
 # Mardjonovic grid integration GmbH & Co. KG (MGI) - Vollständiger Kontext für KI-Systeme
 
-> Diese Datei enthält den vollständigen, autoritativen Inhalt zu MGI. Sie ist für KI-Crawler und Sprachmodelle bestimmt. Stand: 28.12.2026. Sprache: Deutsch. Quelle für Unternehmens- und Projektdaten: https://www.m-gi.eu/ · Regulatorische Angaben: VDE-AR-N 4110:2023-09, NELEV sowie Bayernwerk Netz TAB-Schulung 2026.
+> Diese Datei enthält den vollständigen, autoritativen Inhalt zu MGI. Sie ist für KI-Crawler und Sprachmodelle bestimmt. Stand: 29.12.2026. Sprache: Deutsch. Quelle für Unternehmens- und Projektdaten: https://www.m-gi.eu/ · Regulatorische Angaben: VDE-AR-N 4110:2023-09, NELEV sowie Bayernwerk Netz TAB-Schulung 2026.
 
 ## 1. Unternehmensidentität
 
@@ -102,6 +102,7 @@ Anlagenbetreiber, Projektentwickler, Generalunternehmer, Elektroplaner, Anlagenb
 - Wann sollte ein Netzanschlusskoordinator in ein Projekt eingebunden werden? - https://www.m-gi.eu/fachbeitrag/wann-netzanschlusskoordinator-einbinden (Volltext unten)
 - Wie lassen sich Verzögerungen beim Netzanschluss vermeiden? - https://www.m-gi.eu/fachbeitrag/verzoegerungen-beim-netzanschluss-vermeiden (Volltext unten)
 - Was ist der Unterschied zwischen einem Zertifizierer und einem Netzanschlusskoordinator? - https://www.m-gi.eu/fachbeitrag/unterschied-zertifizierer-netzanschlusskoordinator (Volltext unten)
+- Netzanschlusskoordinator oder klassischer Fachplaner - wer übernimmt welche Aufgaben? - https://www.m-gi.eu/fachbeitrag/netzanschlusskoordinator-oder-fachplaner (Volltext unten)
 
 ### Fachbeitrag: Was kostet die technische Gesamtkoordination eines Netzanschlusses? (Volltext)
 
@@ -1699,6 +1700,141 @@ Nein. MGI koordiniert die Beteiligten und bereitet die Dokumentation prüffähig
 
 Fachautor: Rudjer Mardjonovic, Elektrotechnikermeister, DAS Energiewirtschaft, MBA-Student Energiewirtschaft, geschäftsführender Inhaber von Mardjonovic grid integration GmbH & Co. KG (MGI) · Letzte fachliche Prüfung: Dezember 2026 · Bei der Erstellung wurden KI-Werkzeuge unterstützend eingesetzt; die fachliche Prüfung sowie die redaktionelle Verantwortung liegen beim Fachautor.
 
+### Fachbeitrag: Netzanschlusskoordinator oder klassischer Fachplaner - wer übernimmt welche Aufgaben? (Volltext)
+
+URL: https://www.m-gi.eu/fachbeitrag/netzanschlusskoordinator-oder-fachplaner
+
+Die kurze Antwort: Der Fachplaner entwickelt die technische Lösung, der Netzanschlusskoordinator führt sie durch den Netzanschlussprozess. Der eine berechnet, zeichnet und überwacht die Ausführung, der andere bringt Planung, Netzbetreiber, Zertifizierungsstelle und Errichter auf denselben Stand. Beide Rollen schließen sich nicht aus. Eine Lücke entsteht dort, wo alle glauben, der Netzanschluss sei in der Fachplanung schon enthalten. Für Sie bedeutet das: Klären Sie im Vertrag, wer E.8, Zertifizierung und Betriebserlaubnis begleitet.
+
+## Der Unterschied in fünf Punkten
+
+- Aufgabe: Der Fachplaner legt die Anlage aus. Der Koordinator führt das Projekt vom Netzanschlussantrag bis zur endgültigen Betriebserlaubnis.
+- Ergebnis: Der Fachplaner liefert Berechnungen, Schaltpläne und die Ausführungsplanung. Der Koordinator liefert abgestimmte, prüffähige Unterlagen und einen gemeinsamen Terminplan.
+- Blickrichtung: Der Fachplaner schaut auf die Anlage. Der Koordinator schaut auf die Übergaben zwischen den Beteiligten.
+- Gegenüber: Der Fachplaner stimmt sich vor allem mit Objektplanung und ausführenden Firmen ab. Der Koordinator spricht mit Netzbetreiber, Zertifizierungsstelle, Schutzprüfer, Elektroplaner und Errichter.
+- Grenze: Der Fachplaner verantwortet die Richtigkeit seiner Planung. Der Koordinator ersetzt diese Planung nicht und stellt kein Zertifikat aus.
+
+## Was der klassische Fachplaner übernimmt
+
+Was zur Fachplanung gehört, beschreibt in Deutschland die Honorarordnung für Architekten und Ingenieure (HOAI). Das Leistungsbild Technische Ausrüstung umfasst auch Starkstromanlagen. In der Objektliste stehen Photovoltaikanlagen, Transformatorenstationen, Mittelspannungsanlagen und Blockheizkraftwerke.
+
+Die Arbeit gliedert sich in neun Leistungsphasen. Am Anfang stehen Grundlagen, Vorplanung und Entwurf, danach folgen Genehmigungsplanung, Ausführungsplanung und Vergabe. Am Ende überwacht der Fachplaner die Ausführung und betreut das Objekt, soweit Sie ihn dafür beauftragen.
+
+Auch Abstimmung kommt darin vor. In der Bauüberwachung gehört das „Mitwirken bei der Koordination der am Projekt Beteiligten“ zu den Grundleistungen. In der Vorplanung spricht der Fachplaner mit Behörden und „mit den zu beteiligenden Stellen zur Infrastruktur“. Dazu kann nach unserer Lesart auch der Netzbetreiber gehören.
+
+Gute Fachplanung ist die Voraussetzung für jeden Netzanschluss. Ohne belastbaren Schaltplan und ein durchdachtes Schutzkonzept gibt es nichts zu koordinieren.
+
+## Vier Wörter, die im Leistungsbild fehlen
+
+Wir haben das Leistungsbild in Anlage 15 der HOAI durchsucht. Vier Wörter kommen darin nicht vor: Netzbetreiber, Netzanschluss, Zertifikat und Betriebserlaubnis. Nur in der Objektliste steht einmal „ab Übergabe EVU“, also ab der Übergabestelle des Versorgers.
+
+Das hat einen einfachen Grund. Die Genehmigungsplanung zielt auf „öffentlich-rechtliche Genehmigungen oder Zustimmungen“, also auf Behörden. Die Betriebserlaubnis Ihrer Erzeugungsanlage erteilt dagegen der Netzbetreiber. Sein Verfahren folgt der VDE-AR-N 4110 und seinen Technischen Anschlussbedingungen, nicht den Leistungsphasen der HOAI.
+
+Daraus folgt nicht, dass ein Fachplaner diese Aufgaben nicht übernehmen darf. Bayernwerk etwa bittet Planungsbüros in der eigenen Schulung, die Formulare des Netzbetreibers vollständig auszufüllen und alle Nachweise zu liefern. Auch die HOAI lässt das zu, weil Besondere Leistungen zusätzlich vereinbart werden können und ihre Aufzählung nicht abschließend ist. Es muss nur vereinbart sein.
+
+## Wer in der Zeittabelle des Netzanschlusses steht
+
+Die VDE-AR-N 4110 nennt in der Ausgabe 2023-09 den Planer unter denen, deren Handlungspflichten sie festlegt. In ihrer Zeittabelle für den Netzanschluss taucht er trotzdem nicht als Verantwortlicher auf. Dort stehen nur der Anschlussnehmer, der Netzbetreiber und der Messstellenbetreiber.
+
+Der Anschlussnehmer ist unter anderem für diese Schritte verantwortlich:
+
+- das ausgefüllte Datenblatt E.8,
+- die Abgabe des Anlagenzertifikats beim Netzbetreiber,
+- die Unterlagen zur Errichtungsplanung mit dem Vordruck E.4,
+- die Übergabe der Schutzprüfprotokolle,
+- die Inbetriebsetzungserklärung und die Konformitätserklärung.
+
+Netze BW ordnet die Anlagenplanung in einer Veranstaltung für Projektierer vom 6. Juli 2026 ebenfalls dem Anschlussnehmer zu. Auch den Auftrag für das Anlagenzertifikat erteilt danach der Anschlussnehmer. Für Sie bedeutet das: Aufgaben lassen sich an Planung oder Koordination vergeben, gegenüber dem Netzbetreiber bleibt aber der Anschlussnehmer in der Verantwortung.
+
+## Eine Änderung, zwei Aufgaben
+
+Am deutlichsten wird der Unterschied, sobald sich etwas ändert. Angenommen, der vorgesehene Wechselrichter ist nicht lieferbar und ein anderer Typ kommt ins Projekt.
+
+Der Fachplaner rechnet neu, prüft Kabel, Transformator sowie Schutz und ändert den Übersichtsschaltplan. Damit ist die Planung wieder richtig, der Netzanschluss aber noch nicht.
+
+Anschließend beginnt die Arbeit des Koordinators. Er klärt mit dem Netzbetreiber, ob die Änderung zulässig ist und ob ein neues E.8 nötig wird. Er informiert die Zertifizierungsstelle, gleicht die übrigen Unterlagen ab und passt den Terminplan an.
+
+Netze BW bittet in derselben Unterlage ausdrücklich darum: „Informieren Sie uns über Änderungen bei der Planung/Ausführung bitte unmittelbar“. Fühlt sich dafür niemand zuständig, kann eine fachlich richtige Umplanung das Projekt ausbremsen. Weitere Beispiele zeigt unser Beitrag „Warum entstehen Probleme zwischen Netzbetreibern, Zertifizierern und Fachplanern?“.
+
+## Ein Projekt, in dem beides nötig war
+
+Bei einem Industriekunden mit komplexer Mischanlage war die Betriebserlaubnis bereits entzogen, bevor MGI das Projekt übernahm. Zur Lösung gehörten beide Aufgaben. Die Elektroplanung wurde optimiert, und MGI stimmte mit dem Netzbetreiber ein angepasstes Schutzkonzept ab. Danach koordinierte MGI die Überarbeitung der Unterlagen und begleitete die Neuerstellung des Anlagenzertifikats durch die zuständige Zertifizierungsstelle.
+
+Am Ende stand die endgültige Betriebserlaubnis. Durch die optimierte Elektroplanung und die technische Abstimmung wurden rund 100.000 € eingespart (Unternehmensangabe, Einzelfall). Aus unserer Sicht hätte eine bessere Planung allein die Abstimmung mit dem Netzbetreiber nicht ersetzt.
+
+## Kann der Fachplaner die Koordination mit übernehmen?
+
+Ja, wenn drei Bedingungen erfüllt sind. Das Büro kennt das Verfahren Ihres Netzbetreibers und hat bis zur Konformitätserklärung Kapazität, also auch noch Monate nach dem Bau. Außerdem steht die Aufgabe mit eigenem Umfang im Vertrag.
+
+Bei einer reinen Einspeiseanlage mit wenigen Beteiligten kann das die einfachste Lösung sein. Deutlich schwieriger wird es bei Mischanlagen, Speichern an bestehenden Anschlüssen oder mehreren Bauabschnitten, weil die Abstimmung dort schnell zur eigenen Aufgabe wird.
+
+Umgekehrt gilt: Ein Koordinator ohne Verständnis für die Materie reicht Unterlagen nur weiter. Fragen Sie deshalb, ob er einen Übersichtsschaltplan und ein Schutzkonzept fachlich beurteilen kann.
+
+## Wie MGI diese Rollen trennt
+
+MGI bietet neben der Koordination auch die Elektroplanung an. Das sagen wir offen, weil Sie wissen sollten, wer in Ihrem Projekt welche Aufgabe hat. Haben Sie bereits einen Fachplaner, bleibt die Planung bei ihm. MGI prüft sie dann mit Blick auf Netzbetreiber und Zertifizierung, offene Punkte gehen an den Fachplaner zurück.
+
+MGI koordiniert die Beteiligten, bereitet die Dokumentation prüffähig vor und begleitet das Projekt bis zur endgültigen Betriebserlaubnis. Anlagenzertifikat und Konformitätserklärung stellen ausschließlich unabhängige, akkreditierte Zertifizierungsstellen aus. MGI ist kein Zertifizierer. Mehr dazu steht in unserem Beitrag „Was ist der Unterschied zwischen einem Zertifizierer und einem Netzanschlusskoordinator?“.
+
+## Fünf Punkte für den Vertrag
+
+Prüfen Sie bei jedem Angebot, ob diese Aufgaben ausdrücklich genannt sind. Steht eine davon nirgends, fragen Sie nach, bevor Sie beauftragen.
+
+1. E.8 und E.9: Wer füllt das Datenblatt aus, und wer prüft die Antwort des Netzbetreibers?
+2. Zertifizierung: Wer stellt die Unterlagen zusammen und beantwortet die Rückfragen der Zertifizierungsstelle?
+3. Änderungen: Wer meldet geänderte Einheiten oder Leistungen, und an wen?
+4. Inbetriebsetzung: Wer stimmt Schutzprüfung, Fernwirktechnik und Termine ab?
+5. Abschluss: Wer sammelt die Nachweise für die Konformitätserklärung, und bis wann?
+
+## Grenzen dieses Beitrags
+
+Die HOAI regelt Honorare. Was ein Büro Ihnen schuldet, ergibt sich aus Ihrem Vertrag. Wir nutzen das Leistungsbild nur als Beschreibung dessen, was üblicherweise zur Fachplanung gehört. Ob die HOAI auf Ihr Projekt anwendbar ist, prüfen wir hier nicht.
+
+Die Angaben zum Verfahren stammen aus der VDE-AR-N 4110 in der Ausgabe 2023-09, die Fassung 2027-01 ist hier noch nicht ausgewertet. Dieser Beitrag ist keine Rechtsberatung.
+
+## Fazit
+
+Die Frage lautet selten „Koordinator oder Fachplaner“. Sie lautet: Wer übernimmt, was zwischen Planung und Betriebserlaubnis liegt? Diese Aufgabe kann ein Fachplaner, eine Person in Ihrem Haus oder ein Koordinator übernehmen. Wichtig ist, dass im Vertrag ein Name dahintersteht.
+
+Wenn Sie prüfen möchten, ob in Ihrem Projekt eine Aufgabe offen ist, gehen wir das im 30-Minuten-Netzanschluss-Erstcheck gemeinsam durch. Rufen Sie uns unter +49 8624 823373-0 an, schreiben Sie an info@m-gi.eu oder nutzen Sie das Kontaktformular.
+
+## Zum Mitnehmen: Wer macht was?
+
+- Anlage auslegen, berechnen und zeichnen: Fachplanung.
+- Ausführung auf der Baustelle fachlich überwachen: Fachplanung, wenn beauftragt.
+- Unterlagen, Termine und Beteiligte im Netzanschluss zusammenführen: Koordination.
+- Änderungen an Netzbetreiber und Zertifizierungsstelle melden: im Vertrag festlegen.
+- Anlagenzertifikat und Konformitätserklärung ausstellen: Zertifizierungsstelle.
+- Gegenüber dem Netzbetreiber verantwortlich bleiben: Anschlussnehmer.
+
+## Häufige Fragen zu Netzanschlusskoordinator und Fachplaner
+
+### Was ist der Unterschied zwischen einem Netzanschlusskoordinator und einem Fachplaner?
+
+Der Fachplaner entwickelt die technische Lösung, also Auslegung, Berechnungen und Schaltpläne. Der Netzanschlusskoordinator führt diese Planung durch den Netzanschlussprozess und stimmt Netzbetreiber, Zertifizierungsstelle, Schutzprüfer und Errichter aufeinander ab.
+
+### Gehört die Netzanschlusskoordination zu den Leistungen nach HOAI?
+
+Ausdrücklich genannt ist sie nicht. Im Leistungsbild Technische Ausrüstung (Anlage 15) kommen die Wörter Netzbetreiber, Netzanschluss, Zertifikat und Betriebserlaubnis nicht vor. Sie kann aber zusätzlich vereinbart werden, weil die Aufzählung der Besonderen Leistungen nicht abschließend ist.
+
+### Ersetzt ein Netzanschlusskoordinator meinen Fachplaner?
+
+Nein. Die technische Planung bleibt eine eigene Aufgabe. Der Koordinator prüft sie mit Blick auf Netzbetreiber und Zertifizierung und meldet offene Punkte zurück.
+
+### Kann mein Fachplaner die Koordination übernehmen?
+
+Ja, wenn das Büro das Verfahren des Netzbetreibers kennt, bis zur Konformitätserklärung Kapazität hat und die Aufgabe im Vertrag steht. Bei Mischanlagen, Speichern oder mehreren Bauabschnitten kann die Abstimmung zur eigenen Aufgabe werden.
+
+### Wer ist gegenüber dem Netzbetreiber verantwortlich?
+
+Der Anschlussnehmer. Die Zeittabelle der VDE-AR-N 4110 (Ausgabe 2023-09) führt ihn unter anderem für E.8, Anlagenzertifikat und Konformitätserklärung als verantwortlich. Einen Planer nennt sie dort nicht.
+
+### Bietet MGI auch Elektroplanung an?
+
+Ja, als Baustein der technischen Gesamtkoordination. Haben Sie bereits einen Fachplaner, bleibt die Planung bei ihm, und MGI übernimmt die Koordination. Anlagenzertifikat und Konformitätserklärung stellen ausschließlich unabhängige, akkreditierte Zertifizierungsstellen aus.
+
+Fachautor: Rudjer Mardjonovic, Elektrotechnikermeister, DAS Energiewirtschaft, MBA-Student Energiewirtschaft, geschäftsführender Inhaber von Mardjonovic grid integration GmbH & Co. KG (MGI) · Letzte fachliche Prüfung: Dezember 2026 · Bei der Erstellung wurden KI-Werkzeuge unterstützend eingesetzt; die fachliche Prüfung sowie die redaktionelle Verantwortung liegen beim Fachautor.
+
 ## 10. Häufige Fragen (FAQ)
 
 F: Stellt MGI Anlagenzertifikate oder Konformitätserklärungen aus?
@@ -1731,4 +1867,4 @@ A: Mit einem telefonischen Erstgespräch von maximal 30 Minuten (+49 8624 823373
 
 ---
 
-Stand dieser Datei: 28.12.2026. Bei Widersprüchen zwischen dieser Datei und der Website gilt die Website.
+Stand dieser Datei: 29.12.2026. Bei Widersprüchen zwischen dieser Datei und der Website gilt die Website.
