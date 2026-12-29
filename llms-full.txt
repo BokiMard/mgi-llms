@@ -1605,7 +1605,7 @@ Damit steht auch fest, was vorher da sein muss: eine Planung. Die Zertifizierung
 
 ## Warum die Zertifizierungsstelle Sie nicht beraten darf
 
-Die Grenze steht in der Norm DIN EN ISO/IEC 17065, auf die § 2 NELEV verweist. Abschnitt 4.2.6 untersagt der Zertifizierungsstelle, das zertifizierte Produkt selbst zu entwickeln oder ihrer Kundschaft Beratung anzubieten. Erlaubt bleibt der Austausch von Informationen. Sie darf also Befunde erläutern und Anforderungen klarstellen. In der Praxis teilt sie auch Rechenergebnisse aus der Prüfung mit, zum Beispiel bis zu welcher Leistung die Anlage eine Anforderung erfüllt. Die Umsetzung klären Fachplanung und Koordinator, wo nötig mit dem Netzbetreiber.
+Die Grenze steht in der Norm DIN EN ISO/IEC 17065, auf die § 2 NELEV verweist. Abschnitt 4.2.6 untersagt der Zertifizierungsstelle, das zertifizierte Produkt selbst zu entwickeln oder ihrer Kundschaft Beratung anzubieten. Erlaubt bleibt der Austausch von Informationen. Sie darf also Befunde erläutern und Anforderungen klarstellen. In der Praxis teilt sie auch Rechenergebnisse aus der Prüfung mit, zum Beispiel bis zu welcher Leistung die Anlage eine Anforderung erfüllt. Die Umsetzung klären Fachplanung und Koordinator, wo nötig mit dem Netzbetreiber. Wie sich diese beiden Rollen unterscheiden, erklärt ein eigener Beitrag.
 
 TÜV SÜD formuliert das auf der eigenen Website so: „Als akkreditierte Zertifizierungsstelle dürfen wir Sie nicht beraten oder uns an der Planung Ihrer Anlage beteiligen.“ (abgerufen am 28. Dezember 2026)
 
