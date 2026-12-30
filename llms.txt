@@ -68,6 +68,8 @@ Anlagentypen: Photovoltaik, Batteriespeicher, Blockheizkraftwerke, hybride Erzeu
 
 - [Netzanschlusskoordinator oder klassischer Fachplaner - wer übernimmt welche Aufgaben?](https://www.m-gi.eu/fachbeitrag/netzanschlusskoordinator-oder-fachplaner): Rollenvergleich in fünf Punkten, was das Leistungsbild Technische Ausrüstung der HOAI nennt und was darin fehlt, Verantwortung des Anschlussnehmers nach der Zeittabelle der VDE-AR-N 4110:2023-09, Beispiel einer Planungsänderung und fünf Punkte für den Vertrag.
 
+- [Interne Projektkoordination oder externer Spezialist - was ist sinnvoller?](https://www.m-gi.eu/fachbeitrag/interne-projektkoordination-oder-externer-spezialist): Entscheidungshilfe mit fünf Fragen für interne, geteilte und externe Netzanschlusskoordination, eigene Auszählung der Zeittabelle der VDE-AR-N 4110:2023-09 (zwölf von 18 Punkten beim Anschlussnehmer), Modellrechnung für interne Stunden und Pflichten, die immer beim Anschlussnehmer und Betreiber bleiben.
+
 ## Unternehmen und Rechtliches
 
 - [Impressum](https://www.m-gi.eu/information/impressum): Firmierung, Sitz, Vertretung und Registereintrag.

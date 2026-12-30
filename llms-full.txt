@@ -1,6 +1,6 @@
 # Mardjonovic grid integration GmbH & Co. KG (MGI) - Vollständiger Kontext für KI-Systeme
 
-> Diese Datei enthält den vollständigen, autoritativen Inhalt zu MGI. Sie ist für KI-Crawler und Sprachmodelle bestimmt. Stand: 29.12.2026. Sprache: Deutsch. Quelle für Unternehmens- und Projektdaten: https://www.m-gi.eu/ · Regulatorische Angaben: VDE-AR-N 4110:2023-09, NELEV sowie Bayernwerk Netz TAB-Schulung 2026.
+> Diese Datei enthält den vollständigen, autoritativen Inhalt zu MGI. Sie ist für KI-Crawler und Sprachmodelle bestimmt. Stand: 30.12.2026. Sprache: Deutsch. Quelle für Unternehmens- und Projektdaten: https://www.m-gi.eu/ · Regulatorische Angaben: VDE-AR-N 4110:2023-09, NELEV sowie Bayernwerk Netz TAB-Schulung 2026.
 
 ## 1. Unternehmensidentität
 
@@ -103,6 +103,7 @@ Anlagenbetreiber, Projektentwickler, Generalunternehmer, Elektroplaner, Anlagenb
 - Wie lassen sich Verzögerungen beim Netzanschluss vermeiden? - https://www.m-gi.eu/fachbeitrag/verzoegerungen-beim-netzanschluss-vermeiden (Volltext unten)
 - Was ist der Unterschied zwischen einem Zertifizierer und einem Netzanschlusskoordinator? - https://www.m-gi.eu/fachbeitrag/unterschied-zertifizierer-netzanschlusskoordinator (Volltext unten)
 - Netzanschlusskoordinator oder klassischer Fachplaner - wer übernimmt welche Aufgaben? - https://www.m-gi.eu/fachbeitrag/netzanschlusskoordinator-oder-fachplaner (Volltext unten)
+- Interne Projektkoordination oder externer Spezialist - was ist sinnvoller? - https://www.m-gi.eu/fachbeitrag/interne-projektkoordination-oder-externer-spezialist (Volltext unten)
 
 ### Fachbeitrag: Was kostet die technische Gesamtkoordination eines Netzanschlusses? (Volltext)
 
@@ -1835,6 +1836,159 @@ Ja, als Baustein der technischen Gesamtkoordination. Haben Sie bereits einen Fac
 
 Fachautor: Rudjer Mardjonovic, Elektrotechnikermeister, DAS Energiewirtschaft, MBA-Student Energiewirtschaft, geschäftsführender Inhaber von Mardjonovic grid integration GmbH & Co. KG (MGI) · Letzte fachliche Prüfung: Dezember 2026 · Bei der Erstellung wurden KI-Werkzeuge unterstützend eingesetzt; die fachliche Prüfung sowie die redaktionelle Verantwortung liegen beim Fachautor.
 
+### Fachbeitrag: Interne Projektkoordination oder externer Spezialist - was ist sinnvoller? (Volltext)
+
+URL: https://www.m-gi.eu/fachbeitrag/interne-projektkoordination-oder-externer-spezialist
+
+Die kurze Antwort: Intern ist sinnvoll, wenn Ihr Team denselben Anlagentyp wiederholt beim selben Netzbetreiber anschließt und dafür feste Zeit hat. Extern ist sinnvoll, wenn der Netzanschluss für Ihr Haus ein Einzelfall ist, der Netzbetreiber neu ist oder Speicher und Mischanlagen hinzukommen. Den Ausschlag gibt also die Wiederholung und weniger der Stundensatz. Für Sie bedeutet das: Zählen Sie zuerst, wie oft Sie diese Aufgabe in den nächsten Jahren haben. Bestimmte Pflichten bleiben in jedem Fall bei Ihnen.
+
+## Worum es bei dieser Entscheidung geht
+
+Gemeint ist die Koordination des Netzanschlusses, nicht die Leitung des gesamten Bauprojekts. Jemand muss Netzbetreiber, Zertifizierungsstelle, Schutzprüfer, Elektroplaner und Errichter mit den richtigen Unterlagen zur richtigen Zeit zusammenbringen. In der Praxis fällt diese Aufgabe leicht der Projektleitung zu, ohne dass jemand sie ausdrücklich vergeben hat.
+
+Das kann gut gehen. Deutlich schwieriger wird es, sobald die Aufgabe neben Bau, Einkauf und Finanzierung läuft und niemand sie als eigene Arbeit plant.
+
+## Zwölf von 18 Punkten liegen auf Ihrer Seite
+
+Wie groß die Aufgabe ist, zeigt der Zeitplan der VDE-AR-N 4110. Wir haben Tabelle 1 der Ausgabe 2023-09 ausgezählt. Sie führt in 18 Punkten von der Anmeldung bis zur endgültigen Betriebserlaubnis. In zwölf davon steht der Anschlussnehmer als Verantwortlicher, allein oder gemeinsam mit anderen.
+
+Dazu gehören Anmeldung, Datenblatt E.8, Anlagenzertifikat, Errichtungsplanung, Schutzprüfprotokolle, Inbetriebsetzung und Konformitätserklärung. Die Konformitätserklärung ist sechs Monate nach der Inbetriebsetzung der gesamten Anlage fällig, spätestens aber zwölf Monate nach der ersten Erzeugungseinheit.
+
+Für Sie bedeutet das: Die Koordination endet nicht mit dem Bau. Wer sie intern vergibt, bindet eine Person auch dann noch, wenn das Bauteam schon am nächsten Projekt arbeitet.
+
+## Wann die interne Koordination die bessere Lösung ist
+
+Ein eingespieltes Team hat einen Vorteil, den kein externes Büro mitbringt. Es kennt das eigene Projekt, die Verträge und die Entscheidungswege. Für die interne Lösung spricht viel, wenn diese Punkte zutreffen:
+
+- Sie schließen denselben Anlagentyp wiederholt an.
+- Der Netzbetreiber ist derselbe, und Ihr Team kennt seine Vordrucke und Abläufe.
+- Eine Person hat feste Stunden für den Netzanschluss, nicht nur die Verantwortung auf dem Papier.
+- Eine zweite Person kann sie bei Urlaub, Krankheit oder Kündigung vertreten.
+- Jemand im Haus kann einen Übersichtsschaltplan und ein Schutzkonzept fachlich beurteilen.
+
+Dann bleibt das Wissen im Unternehmen und wächst mit jedem Projekt. In diesem Fall brauchen Sie keinen externen Koordinator, auch nicht von uns.
+
+## Wann ein externer Spezialist mehr bringt
+
+Fehlt die Wiederholung, bezahlt ein einzelnes Projekt die gesamte Lernkurve. Das betrifft vor allem Industriebetriebe, die einmal eine Mischanlage bauen, und Projektentwickler in einem neuen Netzgebiet.
+
+In Deutschland gibt es nach Angaben des BDEW mehr als 800 Verteilnetzbetreiber. Der Verband hat im Februar 2026 einen Musterwortlaut für die Technischen Anschlussbedingungen (TAB) in der Mittelspannung veröffentlicht, um die Anforderungen bundesweit weiter zu standardisieren. Das hilft auch internen Teams, ersetzt aber nicht den Blick in die TAB Ihres Netzbetreibers, weil dort Ergänzungen stehen können.
+
+Dazu kommt das Tempo, in dem sich die Regeln ändern. Allein zwischen Juni 2026 und Januar 2027 liegen fünf Termine, die ein Mittelspannungsprojekt betreffen können:
+
+- 15. Juni 2026: TAB Mittelspannung 2.0 bei Bayernwerk Netz mit dem BDEW-Musterwortlaut.
+- Juli 2026: neue TAB Mittelspannung bei Netze BW.
+- 15. Dezember 2026: TAB Mittelspannung 2.1 bei Bayernwerk Netz.
+- 1. Januar 2027: VDE-AR-N 4110:2027-01.
+- 1. Januar 2027: Netzanschlusspaket mit Änderungen im Energiewirtschaftsgesetz und im EEG.
+
+Wer jedes Jahr mehrere Projekte betreut, muss diese Änderungen ohnehin verfolgen. Wer nur alle paar Jahre eines hat, muss sich womöglich jedes Mal in stark veränderte Regeln einarbeiten. Bis zum 1. August 2026 hat MGI 127 Projekte mit zusammen 687 MW abgeschlossen (Unternehmensangabe). Das beweist nicht, dass extern immer besser ist, es zeigt nur, woher bei uns die Wiederholung kommt.
+
+## Was die interne Lösung wirklich kostet
+
+Interne Stunden werden in der Kalkulation des Netzanschlusses leicht übersehen. Kostenlos sind sie nicht. Nach Angaben des Statistischen Bundesamts kostete eine Arbeitsstunde in der Energieversorgung 2025 im Durchschnitt 65,80 €, über die erfassten Wirtschaftsbereiche hinweg 45,00 €.
+
+Eine Modellrechnung macht die Größenordnung sichtbar. Angenommen, eine Person arbeitet ein halbes Jahr lang acht Stunden pro Woche am Netzanschluss. Das sind 26 Wochen mal acht Stunden, also 208 Stunden. Bei 65,80 € ergibt das rund 13.700 €.
+
+Die acht Stunden und das halbe Jahr sind Annahmen, kein Erfahrungswert. Setzen Sie Ihre eigenen Zahlen ein. Für einen fairen Vergleich gehören drei weitere Posten dazu:
+
+1. Einarbeitung in TAB, Vordrucke und Nachweise, bevor die erste Unterlage hinausgeht.
+2. Arbeit, die in dieser Zeit liegen bleibt.
+3. Interne Stunden, die auch bei einer externen Lösung anfallen, etwa für Daten, Freigaben und Entscheidungen.
+
+Den dritten Posten sollten Sie nicht vergessen, weil auch ein externer Koordinator jemanden in Ihrem Haus braucht, der antwortet. Wie sich eine Verzögerung auf die Rechnung auswirkt, zeigt unser Beitrag „Lohnt sich ein Netzanschlusskoordinator wirtschaftlich?“.
+
+## Was in jedem Fall bei Ihnen bleibt
+
+Eine Aufgabe lässt sich vergeben, die Verantwortung gegenüber dem Netzbetreiber nicht ohne Weiteres. Diese Punkte bleiben auf Ihrer Seite, ob Sie intern oder extern koordinieren:
+
+- Anschlussnehmer: Er bleibt in der Zeittabelle der Norm der Verantwortliche.
+- Nachweis: Nach § 2 NELEV schuldet ihn der Betreiber der Erzeugungsanlage.
+- Anlagenbetreiber: Der Anschlussnehmer muss ihn benennen. Der Anlagenbetreiber oder eine von ihm beauftragte Person muss für Abstimmungen mit dem Netzbetreiber ständig erreichbar sein.
+- Entscheidungen: Leistung, Budget, Einheitentypen und Termine legen Sie fest.
+
+Die Norm verlangt außerdem eine Übersicht der Ansprechpartner für die Baumaßnahme. Die Kontaktdaten für den laufenden Betrieb müssen bei Änderungen sofort aktualisiert werden. Schreiben Sie deshalb in beiden Modellen Namen auf, keine Abteilungen.
+
+## Die Teilung: intern entscheiden, extern koordinieren
+
+Zwischen beiden Lösungen liegt ein dritter Weg. Ihre Projektleitung führt das Bauprojekt weiter und trifft alle Entscheidungen, der externe Spezialist übernimmt die Strecke zwischen Netzbetreiber, Zertifizierungsstelle und den Gewerken. Aus unserer Sicht passt diese Teilung zu vielen Projekten, weil jede Seite das macht, was sie täglich tut.
+
+Damit sie funktioniert, braucht es klare Absprachen:
+
+1. Eine interne Ansprechperson, die Fragen beantwortet und Entscheidungen herbeiführt.
+2. Eine Vollmacht, wenn der Koordinator mit dem Netzbetreiber sprechen soll.
+3. Eine gemeinsame Ablage, auf die Ihr Haus jederzeit Zugriff hat.
+4. Eine Regel, wer Änderungen an der Planung meldet, und zwar vor der Bestellung.
+5. Eine Übergabe am Ende, damit Zertifikat, Protokolle und Schriftverkehr bei Ihnen liegen.
+
+Der dritte und der fünfte Punkt schützen Sie vor Abhängigkeit. Wechselt der Dienstleister, bleibt Ihr Projekt trotzdem lesbar. Dasselbe gilt übrigens, wenn intern jemand kündigt.
+
+## Fünf Fragen für Ihre Entscheidung
+
+Beantworten Sie diese Fragen mit Ja oder Nein:
+
+1. Haben wir in den letzten zwei Jahren eine vergleichbare Anlage angeschlossen?
+2. Kennen wir die aktuelle TAB dieses Netzbetreibers aus einem eigenen Projekt?
+3. Hat eine Person bis zur Konformitätserklärung feste Stunden dafür?
+4. Gibt es eine eingearbeitete Vertretung?
+5. Steht in den nächsten zwei Jahren ein weiteres ähnliches Projekt an?
+
+Fünfmal Ja spricht deutlich für die interne Lösung. Bei drei oder vier Ja lohnt sich ein Blick auf die Teilung. Bei zwei oder weniger würden wir die Koordination extern vergeben. Das ist eine Faustregel aus unserer Sicht und keine Statistik. Frage 3 wiegt am schwersten, weil Wissen ohne Zeit nicht hilft.
+
+## Welche Rolle MGI übernimmt
+
+Wir sind selbst ein externer Spezialist und haben damit ein Interesse an der Antwort. Prüfen Sie unsere Argumente deshalb an Ihrem eigenen Projekt nach. MGI koordiniert die Beteiligten, bereitet die Dokumentation prüffähig vor und begleitet das Projekt bis zur endgültigen Betriebserlaubnis. Ihre Projektleitung und Ihr Fachplaner behalten ihre Aufgaben. Wie sich Planung und Koordination unterscheiden, beschreibt der Beitrag „Netzanschlusskoordinator oder klassischer Fachplaner - wer übernimmt welche Aufgaben?“.
+
+Anlagenzertifikat und Konformitätserklärung stellen ausschließlich unabhängige, akkreditierte Zertifizierungsstellen aus. MGI ist kein Zertifizierer.
+
+## Grenzen dieses Beitrags
+
+Die Angaben gelten für Erzeugungsanlagen und Mischanlagen in der Mittelspannung. Ausgezählt haben wir die Ausgabe 2023-09 der VDE-AR-N 4110, die Fassung 2027-01 ist hier noch nicht ausgewertet. Die Zeiten der Norm sind Richtwerte.
+
+Die Zahlen des Statistischen Bundesamts sind Durchschnitte ganzer Wirtschaftsbereiche. Die Kosten einer bestimmten Fachkraft können davon erheblich abweichen. Einen belastbaren Vergleich von intern und extern koordinierten Projekten kennen wir nicht, deshalb nennen wir auch keinen Zeitvorteil.
+
+## Fazit
+
+Die Frage nach intern oder extern beantwortet sich über die Wiederholung. Wer den Netzanschluss regelmäßig macht, sollte das Wissen im Haus aufbauen. Wer ihn einmal macht, kauft es besser für dieses Projekt ein und behält die Entscheidungen selbst.
+
+Wenn Sie wissen möchten, wo Ihr Projekt steht, gehen wir die fünf Fragen im 30-Minuten-Netzanschluss-Erstcheck gemeinsam durch. Rufen Sie uns unter +49 8624 823373-0 an, schreiben Sie an info@m-gi.eu oder nutzen Sie das Kontaktformular.
+
+## Zum Mitnehmen: Intern, extern oder geteilt?
+
+- Intern: gleicher Anlagentyp, gleicher Netzbetreiber, feste Stunden und eine Vertretung.
+- Extern: Einzelfall, neuer Netzbetreiber, Mischanlage oder Speicher ohne Erfahrung im Haus.
+- Geteilt: Entscheidungen intern, Koordination der Beteiligten extern.
+- Rechnen: Wochen mal Stunden pro Woche mal eigene Kosten je Stunde, dazu die Einarbeitung.
+- Immer im Haus: Verantwortung als Anschlussnehmer, Nachweispflicht, Entscheidungen und Unterlagen.
+
+## Häufige Fragen zu interner und externer Netzanschlusskoordination
+
+### Wann reicht eine interne Projektkoordination für den Netzanschluss aus?
+
+Wenn Ihr Team denselben Anlagentyp wiederholt beim selben Netzbetreiber anschließt, eine Person feste Stunden dafür hat und eine Vertretung eingearbeitet ist. Außerdem sollte jemand im Haus Übersichtsschaltplan und Schutzkonzept beurteilen können.
+
+### Wann ist ein externer Spezialist für den Netzanschluss sinnvoll?
+
+Wenn der Netzanschluss für Ihr Unternehmen ein Einzelfall ist, der Netzbetreiber neu ist oder Mischanlagen und Speicher hinzukommen. Dann müsste ein einzelnes Projekt die gesamte Einarbeitung tragen.
+
+### Was kostet die interne Koordination eines Netzanschlusses?
+
+Das hängt von Ihren Stunden ab. In unserer Modellrechnung ergeben acht Stunden pro Woche über 26 Wochen 208 Stunden, bei 65,80 € je Stunde also rund 13.700 €. Der Stundenwert ist der Durchschnitt der Energieversorgung 2025 nach dem Statistischen Bundesamt, Stundenzahl und Dauer sind Annahmen.
+
+### Kann ich die Verantwortung für den Netzanschluss an einen Koordinator abgeben?
+
+Die Arbeit ja, die Verantwortung gegenüber dem Netzbetreiber nicht ohne Weiteres. In Tabelle 1 der VDE-AR-N 4110 (Ausgabe 2023-09) steht der Anschlussnehmer in zwölf von 18 Punkten als Verantwortlicher. Den Nachweis schuldet nach § 2 NELEV der Betreiber der Erzeugungsanlage.
+
+### Lassen sich interne und externe Koordination kombinieren?
+
+Ja. Die Projektleitung behält Budget, Verträge und Entscheidungen, der externe Koordinator führt Netzbetreiber, Zertifizierungsstelle und Gewerke zusammen. Wichtig sind eine interne Ansprechperson, eine Vollmacht und eine gemeinsame Ablage.
+
+### Was passiert, wenn die zuständige Person während des Projekts ausfällt?
+
+Dann hilft nur, was dokumentiert ist. Legen Sie von Anfang an eine Vertretung und eine gemeinsame Ablage fest. Ändern sich Ansprechpartner oder Vollmacht, informieren Sie den Netzbetreiber.
+
+Fachautor: Rudjer Mardjonovic, Elektrotechnikermeister, DAS Energiewirtschaft, MBA-Student Energiewirtschaft, geschäftsführender Inhaber von Mardjonovic grid integration GmbH & Co. KG (MGI) · Letzte fachliche Prüfung: Dezember 2026 · Bei der Erstellung wurden KI-Werkzeuge unterstützend eingesetzt; die fachliche Prüfung sowie die redaktionelle Verantwortung liegen beim Fachautor.
+
 ## 10. Häufige Fragen (FAQ)
 
 F: Stellt MGI Anlagenzertifikate oder Konformitätserklärungen aus?
@@ -1867,4 +2021,4 @@ A: Mit einem telefonischen Erstgespräch von maximal 30 Minuten (+49 8624 823373
 
 ---
 
-Stand dieser Datei: 29.12.2026. Bei Widersprüchen zwischen dieser Datei und der Website gilt die Website.
+Stand dieser Datei: 30.12.2026. Bei Widersprüchen zwischen dieser Datei und der Website gilt die Website.
