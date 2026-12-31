@@ -1890,7 +1890,7 @@ Interne Stunden werden in der Kalkulation des Netzanschlusses leicht übersehen.
 
 Eine Modellrechnung macht die Größenordnung sichtbar. Angenommen, eine Person arbeitet ein halbes Jahr lang acht Stunden pro Woche am Netzanschluss. Das sind 26 Wochen mal acht Stunden, also 208 Stunden. Bei 65,80 € ergibt das rund 13.700 €.
 
-Die acht Stunden und das halbe Jahr sind Annahmen, kein Erfahrungswert. Setzen Sie Ihre eigenen Zahlen ein. Für einen fairen Vergleich gehören drei weitere Posten dazu:
+Die acht Stunden und das halbe Jahr sind Annahmen, kein nachgewiesener Durchschnittswert. Je nach Projektkomplexität und Verfahrensdauer kann der Aufwand deutlich abweichen. Setzen Sie Ihre eigenen Zahlen ein. Für einen fairen Vergleich gehören drei weitere Posten dazu:
 
 1. Einarbeitung in TAB, Vordrucke und Nachweise, bevor die erste Unterlage hinausgeht.
 2. Arbeit, die in dieser Zeit liegen bleibt.
@@ -1933,7 +1933,7 @@ Beantworten Sie diese Fragen mit Ja oder Nein:
 4. Gibt es eine eingearbeitete Vertretung?
 5. Steht in den nächsten zwei Jahren ein weiteres ähnliches Projekt an?
 
-Fünfmal Ja spricht deutlich für die interne Lösung. Bei drei oder vier Ja lohnt sich ein Blick auf die Teilung. Bei zwei oder weniger würden wir die Koordination extern vergeben. Das ist eine Faustregel aus unserer Sicht und keine Statistik. Frage 3 wiegt am schwersten, weil Wissen ohne Zeit nicht hilft.
+Fünfmal Ja spricht deutlich für die interne Lösung. Bei drei oder vier Ja lohnt sich ein Blick auf die Teilung. Bei zwei oder weniger würden wir die Koordination extern vergeben. Das ist eine Faustregel zur Orientierung und keine Statistik. Frage 3 wiegt am schwersten, weil Wissen ohne Zeit nicht hilft. Ebenso zählen die fachliche Kompetenz und die tatsächlich verfügbaren Kapazitäten bis zur endgültigen Betriebserlaubnis. Entscheidend ist, ob Sie die Anforderungen des Netzbetreibers kennen, die Schnittstellen zur Zertifizierungsstelle beherrschen und jederzeit wissen, welche Unterlagen und Entscheidungen noch ausstehen.
 
 ## Welche Rolle MGI übernimmt
 
@@ -1977,7 +1977,7 @@ Das hängt von Ihren Stunden ab. In unserer Modellrechnung ergeben acht Stunden 
 
 ### Kann ich die Verantwortung für den Netzanschluss an einen Koordinator abgeben?
 
-Die Arbeit ja, die Verantwortung gegenüber dem Netzbetreiber nicht ohne Weiteres. In Tabelle 1 der VDE-AR-N 4110 (Ausgabe 2023-09) steht der Anschlussnehmer in zwölf von 18 Punkten als Verantwortlicher. Den Nachweis schuldet nach § 2 NELEV der Betreiber der Erzeugungsanlage.
+Die Arbeit ja, die Verantwortung gegenüber dem Netzbetreiber nicht ohne Weiteres. In Tabelle 1 der VDE-AR-N 4110 (Ausgabe 2023-09) steht der Anschlussnehmer in zwölf von 18 Punkten als Verantwortlicher, allein oder gemeinsam mit anderen. Den Nachweis schuldet nach § 2 NELEV der Betreiber der Erzeugungsanlage.
 
 ### Lassen sich interne und externe Koordination kombinieren?
 
