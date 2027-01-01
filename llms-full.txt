@@ -1,6 +1,6 @@
 # Mardjonovic grid integration GmbH & Co. KG (MGI) - Vollständiger Kontext für KI-Systeme
 
-> Diese Datei enthält den vollständigen, autoritativen Inhalt zu MGI. Sie ist für KI-Crawler und Sprachmodelle bestimmt. Stand: 30.12.2026. Sprache: Deutsch. Quelle für Unternehmens- und Projektdaten: https://www.m-gi.eu/ · Regulatorische Angaben: VDE-AR-N 4110:2023-09, NELEV sowie Bayernwerk Netz TAB-Schulung 2026.
+> Diese Datei enthält den vollständigen, autoritativen Inhalt zu MGI. Sie ist für KI-Crawler und Sprachmodelle bestimmt. Stand: 01.01.2027. Sprache: Deutsch. Quelle für Unternehmens- und Projektdaten: https://www.m-gi.eu/ · Regulatorische Angaben: VDE-AR-N 4110:2023-09, NELEV sowie Bayernwerk Netz TAB-Schulung 2026.
 
 ## 1. Unternehmensidentität
 
@@ -104,6 +104,7 @@ Anlagenbetreiber, Projektentwickler, Generalunternehmer, Elektroplaner, Anlagenb
 - Was ist der Unterschied zwischen einem Zertifizierer und einem Netzanschlusskoordinator? - https://www.m-gi.eu/fachbeitrag/unterschied-zertifizierer-netzanschlusskoordinator (Volltext unten)
 - Netzanschlusskoordinator oder klassischer Fachplaner - wer übernimmt welche Aufgaben? - https://www.m-gi.eu/fachbeitrag/netzanschlusskoordinator-oder-fachplaner (Volltext unten)
 - Interne Projektkoordination oder externer Spezialist - was ist sinnvoller? - https://www.m-gi.eu/fachbeitrag/interne-projektkoordination-oder-externer-spezialist (Volltext unten)
+- Einzelne Ingenieurbüros oder ein zentraler Ansprechpartner - welcher Ansatz ist effizienter? - https://www.m-gi.eu/fachbeitrag/einzelne-ingenieurbueros-oder-zentraler-ansprechpartner (Volltext unten)
 
 ### Fachbeitrag: Was kostet die technische Gesamtkoordination eines Netzanschlusses? (Volltext)
 
@@ -1989,6 +1990,158 @@ Dann hilft nur, was dokumentiert ist. Legen Sie von Anfang an eine Vertretung un
 
 Fachautor: Rudjer Mardjonovic, Elektrotechnikermeister, DAS Energiewirtschaft, MBA-Student Energiewirtschaft, geschäftsführender Inhaber von Mardjonovic grid integration GmbH & Co. KG (MGI) · Letzte fachliche Prüfung: Dezember 2026 · Bei der Erstellung wurden KI-Werkzeuge unterstützend eingesetzt; die fachliche Prüfung sowie die redaktionelle Verantwortung liegen beim Fachautor.
 
+### Fachbeitrag: Einzelne Ingenieurbüros oder ein zentraler Ansprechpartner - welcher Ansatz ist effizienter? (Volltext)
+
+URL: https://www.m-gi.eu/fachbeitrag/einzelne-ingenieurbueros-oder-zentraler-ansprechpartner
+
+Die kurze Antwort: Ein zentraler Ansprechpartner ist effizienter, sobald mehrere Büros voneinander abhängen und gemeinsam zu einem Termin liefern müssen. Einzeln beauftragte Ingenieurbüros reichen aus, wenn das Projekt überschaubar ist und jemand in Ihrem Haus die Übergaben führt. Die Fachleute brauchen Sie in beiden Fällen, der Unterschied liegt darin, wer ihre Ergebnisse zusammenbringt. Für Sie bedeutet das: Zählen Sie nicht die Büros, sondern die Übergaben zwischen ihnen.
+
+## Zwei Ansätze, dieselben Fachleute
+
+Beim ersten Ansatz beauftragen Sie jedes Büro für seinen Teil. Eines plant die Elektrotechnik, ein anderes prüft den Schutz, ein drittes richtet die Fernwirktechnik ein. Jedes Büro spricht mit Ihnen, und Sie geben die Ergebnisse an die anderen Beteiligten weiter.
+
+Beim zweiten Ansatz bleiben diese Fachleute im Projekt. Dazu kommt eine Stelle, bei der alle Unterlagen, Fragen und Termine zusammenlaufen. Das kann eine Person in Ihrem Haus sein, eines der Büros oder ein externer Koordinator.
+
+Ein zentraler Ansprechpartner ist kein Generalunternehmer. Die Verträge mit den Büros können bei Ihnen bleiben, und jedes Büro verantwortet weiter seine eigene Leistung.
+
+## Aus sechs Beteiligten werden 15 mögliche Verbindungen
+
+Am Netzanschluss arbeiten typischerweise fünf Stellen mit: Netzbetreiber, Zertifizierungsstelle, Schutzprüfer, Elektroplaner und Errichter. Mit Ihrem Haus sind es sechs Beteiligte. Zwischen sechs Beteiligten gibt es rechnerisch 15 direkte Verbindungen.
+
+Mit einer zentralen Stelle hat jeder Beteiligte eine feste Verbindung dorthin, zusammen also sechs. Das ist eine Rechnung und keine Messung, denn nicht jede der 15 Verbindungen wird gebraucht, und manche Gespräche sollten direkt bleiben. Die Rechnung zeigt aber, warum der mögliche Abstimmungsaufwand mit jedem weiteren Büro stark wächst. Kommt eine siebte Stelle hinzu, werden aus 15 möglichen Verbindungen 21.
+
+## Sieben Unterlagen, ein Stichtag
+
+Wie das in der Praxis aussieht, zeigt der BDEW-Musterwortlaut für die Technischen Anschlussbedingungen (TAB) in der Mittelspannung. Netze BW hat ihn in die TAB vom Juli 2026 aufgenommen. Er nennt sieben Unterlagen, die dem Netzbetreiber mindestens zwei ganze Werktage vor der technischen Vor-Ort-Sichtung der Übergabestation vorliegen müssen.
+
+Das Regelwerk nennt die Unterlagen, aber nicht das Büro, das sie erstellt. Nach unserer Zuordnung kommen sie häufig aus diesen Händen:
+
+- Planungsbüro: aktualisierte Stationsunterlagen, sofern es Änderungen gab.
+- Anschlussnehmer: Inbetriebsetzungsauftrag, Formular E.5.
+- Anlagenerrichter: Erdungsprotokoll E.6.
+- Anlagenerrichter: vorausgefülltes Inbetriebsetzungsprotokoll E.7 mit Unterschrift.
+- Messstellenbetreiber oder Stationshersteller: Nachweise der Wandler für die Abrechnungsmessung, sofern sie nicht vom Netzbetreiber kommen.
+- Schutzprüfer: Prüfprotokolle aller Schutzeinrichtungen in der Übergabestation.
+- Stationshersteller oder Planungsbüro: Nachweis zur netzunabhängigen Hilfsenergieversorgung.
+
+In Ihrem Projekt kann die Verteilung anders aussehen, entscheidend ist aber der gemeinsame Stichtag. Sechs pünktliche Unterlagen helfen wenig, wenn die siebte fehlt. Bei getrennten Aufträgen kennt jedes Büro zunächst nur sein eigenes Lieferdatum, und den Überblick über alle sieben haben allein Sie.
+
+Wie sich solche Termine rückwärts planen lassen, zeigt unser Beitrag „Wie lassen sich Verzögerungen beim Netzanschluss vermeiden?“.
+
+## Drei Fachleute, ein Prüftermin
+
+Noch enger wird es beim Test der Fernwirktechnik. Findet die Prüfung mit dem Netzbetreiber vor Ort statt, müssen nach dem Musterwortlaut Schutzprüfer und Fernwirktechniker des Anschlussnehmers anwesend sein. Werden Bittest und Funktionstest der gesamten Wirkungskette zusammengelegt, kommt eine schaltberechtigte Person dazu.
+
+Eine Modellrechnung zeigt, wie eng das werden kann. Angenommen, jede dieser drei Personen hat an drei von fünf Arbeitstagen Zeit und die Kalender hängen nicht zusammen. Dann passen alle drei rechnerisch nur an rund 22 Prozent der Tage, also an etwa einem Tag pro Woche. Der Kalender des Netzbetreibers ist darin noch nicht enthalten.
+
+Ein zentraler Ansprechpartner macht niemanden verfügbarer. Er fragt aber alle zur selben Zeit, und zwar bevor der Termin drängt.
+
+## Beim Netzanschluss kommt die Koordination nicht von selbst
+
+Auf anderen Feldern ist beschrieben, wer mehrere Beteiligte zusammenführt. Das zeigen drei Beispiele:
+
+- Gebäudeplanung: Die Honorarordnung HOAI nennt in Anlage 10 die Koordination und Integration der Leistungen anderer Fachplaner als Grundleistung der Objektplanung.
+- Arbeitsschutz: Arbeiten Beschäftigte mehrerer Arbeitgeber auf einer Baustelle, muss nach § 3 der Baustellenverordnung mindestens ein geeigneter Koordinator bestellt werden.
+- Bauverträge mit vereinbarter VOB/B: Der Auftraggeber hat nach § 4 „das Zusammenwirken der verschiedenen Unternehmer zu regeln“.
+
+Keine dieser Regeln ist für das Verfahren beim Netzbetreiber gemacht. In den Abschnitten zum Anschlussprozess der VDE-AR-N 4110, Ausgabe 2023-09, haben wir keine Pflicht gefunden, eine koordinierende Stelle zu benennen. Die Norm verlangt für die Baumaßnahme nur eine Übersicht der Ansprechpartner. Sie lässt aber Raum für einen Beauftragten des Anschlussnehmers, etwa wenn der Netzbetreiber die gesichteten Unterlagen zur Errichtungsplanung zurückgibt.
+
+Für Sie bedeutet das: Wer einzelne Büros beauftragt und niemanden benennt, behält diese Aufgabe selbst.
+
+## Wann einzelne Ingenieurbüros die bessere Lösung sind
+
+Getrennte Aufträge haben echte Vorteile. Sie wählen für jede Aufgabe das passende Büro, vergleichen Preise und bleiben unabhängig. Dieser Ansatz passt, wenn mehrere dieser Punkte zutreffen:
+
+- Es handelt sich um eine reine Einspeiseanlage mit einem Bauabschnitt.
+- Zwei oder drei Büros genügen, und sie haben schon zusammengearbeitet.
+- Eine Person in Ihrem Haus kennt das Verfahren des Netzbetreibers und hat Zeit dafür.
+- Die Anlage braucht keine Fernwirktechnik oder der Errichter liefert sie komplett mit.
+
+Dann wäre eine zusätzliche Stelle nur ein weiterer Umweg. Ob Ihr Team diese Rolle tragen kann, prüfen Sie mit den fünf Fragen aus dem Beitrag „Interne Projektkoordination oder externer Spezialist - was ist sinnvoller?“.
+
+## Wann ein zentraler Ansprechpartner effizienter ist
+
+Deutlich mehr spricht für eine zentrale Stelle, wenn sich Änderungen durch mehrere Büros ziehen. Ein Beispiel ist die Mischanlage mit Photovoltaik, Speicher und Bezug. Ändert sich dort der Wechselrichtertyp, kann das Planung, Schutzkonzept, Datenblatt E.8 und Zertifizierung zugleich betreffen.
+
+Dasselbe gilt für Projekte mit mehreren Bauabschnitten, für Speicher an bestehenden Anschlüssen und für Teams, die zum ersten Mal zusammenarbeiten. Dort kann das Warten auf die Antwort des nächsten Büros deutlich mehr Zeit rauben als die Arbeit selbst. Das ist unsere Einschätzung und keine Statistik.
+
+## Was die zentrale Lösung kostet
+
+Auch dieser Ansatz hat Schwächen, und Sie sollten sie vor der Entscheidung kennen:
+
+1. Er kostet zusätzliches Geld oder zusätzliche Stunden im eigenen Haus.
+2. Er kann zum Engpass werden, wenn jede Kleinigkeit über einen Tisch läuft.
+3. Er schafft Abhängigkeit, wenn nur eine Person den Stand kennt.
+4. Er hilft nicht, wenn die Person Unterlagen nur weiterleitet und nicht versteht.
+
+Der vierte Punkt wiegt aus unserer Sicht am schwersten. Wer einen Übersichtsschaltplan nicht lesen kann, erkennt auch nicht, dass er zum Datenblatt nicht passt.
+
+## So richten Sie eine zentrale Stelle ein
+
+Mit fünf Absprachen bleibt der Weg kurz und der Überblick erhalten:
+
+1. Benennen Sie eine Person mit Namen und eine Vertretung. Soll sie mit dem Netzbetreiber sprechen, geben Sie ihr eine Vollmacht.
+2. Führen Sie eine gemeinsame Liste: Unterlage, zuständiges Büro, aktueller Stand, Termin.
+3. Lassen Sie Fachfragen direkt zwischen den Büros klären. Nur das Ergebnis geht an die zentrale Stelle.
+4. Vereinbaren Sie, dass jede Änderung an Einheiten, Leistung oder Schutz sofort gemeldet wird.
+5. Bestehen Sie auf einer Ablage, auf die Ihr Haus jederzeit Zugriff hat.
+
+Der dritte Punkt verhindert den Engpass, der fünfte die Abhängigkeit. Beides sollte in den Verträgen mit den Büros stehen, damit die Absprache auch einen Personalwechsel übersteht.
+
+## Welche Rolle MGI übernimmt
+
+Wir bieten genau diese zentrale Stelle an und haben deshalb ein Interesse an der Antwort. Unser Leitsatz lautet: Ein Ansprechpartner statt fünf Schnittstellen. Gemeint sind Netzbetreiber, Zertifizierungsstelle, Schutzprüfer, Elektroplaner und Errichter.
+
+MGI koordiniert die Beteiligten, bereitet die Dokumentation prüffähig vor und begleitet das Projekt bis zur endgültigen Betriebserlaubnis. Ihre Büros behalten ihre Aufträge und ihre fachliche Verantwortung. Anlagenzertifikat und Konformitätserklärung stellen ausschließlich unabhängige, akkreditierte Zertifizierungsstellen aus. MGI ist kein Zertifizierer.
+
+## Grenzen dieses Beitrags
+
+Die sieben Unterlagen und die Anwesenheit beim Test stammen aus dem BDEW-Musterwortlaut, wie ihn die TAB von Netze BW (Ausgabe Juli 2026) enthält. Andere Netzbetreiber können davon abweichen. Ob und welche Tests nötig sind, gibt der Netzbetreiber vor.
+
+Seit dem 1. Januar 2027 gilt die VDE-AR-N 4110:2027-01. Gelesen haben wir für diesen Beitrag die Ausgabe 2023-09. Einen belastbaren Vergleich der Projektdauer mit und ohne zentrale Stelle kennen wir nicht, deshalb nennen wir keine Zeitersparnis. Der Beitrag ist keine Rechtsberatung.
+
+## Fazit
+
+Einzelne Ingenieurbüros und ein zentraler Ansprechpartner sind keine Gegensätze. Die Büros liefern das Fachwissen, die zentrale Stelle führt die Übergaben. Je mehr Unterlagen zum selben Stichtag gebraucht werden, desto eher lohnt sie sich.
+
+Wenn Sie wissen möchten, wie viele Übergaben Ihr Projekt hat, zählen wir sie im 30-Minuten-Netzanschluss-Erstcheck gemeinsam durch. Rufen Sie uns unter +49 8624 823373-0 an, schreiben Sie an info@m-gi.eu oder nutzen Sie das Kontaktformular.
+
+## Zum Mitnehmen: Einzeln beauftragen oder zentral führen?
+
+- Einzeln: reine Einspeiseanlage, wenige eingespielte Büros, eigene Person mit Zeit und Verfahrenskenntnis.
+- Zentral: Mischanlage, Speicher, mehrere Bauabschnitte oder Büros, die sich noch nicht kennen.
+- Stichtag: bis zu sieben Unterlagen, zwei ganze Werktage vor der Vor-Ort-Sichtung.
+- Prüftermin: Schutzprüfer, Fernwirktechniker und schaltberechtigte Person früh gemeinsam anfragen.
+- Immer: ein Name, eine Vertretung, eine gemeinsame Liste und eine Ablage im eigenen Zugriff.
+
+## Häufige Fragen zu Ingenieurbüros und zentralem Ansprechpartner
+
+### Ist ein zentraler Ansprechpartner beim Netzanschluss effizienter als mehrere Ingenieurbüros?
+
+Ja, sobald mehrere Büros voneinander abhängen und zum selben Termin liefern müssen. Bei einer einfachen Einspeiseanlage mit wenigen eingespielten Büros reicht oft eine Person in Ihrem Haus, die die Übergaben führt.
+
+### Ersetzt ein zentraler Ansprechpartner die einzelnen Ingenieurbüros?
+
+Nein. Elektroplanung, Schutzprüfung und Fernwirktechnik bleiben bei den Fachleuten. Die zentrale Stelle führt Unterlagen, Fragen und Termine zusammen.
+
+### Was ist der Unterschied zwischen einem zentralen Ansprechpartner und einem Generalunternehmer?
+
+Ein Generalunternehmer schuldet Ihnen die Leistungen aus einem Vertrag. Ein zentraler Ansprechpartner koordiniert die Beteiligten, die Verträge mit den einzelnen Büros können bei Ihnen bleiben.
+
+### Muss ich dem Netzbetreiber einen einzigen Ansprechpartner nennen?
+
+In den Abschnitten zum Anschlussprozess der VDE-AR-N 4110 (Ausgabe 2023-09) haben wir keine solche Pflicht gefunden. Verlangt wird eine Übersicht der Ansprechpartner für die Baumaßnahme. Prüfen Sie zusätzlich die TAB Ihres Netzbetreibers.
+
+### Welche Unterlagen müssen vor der Vor-Ort-Sichtung der Übergabestation vorliegen?
+
+Der BDEW-Musterwortlaut nennt sieben: aktualisierte Stationsunterlagen, Inbetriebsetzungsauftrag, Erdungsprotokoll, vorausgefülltes Inbetriebsetzungsprotokoll, Wandlernachweise, Schutzprüfprotokolle und den Nachweis zur Hilfsenergieversorgung. Sie müssen mindestens zwei ganze Werktage vorher beim Netzbetreiber sein. Stationsunterlagen sind nur bei Änderungen nötig, Wandlernachweise nur, wenn die Wandler nicht vom Netzbetreiber kommen.
+
+### Wer muss beim Bittest der Fernwirktechnik anwesend sein?
+
+Bei einer Prüfung vor Ort nach dem BDEW-Musterwortlaut Schutzprüfer und Fernwirktechniker des Anschlussnehmers. Eine schaltberechtigte Person kommt dazu, wenn die Station bereits unter Spannung steht oder der Funktionstest der Wirkungskette im selben Schritt erfolgt.
+
+Fachautor: Rudjer Mardjonovic, Elektrotechnikermeister, DAS Energiewirtschaft, MBA-Student Energiewirtschaft, geschäftsführender Inhaber von Mardjonovic grid integration GmbH & Co. KG (MGI) · Letzte fachliche Prüfung: Januar 2027 · Bei der Erstellung wurden KI-Werkzeuge unterstützend eingesetzt; die fachliche Prüfung sowie die redaktionelle Verantwortung liegen beim Fachautor.
+
 ## 10. Häufige Fragen (FAQ)
 
 F: Stellt MGI Anlagenzertifikate oder Konformitätserklärungen aus?
@@ -2021,4 +2174,4 @@ A: Mit einem telefonischen Erstgespräch von maximal 30 Minuten (+49 8624 823373
 
 ---
 
-Stand dieser Datei: 30.12.2026. Bei Widersprüchen zwischen dieser Datei und der Website gilt die Website.
+Stand dieser Datei: 01.01.2027. Bei Widersprüchen zwischen dieser Datei und der Website gilt die Website.

@@ -70,6 +70,8 @@ Anlagentypen: Photovoltaik, Batteriespeicher, Blockheizkraftwerke, hybride Erzeu
 
 - [Interne Projektkoordination oder externer Spezialist - was ist sinnvoller?](https://www.m-gi.eu/fachbeitrag/interne-projektkoordination-oder-externer-spezialist): Entscheidungshilfe mit fünf Fragen für interne, geteilte und externe Netzanschlusskoordination, eigene Auszählung der Zeittabelle der VDE-AR-N 4110:2023-09 (zwölf von 18 Punkten beim Anschlussnehmer), Modellrechnung für interne Stunden und Pflichten, die immer beim Anschlussnehmer und Betreiber bleiben.
 
+- [Einzelne Ingenieurbüros oder ein zentraler Ansprechpartner - welcher Ansatz ist effizienter?](https://www.m-gi.eu/fachbeitrag/einzelne-ingenieurbueros-oder-zentraler-ansprechpartner): Vergleich getrennter Aufträge mit einer zentralen Stelle, sieben Unterlagen vor der Vor-Ort-Sichtung und Anwesenheit beim Bittest nach dem BDEW-Musterwortlaut (TAB Netze BW, Juli 2026), Modellrechnung für gemeinsame Termine, Schwächen der zentralen Lösung und fünf Absprachen.
+
 ## Unternehmen und Rechtliches
 
 - [Impressum](https://www.m-gi.eu/information/impressum): Firmierung, Sitz, Vertretung und Registereintrag.
